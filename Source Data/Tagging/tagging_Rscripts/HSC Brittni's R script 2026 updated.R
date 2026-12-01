@@ -1,5 +1,5 @@
 # Herring Science Council - AFF44 Contract #
-
+rm(list = ls())
 # Set up ####
 
 # load packages
@@ -604,7 +604,7 @@ workingsheetassigned <- workingsheet %>%
 
 # map to make sure it looks right
 
-#The geom_point is the initial Tagging ground.
+#The geom_point is the initial Tagging ground. This is original.
 
 print(assigned <- ggplot(data = na) +
   geom_sf(data = spawningareasshp, fill = "#8DD3C7", colour = NA) +
@@ -627,31 +627,121 @@ print(assigned <- ggplot(data = na) +
                          style = north_arrow_nautical))
 
 
+## This is alternative. Point is where they were returned, and the colour is associated with their original spawning ground.
+
+print(assigned <- ggplot(data = na) +
+        geom_sf(data = spawningareasshp, fill = "#8DD3C7", colour = NA) +
+        geom_point(data = workingsheetassigned, aes(x = Y_return, y = X_return, colour = SpawningGround)) +
+        geom_sf(fill = "antiquewhite") +
+        geom_sf(data = NAFOmajor, colour = "lightyellow4", size = 0.5) +
+        coord_sf(xlim = c(-68, -61), ylim = c(42.6, 45.9)) +
+        theme(axis.title.x = element_blank(), 
+              axis.text.x = element_blank(), 
+              axis.text.y = element_blank(),
+              axis.title.y = element_blank(),
+              axis.ticks = element_blank(),
+              panel.background = element_rect(fill = "aliceblue"),
+              panel.grid.major = element_blank(),
+              panel.grid.minor = element_blank(),
+              panel.border = element_rect(colour = "white", fill = NA, size = 0.5)) +
+        annotation_scale(location = "br", width_hint = 0.5) +
+        annotation_north_arrow(location = "br", which_north = "true", 
+                               pad_x = unit(0.75, "in"), pad_y = unit(0.5, "in"),
+                               style = north_arrow_nautical))
+
+
 
 
 # Make a version of workingsheet with SpawningGroundTag and SpawningGroundReturn and a column indicating if they are the same (Y/N)
 
-    ##### What does that mean? Why would they be different? #####
+# Convert release locations to sf points
+release_pts <- st_as_sf(
+  workingsheet,
+  coords = c("Lon", "Lat"),
+  crs = 4326  # WGS84 longitude/latitude
+)
+
+# Transform points to match the polygon CRS
+release_pts <- st_transform(
+  release_pts,
+  st_crs(herringgroundsshp)
+)
+
+# Spatial join
+release_join <- st_join(
+  release_pts,
+  herringgroundsshp,
+  join = st_within,
+  left = TRUE
+)
+
+release_join <- release_join %>%
+  rename(releaseGround = Ground.y)
+
+# Convert return locations to sf points
+return_pts <- st_as_sf(
+  workingsheet,
+  coords = c("Y_return", "X_return"),
+  crs = 4326  # WGS84 longitude/latitude
+)
+
+# Transform points to match the polygon CRS
+return_pts <- st_transform(
+  return_pts,
+  st_crs(herringgroundsshp)
+)
+
+# Spatial join
+return_join <- st_join(
+  return_pts,
+  herringgroundsshp,
+  join = st_within,
+  left = TRUE
+)
+
+return_join <- return_join %>%
+  rename(returnGround = Ground.y)
+
+### Adding release and return grounds to main data frame.
+combined <- left_join(
+  workingsheet,
+  release_join %>%
+    select(TAG_NUMBER, releaseGround),
+  by = "TAG_NUMBER"
+)
+
+workingsheetGrounds <- left_join(
+ combined,
+  return_join %>%
+    select(TAG_NUMBER, returnGround),
+  by = "TAG_NUMBER"
+)
+
+### Comparing release and return grounds, because turnover we want the same ground within the season.
+
+workingsheetGrounds <- workingsheetGrounds %>%
+  mutate(sameGround = releaseGround == returnGround)
+
 
 workingsheettest <- workingsheetassigned %>%
   rename('SpawningGroundtag' = 'SpawningGround')
 
-  # get spawning grounds for return locations
+  # get spawning grounds for return locations # got this above.
 
-  temp <- workingsheetassigned %>%
-    rename(SpawningGroundtag = Ground) %>%
-    st_as_sf(coords = c("Y_return", "X_return"), crs = 4326) %>%
-    st_transform(st_crs(spawningareasshp))
-
-  wstemp <- st_join(temp, spawningareasshp)
+  # temp <- workingsheetassigned %>%
+  #   rename(SpawningGroundtag = Ground) %>%
+  #   st_as_sf(coords = c("Y_return", "X_return"), crs = 4326) %>%
+  #   st_transform(st_crs(spawningareasshp))
+  # 
+  # wstemp <- st_join(temp, spawningareasshp)
 
   # grab tag numbers for each GB, SB, and unknown
   
-  GBtagsreturn <- wstemp %>%
-    filter(Ground == "German Bank")
+  GBtagsreturn <- workingsheetGrounds %>%
+    filter(releaseGround == "German Bank")
   
-  SBtagsreturn <- wstemp %>%
-    filter(Ground == "Scots Bay")
+  SBtagsreturn <- workingsheetGrounds %>%
+    filter(releaseGround == "Scots Bay")
   
   # grab tag numbers of all fish that have been assigned
   GBTAG_NUMBERreturn <- as.vector(GBtagsreturn$TAG_NUMBER)
@@ -672,14 +762,21 @@ workingsheettest <- workingsheetassigned %>%
       TAG_NUMBER %in% GBTAG_NUMBERreturn ~ "German Bank"
     ))
   
-  # WHY NAs? e.g., TAG_NUMBER 459473 <- just straight up not in either vector... why dat.... ## Originally tagged 2019, present in Full Returns. Specifically tag 459473
-  
-  '459473' %in% GBTAG_NUMBERreturn
-  '459473' %in% SBTAG_NUMBERreturn
-  '459473' %in% unknownTAG_NUMBERreturn # True
+  # # WHY NAs? e.g., TAG_NUMBER 459473 <- just straight up not in either vector... why dat.... ## Originally tagged 2019, present in Full Returns. Specifically tag 459473
+  # 
+  # '459473' %in% GBTAG_NUMBERreturn
+  # '459473' %in% SBTAG_NUMBERreturn
+  # '459473' %in% unknownTAG_NUMBERreturn # True
         
+  ## Table of present tags in each category. We are concerned with GB and SB. Probably will be adding Seal Island into German Bank. Currently in the 'unknown'. Unknown really should be 'Other', except when they are truely unknown (no coordinates or declared ground)
         table(groundsx2$SpawningGroundreturn) 
         # 51+50+199 --> thus 21 NAs....
+        
+  # Making sure there are no NAs in SpawningGroundreturn
+        
+  groundsx2 %>%
+          filter(is.na(SpawningGroundreturn)) %>%
+          select(TAG_NUMBER)
   
 # Catch Weighting (coding incomplete) ####
         
@@ -699,7 +796,7 @@ workingsheettest <- workingsheetassigned %>%
         # Follow Ryan Martin's thesis:
             # 1. Start with workingsheetassigned
             # 2. Make df summarizing # of tags/set
-            # 3. Find # of tags/1000(?) tonnes
+            # 3. Find # of tags/1000 tonnes
             # 4. For each tag, have days at large and associated adjustment factor (#tag/tonnage for the set it was caught in)
         
         #Use Melvin et al 2014 as well. Has more equations in it. r^2 is coefficient of determination.
@@ -727,18 +824,20 @@ workingsheettest <- workingsheetassigned %>%
             print(table(duplicated(workingsheetCW$TAG_NUMBER))) # ensure no duplicated tags made in the process
     
     # find mean AdjFac by day at large
-        # plot DaL vs mean Adj factor
-    
-            ### Unsure as to what this is for.
+        # plot DaL vs mean Adj factor. 
+            #Adjustment factor is the #tag/tonnage for the set it was caught in. AKA tag/ton
              
-    # test <- workingsheetCW %>%
-    #   group_by(days_at_large) %>%
-    #   mutate(mean = mean(AdjFactor))
+    workingsheetCW <- workingsheetCW %>%
+      rename(AdjFactor = tagsperton)
+    
+    test <- workingsheetCW %>%
+      group_by(days_at_large) %>%
+      mutate(mean = mean(AdjFactor))
      
     
             
             
-# Turnover (coding incomplete) ####
+# Turnover (coding incomplete)
   
 # make cumulative proportion of tag returns (%) vs. days at large plot
     ## Step 1: Make table counting number of tags per day at large value (count number of observations/rows as each row = 1 tag)
@@ -758,7 +857,7 @@ workingsheettest <- workingsheetassigned %>%
     mutate(returnyear = as.factor(returnyear))
               
             #This is with catch weighting
-            proptagsbyyear <- workingsheetCW %>% # workingsheet with assigned grounds and adjustment factor
+            proptagsbyyearCW <- workingsheetCW %>% # workingsheet with assigned grounds and adjustment factor
               filter(SpawningGround != "unknown") %>%
               mutate(returnyear = year(ReturnDate)) %>%
               group_by(returnyear, SpawningGround, days_at_large) %>%
@@ -771,7 +870,7 @@ workingsheettest <- workingsheetassigned %>%
               mutate(returnyear = as.factor(returnyear))
             
             proptagsbyyearSummary <- proptagsbyyear %>%
-              #filter(days_at_large <= 120) %>%
+              #filter(days_at_large <= 120) %>% ## Find the number that is used in Gary 2014 and Ryan's thesis.
               filter(days_at_large >= 0) %>%
               group_by(SpawningGround, returnyear, days_at_large) %>%
               summarise(mean_prop = mean(prop, na.rm = TRUE))
