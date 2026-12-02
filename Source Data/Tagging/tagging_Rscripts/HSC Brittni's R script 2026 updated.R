@@ -946,6 +946,29 @@ workingsheettest <- workingsheetassigned %>%
       
       sumdf <- as.data.frame(sumdf)
       sumdf  
+  
+  ### This filters for only tags that were caught on the same ground that they spawned on.
+      
+      sumdfSameGrounds <- workingsheetGrounds %>%
+        filter(!Ground == "Other") %>%
+        filter(!sameGround == FALSE) %>%
+        mutate(returnyear = year(ReturnDate)) %>%
+        group_by(returnyear, Ground) %>%
+        arrange(days_at_large) %>%
+        count(days_at_large) %>%
+        rename(numtags = n) %>%
+        mutate(cumtags = cumsum(numtags)) %>%
+        mutate(prop = cumtags/sum(numtags)) %>%
+        ungroup(returnyear, Ground) %>%
+        select(-returnyear) %>%
+        group_by(days_at_large, Ground) %>%
+        summarize(n = n(), # SPAWNING GROUNDS LOST....
+                  meanprop = mean(prop),
+                  sd = sd(prop),
+                  se = sd/sqrt(n))
+      
+      sumdfSameGrounds <- as.data.frame(sumdfSameGrounds)
+      sumdfSameGrounds  
 
       # make average/ yr plot
       
