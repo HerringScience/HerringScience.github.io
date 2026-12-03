@@ -843,10 +843,10 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 471228,2023-08-21,233,German Bank,43.26611111,-66.37361111,NA,2023-08-24,236,German Bank,NA,NA,NA,2023-08-24 Leroy & Barry,Purse Seine,60,3,2023TagReturns,,Leroy & Barry
 471237,2023-08-21,233,German Bank,43.26611111,-66.37361111,NA,2023-08-24,236,Seal Island,NA,NA,NA,2023-08-24 Morning Star,Purse Seine,20,3,2023TagReturns,,Morning Star
 471237,2023-08-21,233,German Bank,43.26611111,-66.37361111,NA,2023-08-24,236,Seal Island,NA,NA,NA,2023-08-24 Morning Star,Purse Seine,20,3,2023TagReturns,,Morning Star
-471259,2023-08-21,233,German Bank,43.26611111,-66.37361111,NA,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,8,2023TagReturns,,Canada 100
-471259,2023-08-21,233,German Bank,43.26611111,-66.37361111,NA,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,8,2023TagReturns,,Canada 100
-471466,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,1,2023TagReturns,,Canada 100
-471466,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,1,2023TagReturns,,Canada 100
+471259,2023-08-21,233,German Bank,43.26611111,-66.37361111,NA,2023-08-29,241,Scots Bay ,45.18333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,8,2023TagReturns,,Canada 100
+471259,2023-08-21,233,German Bank,43.26611111,-66.37361111,NA,2023-08-29,241,Scots Bay ,45.18333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,8,2023TagReturns,,Canada 100
+471466,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-29,241,Scots Bay ,45.18333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,1,2023TagReturns,,Canada 100
+471466,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-29,241,Scots Bay ,45.18333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,1,2023TagReturns,,Canada 100
 471488,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 471488,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 471489,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
@@ -855,16 +855,16 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 471490,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 471494,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
 471494,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
-471495,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
-471495,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
+471495,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
+471495,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
 471497,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 471497,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 471554,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,NA,NA,NA,2023-08-30 Canada 100,Purse Seine,40,2,2023TagReturns,,Canada 100
 471554,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,NA,NA,NA,2023-08-30 Canada 100,Purse Seine,40,2,2023TagReturns,,Canada 100
 471555,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 471555,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-471558,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
-471558,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+471558,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+471558,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
 471559,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 LADY JANICE II,Purse Seine,42,15,2023TagReturns,,LADY JANICE II
 471559,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 LADY JANICE II,Purse Seine,42,15,2023TagReturns,,LADY JANICE II
 471570,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -879,8 +879,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 471605,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,NA,NA,NA,2023-08-30 Canada 100,Purse Seine,39,2,2023TagReturns,,Canada 100
 471608,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 471608,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-471616,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
-471616,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+471616,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+471616,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
 471619,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 471619,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 471622,2023-08-28,240,Scots Bay,45.1925,-64.8775,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
@@ -891,8 +891,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 471641,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 471645,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 471645,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
-471652,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,9,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
-471652,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,9,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+471652,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,9,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+471652,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,9,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
 471671,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Canada 100,Purse Seine ,106,18,2023TagReturns,,Canada 100
 471671,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Canada 100,Purse Seine ,106,18,2023TagReturns,,Canada 100
 471682,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -901,14 +901,14 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 471705,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-08-30,242,Scots Bay ,NA,NA,NA,2023-08-30 Canada 100,Purse Seine,39,2,2023TagReturns,,Canada 100
 471716,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 471716,2023-08-28,240,Scots Bay,45.1633,-64.9931,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
-471737,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2024-09-17,261,Scots Bay,45.1333333333333,-65.05,NA,2024-09-17 Fundy Monarch,Purse Seine,88,385,2024 Tag Returns,,Fundy Monarch
-471737,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2024-09-17,261,Scots Bay,45.1333333333333,-65.05,NA,2024-09-17 Fundy Monarch,Purse Seine,88,385,2024 Tag Returns,,Fundy Monarch
+471737,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2024-09-17,261,Scots Bay,45.13333333,-65.05,NA,2024-09-17 Fundy Monarch,Purse Seine,88,385,2024 Tag Returns,,Fundy Monarch
+471737,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2024-09-17,261,Scots Bay,45.13333333,-65.05,NA,2024-09-17 Fundy Monarch,Purse Seine,88,385,2024 Tag Returns,,Fundy Monarch
 471740,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 471740,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 471749,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 UNKNOWN,Purse Seine,NA,10,2023TagReturns,,UNKNOWN
 471749,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 UNKNOWN,Purse Seine,NA,10,2023TagReturns,,UNKNOWN
-471754,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2024-09-03,247,Scots Bay,45.131,-65.0706666666667,NA,2024-09-03 Canada 100,Purse Seine,81,371,2024 Tag Returns,,Canada 100
-471754,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2024-09-03,247,Scots Bay,45.131,-65.0706666666667,NA,2024-09-03 Canada 100,Purse Seine,81,371,2024 Tag Returns,,Canada 100
+471754,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2024-09-03,247,Scots Bay,45.131,-65.07066667,NA,2024-09-03 Canada 100,Purse Seine,81,371,2024 Tag Returns,,Canada 100
+471754,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2024-09-03,247,Scots Bay,45.131,-65.07066667,NA,2024-09-03 Canada 100,Purse Seine,81,371,2024 Tag Returns,,Canada 100
 471756,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 471756,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 471763,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
@@ -933,14 +933,14 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 471817,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 471820,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 471820,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
-471823,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
-471823,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+471823,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+471823,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
 471824,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,14,2023TagReturns,,Morning Star
 471824,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,14,2023TagReturns,,Morning Star
 471828,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 471828,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
-471841,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-471841,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+471841,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+471841,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
 471864,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 471864,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 471882,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
@@ -953,8 +953,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 471910,2023-08-29,241,Scots Bay,45.21111111,-64.8225,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 473086,2022-09-07,250,Scots Bay,45.19678333,-64.88591667,NA,2023-08-31,243,Northeast Bank,NA,NA,NA,2023-08-31 Brunswick Provider,Purse Seine,26,358,2023TagReturns,,Brunswick Provider
 473086,2022-09-07,250,Scots Bay,45.19678333,-64.88591667,NA,2023-08-31,243,Northeast Bank,NA,NA,NA,2023-08-31 Brunswick Provider,Purse Seine,26,358,2023TagReturns,,Brunswick Provider
-473112,2022-09-07,250,Scots Bay,45.19678333,-64.88591667,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,357,2023TagReturns,,Canada 100
-473112,2022-09-07,250,Scots Bay,45.19678333,-64.88591667,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,357,2023TagReturns,,Canada 100
+473112,2022-09-07,250,Scots Bay,45.19678333,-64.88591667,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,357,2023TagReturns,,Canada 100
+473112,2022-09-07,250,Scots Bay,45.19678333,-64.88591667,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,357,2023TagReturns,,Canada 100
 473184,2022-09-12,255,German Bank,43.27091667,-66.36568333,NA,2022-09-14,257,German Bank,NA,NA,NA,2022-09-14 Fundy Monarch,Purse Seine,103,2,ConnorsReturns2022.csv,NA,Fundy Monarch
 473184,2022-09-12,255,German Bank,43.27091667,-66.36568333,NA,2022-09-14,257,German Bank,NA,NA,NA,2022-09-14 Fundy Monarch,Purse Seine,103,2,ConnorsReturns2022.csv,NA,Fundy Monarch
 473252,2022-09-12,255,German Bank,43.27091667,-66.36568333,NA,2022-09-13,256,German Bank,NA,NA,NA,2022-09-13 Fundy Monarch,Purse Seine,105,1,ConnorsReturns2022.csv,NA,Fundy Monarch
@@ -969,8 +969,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 473474,2023-07-07,188,Other,44.58111111,-66.58416667,NA,2023-10-18,291,White Head,NA,NA,NA,2023-10-18 Canada 100,Purse Seine,62,103,2023TagReturns,,Canada 100
 473477,2023-07-07,188,Other,44.58111111,-66.58416667,NA,2023-07-21,202,White Head,NA,NA,NA,2023-07-21 Brunswick Provider,Purse Seine/Frozen,48,14,2023TagReturns,,Brunswick Provider
 473477,2023-07-07,188,Other,44.58111111,-66.58416667,NA,2023-07-21,202,White Head,NA,NA,NA,2023-07-21 Brunswick Provider,Purse Seine/Frozen,48,14,2023TagReturns,,Brunswick Provider
-474896,2023-10-04,277,Other,44.30111111,-66.33555556,NA,2024-07-30,212,Scots Bay,46,-64.9666666666667,NA,2024-07-30 Brunswick Provider,Purse Seine,56,300,2024 Tag Returns,,Brunswick Provider
-474896,2023-10-04,277,Other,44.30111111,-66.33555556,NA,2024-07-30,212,Scots Bay,46,-64.9666666666667,NA,2024-07-30 Brunswick Provider,Purse Seine,56,300,2024 Tag Returns,,Brunswick Provider
+474896,2023-10-04,277,Other,44.30111111,-66.33555556,NA,2024-07-30,212,Scots Bay,46,-64.96666667,NA,2024-07-30 Brunswick Provider,Purse Seine,56,300,2024 Tag Returns,,Brunswick Provider
+474896,2023-10-04,277,Other,44.30111111,-66.33555556,NA,2024-07-30,212,Scots Bay,46,-64.96666667,NA,2024-07-30 Brunswick Provider,Purse Seine,56,300,2024 Tag Returns,,Brunswick Provider
 475464,2022-08-31,243,German Bank,43.27755,-66.38485,NA,2022-09-02,245,German Bank,NA,NA,NA,2022-09-02 Morning Star,Purse Seine,107,2,ScotiaGardenReturns2022.csv,NA,Morning Star
 475464,2022-08-31,243,German Bank,43.27755,-66.38485,NA,2022-09-02,245,German Bank,NA,NA,NA,2022-09-02 Morning Star,Purse Seine,107,2,ScotiaGardenReturns2022.csv,NA,Morning Star
 475710,2022-09-06,249,Scots Bay,45.17516667,-64.98425,NA,2022-09-19,262,Scots Bay,NA,NA,NA,2022-09-19 Canada 100,Purse Seine,126,13,ConnorsReturns2022.csv,NA,Canada 100
@@ -1479,8 +1479,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 500458,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2022-08-12,224,Scots Bay,NA,NA,NA,2022-08-12 Canada 100,Purse Seine,149,3,ConnorsReturns2022.csv,NA,Canada 100
 500486,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2022-08-11,223,Scots Bay (Area 8),NA,NA,NA,2022-08-11 Sealife II,Purse Seine,73,2,ComeauReturns2022.csv,NA,Sealife II
 500486,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2022-08-11,223,Scots Bay (Area 8),NA,NA,NA,2022-08-11 Sealife II,Purse Seine,73,2,ComeauReturns2022.csv,NA,Sealife II
-500534,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,402,2023TagReturns,,Fundy Monarch
-500534,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,402,2023TagReturns,,Fundy Monarch
+500534,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,402,2023TagReturns,,Fundy Monarch
+500534,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,402,2023TagReturns,,Fundy Monarch
 500558,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2022-08-24,236,Scots Bay,NA,NA,NA,2022-08-24 Fundy Monarch,Purse Seine,111,15,ConnorsReturns2022.csv,NA,Fundy Monarch
 500558,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2022-08-24,236,Scots Bay,NA,NA,NA,2022-08-24 Fundy Monarch,Purse Seine,111,15,ConnorsReturns2022.csv,NA,Fundy Monarch
 500573,2022-08-09,221,Scots Bay,45.16556667,-64.94023333,NA,2024-09-17,261,Scots Bay,NA,NA,NA,2024-09-17 UNKOWN,Purse Seine,NA,770,2024 Tag Returns,,UNKOWN
@@ -1495,8 +1495,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 500695,2022-08-10,222,Scots Bay,45.15665,-64.97125,NA,2022-08-12,224,Scots Bay,NA,NA,NA,2022-08-12 Canada 100,Purse Seine,149,2,ConnorsReturns2022.csv,NA,Canada 100
 500735,2022-08-10,222,Scots Bay,45.15665,-64.97125,NA,2022-08-30,242,German Bank,NA,NA,NA,2022-08-30 Fundy Monarch,Purse Seine,224,20,ConnorsReturns2022.csv,NA,Fundy Monarch
 500735,2022-08-10,222,Scots Bay,45.15665,-64.97125,NA,2022-08-30,242,German Bank,NA,NA,NA,2022-08-30 Fundy Monarch,Purse Seine,224,20,ConnorsReturns2022.csv,NA,Fundy Monarch
-500940,2022-08-10,222,Scots Bay,45.18843333,-64.88335,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,392,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
-500940,2022-08-10,222,Scots Bay,45.18843333,-64.88335,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,392,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+500940,2022-08-10,222,Scots Bay,45.18843333,-64.88335,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,392,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+500940,2022-08-10,222,Scots Bay,45.18843333,-64.88335,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,392,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
 500952,2022-08-10,222,Scots Bay,45.18843333,-64.88335,NA,2022-08-12,224,Scots Bay,NA,NA,NA,2022-08-12 Canada 100,Purse Seine,139,2,ConnorsReturns2022.csv,NA,Canada 100
 500952,2022-08-10,222,Scots Bay,45.18843333,-64.88335,NA,2022-08-12,224,Scots Bay,NA,NA,NA,2022-08-12 Canada 100,Purse Seine,139,2,ConnorsReturns2022.csv,NA,Canada 100
 500961,2022-08-10,222,Scots Bay,45.18843333,-64.88335,NA,2022-08-12,224,Scots Bay,NA,NA,NA,2022-08-12 Canada 100,Purse Seine,149,2,ConnorsReturns2022.csv,NA,Canada 100
@@ -1555,14 +1555,14 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 502380,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-09-01,244,German Bank,NA,NA,NA,2022-09-01 Morning Star,Purse Seine,78,8,ScotiaGardenReturns2022.csv,NA,Morning Star
 502385,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-08-26,238,German Bank (Area 7),NA,NA,NA,2022-08-26 Sealife II,Purse Seine,96,2,ComeauReturns2022.csv,NA,Sealife II
 502385,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-08-26,238,German Bank (Area 7),NA,NA,NA,2022-08-26 Sealife II,Purse Seine,96,2,ComeauReturns2022.csv,NA,Sealife II
-502414,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-09-19,262,UNKNOWN,43.2683333333333,-66.3516666666667,NA,2022-09-19 Lady Melissa,Purse Seine,115,26,2024 Tag Returns,Used LM as Comeau vessel that had the biggest catch on the day.,Lady Melissa
-502414,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-09-19,262,UNKNOWN,43.2683333333333,-66.3516666666667,NA,2022-09-19 Lady Melissa,Purse Seine,115,26,2024 Tag Returns,Used LM as Comeau vessel that had the biggest catch on the day.,Lady Melissa
+502414,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-09-19,262,UNKNOWN,43.26833333,-66.35166667,NA,2022-09-19 Lady Melissa,Purse Seine,115,26,2024 Tag Returns,Used LM as Comeau vessel that had the biggest catch on the day.,Lady Melissa
+502414,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-09-19,262,UNKNOWN,43.26833333,-66.35166667,NA,2022-09-19 Lady Melissa,Purse Seine,115,26,2024 Tag Returns,Used LM as Comeau vessel that had the biggest catch on the day.,Lady Melissa
 502429,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-08-26,238,German Bank (Area 7),NA,NA,NA,2022-08-26 Sealife II,Purse Seine,96,2,ComeauReturns2022.csv,NA,Sealife II
 502429,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-08-26,238,German Bank (Area 7),NA,NA,NA,2022-08-26 Sealife II,Purse Seine,96,2,ComeauReturns2022.csv,NA,Sealife II
 502431,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-08-31,243,German Bank,NA,NA,NA,2022-08-31 Fundy Monarch,Purse Seine,224,7,ConnorsReturns2022.csv,NA,Fundy Monarch
 502431,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-08-31,243,German Bank,NA,NA,NA,2022-08-31 Fundy Monarch,Purse Seine,224,7,ConnorsReturns2022.csv,NA,Fundy Monarch
-502446,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,379,2023TagReturns,,Brunswick Provider
-502446,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,379,2023TagReturns,,Brunswick Provider
+502446,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,379,2023TagReturns,,Brunswick Provider
+502446,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,379,2023TagReturns,,Brunswick Provider
 502496,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-09-01,244,German Bank,NA,NA,NA,2022-09-01 Morning Star,Purse Seine,78,8,ScotiaGardenReturns2022.csv,NA,Morning Star
 502496,2022-08-24,236,German Bank,43.29388333,-66.39218333,NA,2022-09-01,244,German Bank,NA,NA,NA,2022-09-01 Morning Star,Purse Seine,78,8,ScotiaGardenReturns2022.csv,NA,Morning Star
 502516,2022-08-24,236,German Bank,43.27011667,-66.37978333,NA,2022-08-26,238,German Bank (Area 7),NA,NA,NA,2022-08-26 Lady Janice II,Purse Seine,51,2,ComeauReturns2022.csv,NA,Lady Janice II
@@ -1717,8 +1717,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 513256,2021-07-01,182,Other,43.88933333,-66.48716667,NA,2021-07-05,186,Long Island Shore,NA,NA,NA,2021-07-05 Brunswick Provider,Purse Seine,100,4,ConnorsReturns2021.csv,NA,Brunswick Provider
 513483,2021-07-01,182,Other,43.88933333,-66.48716667,NA,2021-08-16,228,NW Ledge,NA,NA,NA,2021-08-16 Brunswick Provider,Purse Seine,98,46,ConnorsReturns2021.csv,NA,Brunswick Provider
 513483,2021-07-01,182,Other,43.88933333,-66.48716667,NA,2021-08-16,228,NW Ledge,NA,NA,NA,2021-08-16 Brunswick Provider,Purse Seine,98,46,ConnorsReturns2021.csv,NA,Brunswick Provider
-514040,2021-10-04,277,German Bank,43.291,-66.45433333,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,711,2023TagReturns,,Fundy Monarch
-514040,2021-10-04,277,German Bank,43.291,-66.45433333,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,711,2023TagReturns,,Fundy Monarch
+514040,2021-10-04,277,German Bank,43.291,-66.45433333,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,711,2023TagReturns,,Fundy Monarch
+514040,2021-10-04,277,German Bank,43.291,-66.45433333,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,711,2023TagReturns,,Fundy Monarch
 514164,2021-10-04,277,German Bank,43.296111,-66.457222,NA,2021-10-06,279,German Bank,NA,NA,NA,2021-10-06 Morning Star,Purse Seine,137,2,ScotiaGardenReturns2021.csv,NA,Morning Star
 514164,2021-10-04,277,German Bank,43.296111,-66.457222,NA,2021-10-06,279,German Bank,NA,NA,NA,2021-10-06 Morning Star,Purse Seine,137,2,ScotiaGardenReturns2021.csv,NA,Morning Star
 514221,2021-10-05,278,German Bank,43.28733333,-66.45016667,NA,2021-10-06,279,German Bank (Area 7),NA,NA,NA,2021-10-06 Lady Janice II/Lady Melissa,Purse Seine,273,1,ComeauReturns2021.csv,NA,Lady Janice II/Lady Melissa
@@ -1823,8 +1823,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 521788,2023-08-28,240,Other,44.05,-66.46666667,NA,2023-10-16,289,White Head,NA,NA,NA,2023-10-16 Brunswick Provider ,Purse Seine,110,49,2023TagReturns,,Brunswick Provider 
 521924,2023-08-28,240,Other,44.05,-66.46666667,NA,2024-06-20,172,Scots Bay,NA,NA,NA,2024-06-20 UNKNOWN,Purse Seine,NA,297,Connors Fish Tag Data 2024,NA,UNKNOWN
 521924,2023-08-28,240,Other,44.05,-66.46666667,NA,2024-06-20,172,Scots Bay,NA,NA,NA,2024-06-20 UNKNOWN,Purse Seine,NA,297,Connors Fish Tag Data 2024,NA,UNKNOWN
-521966,2023-08-28,240,Other,44.05,-66.46666667,NA,2024-06-12,164,Grand Manan,43.5966666666667,-66.62,NA,2024-06-12 LEROY & BARRY,Purse Seine,109,289,2024 Tag Returns,,LEROY & BARRY
-521966,2023-08-28,240,Other,44.05,-66.46666667,NA,2024-06-12,164,Grand Manan,43.5966666666667,-66.62,NA,2024-06-12 LEROY & BARRY,Purse Seine,109,289,2024 Tag Returns,,LEROY & BARRY
+521966,2023-08-28,240,Other,44.05,-66.46666667,NA,2024-06-12,164,Grand Manan,43.59666667,-66.62,NA,2024-06-12 LEROY & BARRY,Purse Seine,109,289,2024 Tag Returns,,LEROY & BARRY
+521966,2023-08-28,240,Other,44.05,-66.46666667,NA,2024-06-12,164,Grand Manan,43.59666667,-66.62,NA,2024-06-12 LEROY & BARRY,Purse Seine,109,289,2024 Tag Returns,,LEROY & BARRY
 521981,2023-08-28,240,Other,44.05,-66.46666667,NA,2023-10-18,291,White Head,NA,NA,NA,2023-10-18 Brunswick Provider,Purse Seine,115,51,2023TagReturns,,Brunswick Provider
 521981,2023-08-28,240,Other,44.05,-66.46666667,NA,2023-10-18,291,White Head,NA,NA,NA,2023-10-18 Brunswick Provider,Purse Seine,115,51,2023TagReturns,,Brunswick Provider
 522021,2022-08-11,223,Scots Bay,45.1933,-64.88655,NA,2022-09-06,249,Scots Bay,NA,NA,NA,2022-09-06 Canada 100,Purse Seine,106,26,ConnorsReturns2022.csv,NA,Canada 100
@@ -1893,8 +1893,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 528099,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,1,2023TagReturns,,Leroy & Barry
 528133,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 Leroy & Barry,Purse Seine,110,2,2023TagReturns,,Leroy & Barry
 528133,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 Leroy & Barry,Purse Seine,110,2,2023TagReturns,,Leroy & Barry
-528137,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,2,2023TagReturns,,Brunswick Provider
-528137,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,2,2023TagReturns,,Brunswick Provider
+528137,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,2,2023TagReturns,,Brunswick Provider
+528137,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,2,2023TagReturns,,Brunswick Provider
 528138,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 Leroy & Barry,Purse Seine,110,2,2023TagReturns,,Leroy & Barry
 528138,2023-09-05,248,German Bank,43.26666667,-66.36638889,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 Leroy & Barry,Purse Seine,110,2,2023TagReturns,,Leroy & Barry
 528173,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-15,258,German Bank,NA,NA,NA,2023-09-15 Morning Star,Purse Seine,96,9,2023TagReturns,,Morning Star
@@ -1915,8 +1915,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 528313,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-19,262,German Bank,NA,NA,NA,2023-09-19 Leroy & Barry,Purse Seine,108,13,2023TagReturns,,Leroy & Barry
 528317,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-19,262,German Bank ,NA,NA,NA,2023-09-19 Fundy Monarch,Purse Seine,171,13,2023TagReturns,,Fundy Monarch
 528317,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-19,262,German Bank ,NA,NA,NA,2023-09-19 Fundy Monarch,Purse Seine,171,13,2023TagReturns,,Fundy Monarch
-528324,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-19,262,German Bank,43.2666666666667,-66.3666666666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,13,2023TagReturns,,Fundy Monarch
-528324,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-19,262,German Bank,43.2666666666667,-66.3666666666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,13,2023TagReturns,,Fundy Monarch
+528324,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-19,262,German Bank,43.26666667,-66.36666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,13,2023TagReturns,,Fundy Monarch
+528324,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-19,262,German Bank,43.26666667,-66.36666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,13,2023TagReturns,,Fundy Monarch
 528334,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Brunswick Provider,Purse Seine,107,9,2023TagReturns,,Brunswick Provider
 528334,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Brunswick Provider,Purse Seine,107,9,2023TagReturns,,Brunswick Provider
 528373,2023-09-06,249,German Bank,43.26472222,-66.35638889,NA,2023-09-19,262,German Bank ,NA,NA,NA,2023-09-19 Brunswick Provider,Purse Seine,47,13,2023TagReturns,,Brunswick Provider
@@ -1953,8 +1953,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 529159,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2023-10-12,285,White Head,NA,NA,NA,2023-10-12 Brunswick Provider,Purse Seine,118,11,2023TagReturns,,Brunswick Provider
 529172,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2023-10-03,276,White Head ,NA,NA,NA,2023-10-03 Brunswick Provider,Purse Seine,56,2,2023TagReturns,,Brunswick Provider
 529172,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2023-10-03,276,White Head ,NA,NA,NA,2023-10-03 Brunswick Provider,Purse Seine,56,2,2023TagReturns,,Brunswick Provider
-529179,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2024-06-26,178,Grand Manan,44.5833333333333,-66.5966666666667,NA,2024-06-26 LEROY & BARRY,Purse Seine,60,269,2024 Tag Returns,,LEROY & BARRY
-529179,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2024-06-26,178,Grand Manan,44.5833333333333,-66.5966666666667,NA,2024-06-26 LEROY & BARRY,Purse Seine,60,269,2024 Tag Returns,,LEROY & BARRY
+529179,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2024-06-26,178,Grand Manan,44.58333333,-66.59666667,NA,2024-06-26 LEROY & BARRY,Purse Seine,60,269,2024 Tag Returns,,LEROY & BARRY
+529179,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2024-06-26,178,Grand Manan,44.58333333,-66.59666667,NA,2024-06-26 LEROY & BARRY,Purse Seine,60,269,2024 Tag Returns,,LEROY & BARRY
 529193,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2023-10-13,286,White Head,NA,NA,NA,2023-10-13 Brunswick Provider,Purse Seine,96,12,2023TagReturns,,Brunswick Provider
 529193,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2023-10-13,286,White Head,NA,NA,NA,2023-10-13 Brunswick Provider,Purse Seine,96,12,2023TagReturns,,Brunswick Provider
 529221,2023-10-01,274,Other,44.63277778,-66.63972222,NA,2023-10-18,291,White Head,NA,NA,NA,2023-10-18 Canada 100,Purse Seine,62,17,2023TagReturns,,Canada 100
@@ -1987,8 +1987,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 529367,2023-10-02,275,Other,44.67416667,-66.65333333,NA,2023-10-03,276,White Head ,NA,NA,NA,2023-10-03 Canada 100,Purse Seine,63,1,2023TagReturns,,Canada 100
 529390,2023-10-02,275,Other,44.67416667,-66.65333333,NA,2023-10-13,286,White Head,NA,NA,NA,2023-10-13 Brunswick Provider,Purse Seine,96,11,2023TagReturns,,Brunswick Provider
 529390,2023-10-02,275,Other,44.67416667,-66.65333333,NA,2023-10-13,286,White Head,NA,NA,NA,2023-10-13 Brunswick Provider,Purse Seine,96,11,2023TagReturns,,Brunswick Provider
-529460,2023-10-04,277,Other,44.36222222,-66.32055556,NA,2024-06-13,165,Grand Manan,44.5833333333333,-66.6016666666667,NA,2024-06-13 LEROY & BARRY,Purse Seine,98,253,2024 Tag Returns,,LEROY & BARRY
-529460,2023-10-04,277,Other,44.36222222,-66.32055556,NA,2024-06-13,165,Grand Manan,44.5833333333333,-66.6016666666667,NA,2024-06-13 LEROY & BARRY,Purse Seine,98,253,2024 Tag Returns,,LEROY & BARRY
+529460,2023-10-04,277,Other,44.36222222,-66.32055556,NA,2024-06-13,165,Grand Manan,44.58333333,-66.60166667,NA,2024-06-13 LEROY & BARRY,Purse Seine,98,253,2024 Tag Returns,,LEROY & BARRY
+529460,2023-10-04,277,Other,44.36222222,-66.32055556,NA,2024-06-13,165,Grand Manan,44.58333333,-66.60166667,NA,2024-06-13 LEROY & BARRY,Purse Seine,98,253,2024 Tag Returns,,LEROY & BARRY
 529626,2023-10-05,278,Other,43.2353,-66.37277778,NA,2023-10-06,279,German Bank,NA,NA,NA,2023-10-06 LADY MELISSA,Purse Seine,17,1,2023TagReturns,,LADY MELISSA
 529626,2023-10-05,278,Other,43.2353,-66.37277778,NA,2023-10-06,279,German Bank,NA,NA,NA,2023-10-06 LADY MELISSA,Purse Seine,17,1,2023TagReturns,,LADY MELISSA
 530003,2023-09-07,250,Scots Bay,45.11111111,-65.10277778,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Fundy Monarch,Purse Seine,165,5,2023TagReturns,,Fundy Monarch
@@ -2035,12 +2035,12 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 532020,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,2,2023TagReturns,,Leroy & Barry
 532029,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,2,2023TagReturns,,Leroy & Barry
 532029,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,2,2023TagReturns,,Leroy & Barry
-532087,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-19,262,German Bank,43.2666666666667,-66.3666666666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,15,2023TagReturns,,Fundy Monarch
-532087,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-19,262,German Bank,43.2666666666667,-66.3666666666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,15,2023TagReturns,,Fundy Monarch
+532087,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-19,262,German Bank,43.26666667,-66.36666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,15,2023TagReturns,,Fundy Monarch
+532087,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-19,262,German Bank,43.26666667,-66.36666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,15,2023TagReturns,,Fundy Monarch
 532110,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,2,2023TagReturns,,Leroy & Barry
 532110,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,2,2023TagReturns,,Leroy & Barry
-532142,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,3,2023TagReturns,,Brunswick Provider
-532142,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,3,2023TagReturns,,Brunswick Provider
+532142,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,3,2023TagReturns,,Brunswick Provider
+532142,2023-09-04,247,German Bank,43.25,-66.35,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,3,2023TagReturns,,Brunswick Provider
 532267,2023-09-11,254,German Bank,43.25,-66.4,NA,2023-09-15,258,German Bank,NA,NA,NA,2023-09-15 Morning Star,Purse Seine,96,4,2023TagReturns,,Morning Star
 532267,2023-09-11,254,German Bank,43.25,-66.4,NA,2023-09-15,258,German Bank,NA,NA,NA,2023-09-15 Morning Star,Purse Seine,96,4,2023TagReturns,,Morning Star
 532275,2023-09-11,254,German Bank,43.25,-66.4,NA,2024-11-01,306,German Bank,NA,NA,NA,2024-11-01 UNKOWN,Purse Seine,NA,417,2024 Tag Returns,,UNKOWN
@@ -2487,8 +2487,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 557922,2023-07-06,187,Other,44.58166667,-66.59333333,NA,2023-10-02,275,Wolves ,NA,NA,NA,2023-10-02 Canada 100,Purse Seine,58,88,2023TagReturns,,Canada 100
 563702,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,9,2023TagReturns,,Brunswick Provider
 563702,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,9,2023TagReturns,,Brunswick Provider
-563703,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,16,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
-563703,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,16,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+563703,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,16,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+563703,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,16,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
 563712,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,9,2023TagReturns,,Brunswick Provider
 563712,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,9,2023TagReturns,,Brunswick Provider
 563721,2023-08-14,226,Other,44.34916667,-66.35805556,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,9,2023TagReturns,,Brunswick Provider
@@ -2503,10 +2503,10 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 563757,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,3,2023TagReturns,,Brunswick Provider
 563764,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,3,2023TagReturns,,Brunswick Provider
 563764,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,3,2023TagReturns,,Brunswick Provider
-563788,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,18,2023TagReturns,,Brunswick Provider
-563788,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,18,2023TagReturns,,Brunswick Provider
-563824,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,18,2023TagReturns,,Brunswick Provider
-563824,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,18,2023TagReturns,,Brunswick Provider
+563788,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,18,2023TagReturns,,Brunswick Provider
+563788,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,18,2023TagReturns,,Brunswick Provider
+563824,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,18,2023TagReturns,,Brunswick Provider
+563824,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,18,2023TagReturns,,Brunswick Provider
 563828,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,3,2023TagReturns,,Brunswick Provider
 563828,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-08-23,235,Scots Bay,45.1,-65.05,NA,2023-08-23 Brunswick Provider,Purse Seine,134,3,2023TagReturns,,Brunswick Provider
 563867,2023-08-20,232,Scots Bay,45.12166667,-65.05638889,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 LADY MELISSA,Purse Seine,34,9,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2529,8 +2529,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564016,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564033,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Canada 100,Purse Seine,107,18,2023TagReturns,,Canada 100
 564033,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Canada 100,Purse Seine,107,18,2023TagReturns,,Canada 100
-564038,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,2,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
-564038,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,2,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+564038,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,2,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+564038,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,2,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
 564043,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564043,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564044,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 LADY MELISSA,Purse Seine,34,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2547,14 +2547,14 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564083,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564084,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Morning Star,Purse Seine,69,1,2023TagReturns,,Morning Star
 564084,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Morning Star,Purse Seine,69,1,2023TagReturns,,Morning Star
-564107,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-06,219,Scots Bay,45.1626666666667,-64.9728333333333,NA,2024-08-06 Canada 100,Purse Seine,106,344,2024 Tag Returns,,Canada 100
-564107,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-06,219,Scots Bay,45.1626666666667,-64.9728333333333,NA,2024-08-06 Canada 100,Purse Seine,106,344,2024 Tag Returns,,Canada 100
+564107,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-06,219,Scots Bay,45.16266667,-64.97283333,NA,2024-08-06 Canada 100,Purse Seine,106,344,2024 Tag Returns,,Canada 100
+564107,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-06,219,Scots Bay,45.16266667,-64.97283333,NA,2024-08-06 Canada 100,Purse Seine,106,344,2024 Tag Returns,,Canada 100
 564111,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564111,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564113,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Morning Star,Purse Seine,69,1,2023TagReturns,,Morning Star
 564113,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Morning Star,Purse Seine,69,1,2023TagReturns,,Morning Star
-564145,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,1,2023TagReturns,,Canada 100
-564145,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,1,2023TagReturns,,Canada 100
+564145,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay ,45.18333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,1,2023TagReturns,,Canada 100
+564145,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay ,45.18333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,1,2023TagReturns,,Canada 100
 564150,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 564150,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 564167,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Canada 100,Purse Seine,102,1,2023TagReturns,,Canada 100
@@ -2563,18 +2563,18 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564172,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564177,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 564177,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
-564179,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-09-17,261,Scots Bay,45.1333333333333,-65.05,NA,2024-09-17 Fundy Monarch,Purse Seine,88,386,2024 Tag Returns,,Fundy Monarch
-564179,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-09-17,261,Scots Bay,45.1333333333333,-65.05,NA,2024-09-17 Fundy Monarch,Purse Seine,88,386,2024 Tag Returns,,Fundy Monarch
+564179,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-09-17,261,Scots Bay,45.13333333,-65.05,NA,2024-09-17 Fundy Monarch,Purse Seine,88,386,2024 Tag Returns,,Fundy Monarch
+564179,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-09-17,261,Scots Bay,45.13333333,-65.05,NA,2024-09-17 Fundy Monarch,Purse Seine,88,386,2024 Tag Returns,,Fundy Monarch
 564193,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 564193,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 564202,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-30,243,Scots Bay,NA,NA,NA,2024-08-30 UNKNOWN,Purse Seine,NA,368,Connors Fish Tag Data 2024,NA,UNKNOWN
 564202,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-30,243,Scots Bay,NA,NA,NA,2024-08-30 UNKNOWN,Purse Seine,NA,368,Connors Fish Tag Data 2024,NA,UNKNOWN
-564204,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-06-25,177,White Head,45.1333333333333,-65.1166666666667,NA,2024-06-25 Brunswick Provider,Purse Seine,69,302,2024 Tag Returns,,Brunswick Provider
-564204,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-06-25,177,White Head,45.1333333333333,-65.1166666666667,NA,2024-06-25 Brunswick Provider,Purse Seine,69,302,2024 Tag Returns,,Brunswick Provider
+564204,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-06-25,177,White Head,45.13333333,-65.11666667,NA,2024-06-25 Brunswick Provider,Purse Seine,69,302,2024 Tag Returns,,Brunswick Provider
+564204,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-06-25,177,White Head,45.13333333,-65.11666667,NA,2024-06-25 Brunswick Provider,Purse Seine,69,302,2024 Tag Returns,,Brunswick Provider
 564208,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 LADY MELISSA,Purse Seine,34,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564208,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 LADY MELISSA,Purse Seine,34,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-564214,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-20,233,Scots Bay,45.1833333333333,-65.9,NA,2024-08-20 Fundy Monarch,Purse Seine,85,358,2024 Tag Returns,,Fundy Monarch
-564214,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-20,233,Scots Bay,45.1833333333333,-65.9,NA,2024-08-20 Fundy Monarch,Purse Seine,85,358,2024 Tag Returns,,Fundy Monarch
+564214,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-20,233,Scots Bay,45.18333333,-65.9,NA,2024-08-20 Fundy Monarch,Purse Seine,85,358,2024 Tag Returns,,Fundy Monarch
+564214,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2024-08-20,233,Scots Bay,45.18333333,-65.9,NA,2024-08-20 Fundy Monarch,Purse Seine,85,358,2024 Tag Returns,,Fundy Monarch
 564219,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-10-13,286,White Head,NA,NA,NA,2023-10-13 Brunswick Provider,Purse Seine,96,46,2023TagReturns,,Brunswick Provider
 564219,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-10-13,286,White Head,NA,NA,NA,2023-10-13 Brunswick Provider,Purse Seine,96,46,2023TagReturns,,Brunswick Provider
 564220,2023-08-28,240,Scots Bay,45.14111111,-65.05194444,NA,2023-10-13,286,White Head,NA,NA,NA,2023-10-13 Brunswick Provider ,Purse Seine,96,46,2023TagReturns,,Brunswick Provider 
@@ -2587,20 +2587,20 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564307,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 564309,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-10-11,284,German Bank ,NA,NA,NA,2023-10-11 Fundy Monarch,Purse Seine,186,43,2023TagReturns,,Fundy Monarch
 564309,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-10-11,284,German Bank ,NA,NA,NA,2023-10-11 Fundy Monarch,Purse Seine,186,43,2023TagReturns,,Fundy Monarch
-564312,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564312,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564312,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564312,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
 564317,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,NA,NA,NA,2023-08-30 Canada 100,Purse Seine,39,1,2023TagReturns,,Canada 100
 564317,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,NA,NA,NA,2023-08-30 Canada 100,Purse Seine,39,1,2023TagReturns,,Canada 100
 564318,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 UNKNOWN,Purse Seine,NA,10,2023TagReturns,,UNKNOWN
 564318,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 UNKNOWN,Purse Seine,NA,10,2023TagReturns,,UNKNOWN
-564319,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-564319,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+564319,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+564319,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
 564321,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-10,253,Scots Bay,NA,NA,NA,2023-09-10 Brunswick Provider,Purse Seine,129,12,2023TagReturns,,Brunswick Provider
 564321,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-10,253,Scots Bay,NA,NA,NA,2023-09-10 Brunswick Provider,Purse Seine,129,12,2023TagReturns,,Brunswick Provider
 564331,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564331,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-564334,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564334,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564334,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564334,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
 564335,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564335,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564341,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-01,244,German Bank,NA,NA,NA,2023-09-01 Unspecified Connors Boat,Purse Seine,NA,3,2023TagReturns,,Unspecified Connors Boat
@@ -2613,12 +2613,12 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564346,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,NA,NA,NA,2023-08-30 Canada 100,Purse Seine,39,1,2023TagReturns,,Canada 100
 564348,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564348,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-564349,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-564349,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-564354,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-564354,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-564358,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564358,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564349,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+564349,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+564354,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+564354,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+564358,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564358,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
 564361,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 UNKNOWN,Purse Seine,NA,10,2023TagReturns,,UNKNOWN
 564361,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 UNKNOWN,Purse Seine,NA,10,2023TagReturns,,UNKNOWN
 564373,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2641,16 +2641,16 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564408,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564410,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564410,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-564411,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564411,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564411,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564411,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
 564412,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 564412,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 564414,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 564414,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
-564416,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-564416,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-564417,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564417,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564416,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+564416,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+564417,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564417,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
 564434,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2024-08-29,242,Scots Bay,NA,NA,NA,2024-08-29 UNKNOWN,Purse Seine,NA,366,Connors Fish Tag Data 2024,NA,UNKNOWN
 564434,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2024-08-29,242,Scots Bay,NA,NA,NA,2024-08-29 UNKNOWN,Purse Seine,NA,366,Connors Fish Tag Data 2024,NA,UNKNOWN
 564441,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2663,14 +2663,14 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564451,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564455,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-26,269,Scots Bay,NA,NA,NA,2023-09-26 Morning Star,Purse Seine,110,28,2023TagReturns,,Morning Star
 564455,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-26,269,Scots Bay,NA,NA,NA,2023-09-26 Morning Star,Purse Seine,110,28,2023TagReturns,,Morning Star
-564456,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-564456,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+564456,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+564456,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
 564458,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564458,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564460,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-01,244,German Bank,NA,NA,NA,2023-09-01 Unspecified Connors Boat,Purse Seine,NA,3,2023TagReturns,,Unspecified Connors Boat
 564460,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-01,244,German Bank,NA,NA,NA,2023-09-01 Unspecified Connors Boat,Purse Seine,NA,3,2023TagReturns,,Unspecified Connors Boat
-564463,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564463,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564463,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564463,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
 564465,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-15,258,Scots Bay ,NA,NA,NA,2023-09-15 Canada 100,Purse Seine ,116,17,2023TagReturns,,Canada 100
 564465,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-15,258,Scots Bay ,NA,NA,NA,2023-09-15 Canada 100,Purse Seine ,116,17,2023TagReturns,,Canada 100
 564474,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2705,14 +2705,14 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564552,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 564553,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564553,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-564554,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564554,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564554,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564554,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
 564555,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564555,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564571,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564571,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-564573,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,1,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
-564573,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,1,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+564573,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,1,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+564573,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,1,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
 564575,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564575,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564576,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine ,129,9,2023TagReturns,,Brunswick Provider
@@ -2725,16 +2725,16 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564579,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564585,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2024-08-12,225,Scots Bay,45.16775,-64.9565,NA,2024-08-12 MORNING STAR,Purse Seine,63,349,2024 Tag Returns,,MORNING STAR
 564585,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2024-08-12,225,Scots Bay,45.16775,-64.9565,NA,2024-08-12 MORNING STAR,Purse Seine,63,349,2024 Tag Returns,,MORNING STAR
-564593,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,1,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
-564593,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,1,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+564593,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,1,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+564593,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,1,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
 564595,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564595,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564597,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564597,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564603,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 564603,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
-564604,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564604,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564604,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564604,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
 564605,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564605,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564611,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2751,10 +2751,10 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564635,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564636,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 564636,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
-564637,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564637,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
-564640,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-564640,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+564637,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564637,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,1,2023TagReturns,,Canada 100
+564640,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+564640,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
 564647,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564647,2023-08-29,241,Scots Bay,45.19805556,-64.85777778,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564651,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2765,8 +2765,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564657,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564659,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564659,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-564665,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
-564665,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
+564665,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
+564665,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
 564667,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564667,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564706,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2777,8 +2777,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564710,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564712,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine ,129,10,2023TagReturns,,Brunswick Provider
 564712,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine ,129,10,2023TagReturns,,Brunswick Provider
-564713,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
-564713,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564713,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564713,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
 564721,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564721,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564722,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2787,8 +2787,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564723,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
 564725,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564725,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
-564740,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-19,262,German Bank,43.2666666666667,-66.3666666666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,22,2023TagReturns,,Fundy Monarch
-564740,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-19,262,German Bank,43.2666666666667,-66.3666666666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,22,2023TagReturns,,Fundy Monarch
+564740,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-19,262,German Bank,43.26666667,-66.36666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,22,2023TagReturns,,Fundy Monarch
+564740,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-19,262,German Bank,43.26666667,-66.36666667,NA,2023-09-19 Fundy Monarch,Purse Seine,116,22,2023TagReturns,,Fundy Monarch
 564744,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564744,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564747,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2799,16 +2799,16 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564749,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
 564754,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
 564754,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
-564756,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,18,2023TagReturns,,Fundy Monarch
-564756,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,18,2023TagReturns,,Fundy Monarch
+564756,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,18,2023TagReturns,,Fundy Monarch
+564756,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,18,2023TagReturns,,Fundy Monarch
 564759,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564759,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
-564761,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
-564761,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564761,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564761,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
 564763,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564763,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-564764,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
-564764,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564764,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564764,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
 564769,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 564769,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 564777,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
@@ -2819,8 +2819,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564780,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564782,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
 564782,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
-564783,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
-564783,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564783,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564783,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
 564785,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564785,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564787,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 LADY MELISSA,Purse Seine,147,10,2023TagReturns,,LADY MELISSA
@@ -2853,8 +2853,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564853,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,15,2023TagReturns,,Morning Star
 564854,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-10-16,289,White Head,NA,NA,NA,2023-10-16 Brunswick Provider,Purse Seine,110,49,2023TagReturns,,Brunswick Provider
 564854,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-10-16,289,White Head,NA,NA,NA,2023-10-16 Brunswick Provider,Purse Seine,110,49,2023TagReturns,,Brunswick Provider
-564864,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
-564864,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564864,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
+564864,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,NA,2023-08-30 Canada 100,Purse Seine,32,2,2023TagReturns,,Canada 100
 564874,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564874,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564875,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay ,NA,NA,NA,2023-08-30 Canada 100,Purse Seine,40,2,2023TagReturns,,Canada 100
@@ -2863,8 +2863,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564879,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564888,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
 564888,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,11,2023TagReturns,,Morning Star
-564891,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
-564891,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
+564891,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
+564891,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
 564895,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564895,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564900,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-26,269,Scots Bay,NA,NA,NA,2023-09-26 Morning Star,Purse Seine,110,29,2023TagReturns,,Morning Star
@@ -2881,8 +2881,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 564929,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-29,272,German Bank ,NA,NA,NA,2023-09-29 Brunswick Provider,Purse Seine,82,32,2023TagReturns,,Brunswick Provider
 564930,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
 564930,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,10,2023TagReturns,,Brunswick Provider
-564937,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
-564937,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
+564937,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
+564937,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,10,2023TagReturns,,Brunswick Provider
 564941,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564941,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 564943,2023-08-28,240,Scots Bay,45.18027778,-64.95611111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
@@ -2913,8 +2913,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 565484,2023-07-03,184,Other,45.26888889,-64.85,NA,2023-10-16,289,White Head,NA,NA,NA,2023-10-16 Brunswick Provider,Purse Seine,110,105,2023TagReturns,,Brunswick Provider
 566638,2023-08-23,235,German Bank,43.48611111,-66.22694444,NA,2025-02-04,35,UNKNOWN,NA,NA,NA,2025-02-04 UNKOWN,Purse Seine,NA,531,2024 Tag Returns,,UNKOWN
 566638,2023-08-23,235,German Bank,43.48611111,-66.22694444,NA,2025-02-04,35,UNKNOWN,NA,NA,NA,2025-02-04 UNKOWN,Purse Seine,NA,531,2024 Tag Returns,,UNKOWN
-566792,2023-08-23,235,German Bank,43.48611111,-66.22694444,NA,2024-06-20,172,Scots Bay,44.68,-66.5666666666667,NA,2024-06-20 Lady Melissa,Purse Seine,61,302,2024 Tag Returns,,Lady Melissa
-566792,2023-08-23,235,German Bank,43.48611111,-66.22694444,NA,2024-06-20,172,Scots Bay,44.68,-66.5666666666667,NA,2024-06-20 Lady Melissa,Purse Seine,61,302,2024 Tag Returns,,Lady Melissa
+566792,2023-08-23,235,German Bank,43.48611111,-66.22694444,NA,2024-06-20,172,Scots Bay,44.68,-66.56666667,NA,2024-06-20 Lady Melissa,Purse Seine,61,302,2024 Tag Returns,,Lady Melissa
+566792,2023-08-23,235,German Bank,43.48611111,-66.22694444,NA,2024-06-20,172,Scots Bay,44.68,-66.56666667,NA,2024-06-20 Lady Melissa,Purse Seine,61,302,2024 Tag Returns,,Lady Melissa
 567024,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,14,2023TagReturns,,Morning Star
 567024,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,14,2023TagReturns,,Morning Star
 567025,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
@@ -2923,14 +2923,14 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 567029,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-09-24,268,Scots Bay,45.165,-64.9785,NA,2024-09-24 Canada 100,Purse Seine,91,392,2024 Tag Returns,,Canada 100
 567037,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 UNKNOWN,Purse Seine,NA,10,2023TagReturns,,UNKNOWN
 567037,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 UNKNOWN,Purse Seine,NA,10,2023TagReturns,,UNKNOWN
-567067,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-08-20,233,Scots Bay,45.1833333333333,-65.9,NA,2024-08-20 Fundy Monarch,Purse Seine,85,357,2024 Tag Returns,,Fundy Monarch
-567067,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-08-20,233,Scots Bay,45.1833333333333,-65.9,NA,2024-08-20 Fundy Monarch,Purse Seine,85,357,2024 Tag Returns,,Fundy Monarch
+567067,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-08-20,233,Scots Bay,45.18333333,-65.9,NA,2024-08-20 Fundy Monarch,Purse Seine,85,357,2024 Tag Returns,,Fundy Monarch
+567067,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-08-20,233,Scots Bay,45.18333333,-65.9,NA,2024-08-20 Fundy Monarch,Purse Seine,85,357,2024 Tag Returns,,Fundy Monarch
 567078,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567078,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567080,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567080,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
-567083,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-567083,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+567083,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+567083,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,7,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
 567092,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567092,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567112,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Fundy Monarch,Purse Seine,165,14,2023TagReturns,,Fundy Monarch
@@ -2951,16 +2951,16 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 567151,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567155,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567155,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
-567157,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2023TagReturns,,Fundy Monarch
-567157,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2023TagReturns,,Fundy Monarch
+567157,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2023TagReturns,,Fundy Monarch
+567157,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2023TagReturns,,Fundy Monarch
 567159,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567159,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567173,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567173,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567174,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567174,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
-567176,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-567176,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567176,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567176,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
 567187,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567187,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567190,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
@@ -2971,30 +2971,30 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 567193,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567195,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567195,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
-567199,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-567199,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-567200,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-567200,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567199,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567199,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567200,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567200,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
 567202,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,14,2023TagReturns,,Morning Star
 567202,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,14,2023TagReturns,,Morning Star
 567203,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567203,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
-567207,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
-567207,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+567207,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+567207,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
 567213,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 LADY JANICE II,Purse Seine,147,9,2023TagReturns,,LADY JANICE II
 567213,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 LADY JANICE II,Purse Seine,147,9,2023TagReturns,,LADY JANICE II
 567215,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567215,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567218,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-09-17,261,UNKNOWN,NA,NA,NA,2024-09-17 UNKOWN,Purse Seine,NA,385,2024 Tag Returns,,UNKOWN
 567218,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-09-17,261,UNKNOWN,NA,NA,NA,2024-09-17 UNKOWN,Purse Seine,NA,385,2024 Tag Returns,,UNKOWN
-567221,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-567221,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-567224,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
-567224,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567221,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567221,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567224,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
+567224,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,9,2023TagReturns,,Brunswick Provider
 567225,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 567225,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
-567226,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-08-22,235,Scots Bay,44.0666666666667,-65.0666666666667,NA,2024-08-22 Brunswick Provider,Purse Seine,115,359,2024 Tag Returns,,Brunswick Provider
-567226,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-08-22,235,Scots Bay,44.0666666666667,-65.0666666666667,NA,2024-08-22 Brunswick Provider,Purse Seine,115,359,2024 Tag Returns,,Brunswick Provider
+567226,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-08-22,235,Scots Bay,44.06666667,-65.06666667,NA,2024-08-22 Brunswick Provider,Purse Seine,115,359,2024 Tag Returns,,Brunswick Provider
+567226,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2024-08-22,235,Scots Bay,44.06666667,-65.06666667,NA,2024-08-22 Brunswick Provider,Purse Seine,115,359,2024 Tag Returns,,Brunswick Provider
 567228,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567228,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 567237,2023-08-29,241,Scots Bay,45.20138889,-64.88638889,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
@@ -3033,12 +3033,12 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 567423,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,German Bank ,NA,NA,NA,2023-09-05 Fundy Monarch,Purse Seine,216,2,2023TagReturns,,Fundy Monarch
 567425,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-19,262,German Bank ,NA,NA,NA,2023-09-19 Fundy Monarch,Purse Seine,171,16,2023TagReturns,,Fundy Monarch
 567425,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-19,262,German Bank ,NA,NA,NA,2023-09-19 Fundy Monarch,Purse Seine,171,16,2023TagReturns,,Fundy Monarch
-567428,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,4,2023TagReturns,,Brunswick Provider
-567428,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,4,2023TagReturns,,Brunswick Provider
+567428,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,4,2023TagReturns,,Brunswick Provider
+567428,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,4,2023TagReturns,,Brunswick Provider
 567435,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 LADY MELISSA,Purse Seine,94,4,2023TagReturns,,LADY MELISSA
 567435,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 LADY MELISSA,Purse Seine,94,4,2023TagReturns,,LADY MELISSA
-567442,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,2,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-567442,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,2,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+567442,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,2,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+567442,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,2,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
 567443,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567443,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567454,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
@@ -3051,22 +3051,22 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 567461,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-18,261,Seal Island,NA,NA,NA,2023-09-18 JANICE/SEALIFE II MIXED,Purse Seine,105,15,2023TagReturns,,JANICE/SEALIFE II MIXED
 567462,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 LADY MELISSA,Purse Seine,148,3,2023TagReturns,,LADY MELISSA
 567462,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 LADY MELISSA,Purse Seine,148,3,2023TagReturns,,LADY MELISSA
-567465,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,2,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-567465,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,2,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+567465,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,2,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+567465,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,2,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
 567466,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 LADY MELISSA,Purse Seine,148,3,2023TagReturns,,LADY MELISSA
 567466,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 LADY MELISSA,Purse Seine,148,3,2023TagReturns,,LADY MELISSA
 567475,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567475,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567481,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567481,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
-567493,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,12,2023TagReturns,,Fundy Monarch
-567493,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,12,2023TagReturns,,Fundy Monarch
+567493,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,12,2023TagReturns,,Fundy Monarch
+567493,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,12,2023TagReturns,,Fundy Monarch
 567494,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567494,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567504,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Brunswick Provider,Purse Seine,107,12,2023TagReturns,,Brunswick Provider
 567504,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Brunswick Provider,Purse Seine,107,12,2023TagReturns,,Brunswick Provider
-567510,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,4,2023TagReturns,,Brunswick Provider
-567510,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,4,2023TagReturns,,Brunswick Provider
+567510,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,4,2023TagReturns,,Brunswick Provider
+567510,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,4,2023TagReturns,,Brunswick Provider
 567512,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-10-05,278,White Head,NA,NA,NA,2023-10-05 Fundy Monarch,Purse Seine,123,32,2023TagReturns,,Fundy Monarch
 567512,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-10-05,278,White Head,NA,NA,NA,2023-10-05 Fundy Monarch,Purse Seine,123,32,2023TagReturns,,Fundy Monarch
 567515,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 LADY MELISSA,Purse Seine,148,3,2023TagReturns,,LADY MELISSA
@@ -3083,12 +3083,12 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 567558,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Brunswick Provider,Purse Seine,107,12,2023TagReturns,,Brunswick Provider
 567564,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-19,262,German Bank ,NA,NA,NA,2023-09-19 Brunswick Provider,Purse Seine,47,16,2023TagReturns,,Brunswick Provider
 567564,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-19,262,German Bank ,NA,NA,NA,2023-09-19 Brunswick Provider,Purse Seine,47,16,2023TagReturns,,Brunswick Provider
-567565,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-25,268,Seal Island,43.2933333333333,-66.1466666666667,NA,2023-09-25 Brunswick Provider,Purse Seine,118,22,2023TagReturns,,Brunswick Provider
-567565,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-25,268,Seal Island,43.2933333333333,-66.1466666666667,NA,2023-09-25 Brunswick Provider,Purse Seine,118,22,2023TagReturns,,Brunswick Provider
+567565,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-25,268,Seal Island,43.29333333,-66.14666667,NA,2023-09-25 Brunswick Provider,Purse Seine,118,22,2023TagReturns,,Brunswick Provider
+567565,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-25,268,Seal Island,43.29333333,-66.14666667,NA,2023-09-25 Brunswick Provider,Purse Seine,118,22,2023TagReturns,,Brunswick Provider
 567566,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-21,264,German Bank ,NA,NA,NA,2023-09-21 Fundy Monarch,Purse Seine,194,18,2023TagReturns,,Fundy Monarch
 567566,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-21,264,German Bank ,NA,NA,NA,2023-09-21 Fundy Monarch,Purse Seine,194,18,2023TagReturns,,Fundy Monarch
-567570,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,3,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
-567570,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,3,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+567570,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,3,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+567570,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,3,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
 567576,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567576,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,3,2023TagReturns,,Leroy & Barry
 567580,2023-09-03,246,German Bank,43.27138889,-66.37361111,NA,2023-09-15,258,Scots Bay,NA,NA,NA,2023-09-15 Fundy Monarch,Purse Seine,165,12,2023TagReturns,,Fundy Monarch
@@ -3129,8 +3129,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 567858,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2023-09-25,268,Scots Bay ,NA,NA,NA,2023-09-25 Brunswick Provider,Purse Seine,126,15,2023TagReturns,,Brunswick Provider
 567863,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2023-09-26,269,Scots Bay,NA,NA,NA,2023-09-26 Canada 100,Purse Seine ,136,16,2023TagReturns,,Canada 100
 567863,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2023-09-26,269,Scots Bay,NA,NA,NA,2023-09-26 Canada 100,Purse Seine ,136,16,2023TagReturns,,Canada 100
-567880,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2024-09-19,263,Scots Bay,45.1166666666667,-65.05,NA,2024-09-19 Canada 100,Purse Seine,124,375,2024 Tag Returns,,Canada 100
-567880,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2024-09-19,263,Scots Bay,45.1166666666667,-65.05,NA,2024-09-19 Canada 100,Purse Seine,124,375,2024 Tag Returns,,Canada 100
+567880,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2024-09-19,263,Scots Bay,45.11666667,-65.05,NA,2024-09-19 Canada 100,Purse Seine,124,375,2024 Tag Returns,,Canada 100
+567880,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2024-09-19,263,Scots Bay,45.11666667,-65.05,NA,2024-09-19 Canada 100,Purse Seine,124,375,2024 Tag Returns,,Canada 100
 567883,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2023-09-25,268,Scots Bay,NA,NA,NA,2023-09-25 Brunswick Provider,Purse Seine,126,15,2023TagReturns,,Brunswick Provider
 567883,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2023-09-25,268,Scots Bay,NA,NA,NA,2023-09-25 Brunswick Provider,Purse Seine,126,15,2023TagReturns,,Brunswick Provider
 567921,2023-09-10,253,Scots Bay,45.13833333,-65.0175,NA,2023-09-26,269,Scots Bay,NA,NA,NA,2023-09-26 Morning Star,Purse Seine,110,16,2023TagReturns,,Morning Star
@@ -3153,10 +3153,10 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 569050,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 569054,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 569054,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
-569057,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-15,258,UNKNOWN,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2024 Tag Returns,Used FM as Connors vessel that had the biggest catch on the day.,Fundy Monarch
-569057,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-15,258,UNKNOWN,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2024 Tag Returns,Used FM as Connors vessel that had the biggest catch on the day.,Fundy Monarch
-569073,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
-569073,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-06,249,German Bank,43.25,-66.3833333333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+569057,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-15,258,UNKNOWN,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2024 Tag Returns,Used FM as Connors vessel that had the biggest catch on the day.,Fundy Monarch
+569057,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-15,258,UNKNOWN,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2024 Tag Returns,Used FM as Connors vessel that had the biggest catch on the day.,Fundy Monarch
+569073,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
+569073,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-06,249,German Bank,43.25,-66.38333333,NA,2023-09-06 Brunswick Provider,Purse Seine,122,8,2023TagReturns,Used BP as it had the biggest catch that day of connors boats.,Brunswick Provider
 569079,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-29,272,German Bank ,NA,NA,NA,2023-09-29 Brunswick Provider,Purse Seine,82,31,2023TagReturns,,Brunswick Provider
 569079,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-29,272,German Bank ,NA,NA,NA,2023-09-29 Brunswick Provider,Purse Seine,82,31,2023TagReturns,,Brunswick Provider
 569083,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
@@ -3165,8 +3165,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 569115,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,9,2023TagReturns,,Brunswick Provider
 569124,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
 569124,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
-569147,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2023TagReturns,,Fundy Monarch
-569147,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2023TagReturns,,Fundy Monarch
+569147,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2023TagReturns,,Fundy Monarch
+569147,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,17,2023TagReturns,,Fundy Monarch
 569151,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 569151,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,1,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 569157,2023-08-29,241,Scots Bay,45.15777778,-65.03361111,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,10,2023TagReturns,,Morning Star
@@ -3183,8 +3183,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 569480,2023-08-30,242,Other,44.295,-66.42,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Fundy Monarch,Purse Seine,165,13,2023TagReturns,,Fundy Monarch
 569499,2023-08-30,242,Other,44.295,-66.42,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 LADY JANICE II,Purse Seine,147,8,2023TagReturns,,LADY JANICE II
 569499,2023-08-30,242,Other,44.295,-66.42,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 LADY JANICE II,Purse Seine,147,8,2023TagReturns,,LADY JANICE II
-569507,2023-08-30,242,Other,44.295,-66.42,NA,2024-08-12,225,Scots Bay,45.0666666666667,-65,NA,2024-08-12 Brunswick Provider,Purse Seine,102,348,2024 Tag Returns,,Brunswick Provider
-569507,2023-08-30,242,Other,44.295,-66.42,NA,2024-08-12,225,Scots Bay,45.0666666666667,-65,NA,2024-08-12 Brunswick Provider,Purse Seine,102,348,2024 Tag Returns,,Brunswick Provider
+569507,2023-08-30,242,Other,44.295,-66.42,NA,2024-08-12,225,Scots Bay,45.06666667,-65,NA,2024-08-12 Brunswick Provider,Purse Seine,102,348,2024 Tag Returns,,Brunswick Provider
+569507,2023-08-30,242,Other,44.295,-66.42,NA,2024-08-12,225,Scots Bay,45.06666667,-65,NA,2024-08-12 Brunswick Provider,Purse Seine,102,348,2024 Tag Returns,,Brunswick Provider
 569529,2023-08-30,242,Other,44.295,-66.42,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,9,2023TagReturns,,Morning Star
 569529,2023-08-30,242,Other,44.295,-66.42,NA,2023-09-08,251,Scots Bay,NA,NA,NA,2023-09-08 Morning Star,Purse Seine,119,9,2023TagReturns,,Morning Star
 569550,2023-08-30,242,Other,44.295,-66.42,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Fundy Monarch,Purse Seine,165,13,2023TagReturns,,Fundy Monarch
@@ -3225,8 +3225,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 572419,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,3,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 572422,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Morning Star,Purse Seine,69,2,2023TagReturns,,Morning Star
 572422,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Morning Star,Purse Seine,69,2,2023TagReturns,,Morning Star
-572426,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,11,2023TagReturns,,Brunswick Provider
-572426,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-09-07,250,Scots Bay ,45.1333333333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,11,2023TagReturns,,Brunswick Provider
+572426,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,11,2023TagReturns,,Brunswick Provider
+572426,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-09-07,250,Scots Bay ,45.13333333,-65,NA,2023-09-07 Brunswick Provider,Purse Seine,98,11,2023TagReturns,,Brunswick Provider
 572434,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Canada 100,Purse Seine,102,2,2023TagReturns,,Canada 100
 572434,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 Canada 100,Purse Seine,102,2,2023TagReturns,,Canada 100
 572437,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-09-15,258,German Bank ,NA,NA,NA,2023-09-15 Brunswick Provider,Purse Seine,107,19,2023TagReturns,,Brunswick Provider
@@ -3241,8 +3241,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 572460,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-30,242,Scots Bay,NA,NA,NA,2023-08-30 LADY MELISSA,Purse Seine,74,3,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 572481,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,11,2023TagReturns,,Brunswick Provider
 572481,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 Brunswick Provider,Purse Seine,129,11,2023TagReturns,,Brunswick Provider
-572482,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,2,2023TagReturns,,Canada 100
-572482,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,2,2023TagReturns,,Canada 100
+572482,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay ,45.18333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,2,2023TagReturns,,Canada 100
+572482,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay ,45.18333333,-65.05,NA,2023-08-29 Canada 100,Purse Seine,29,2,2023TagReturns,,Canada 100
 572488,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 LADY MELISSA,Purse Seine,34,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 572488,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,NA,2023-08-29,241,Scots Bay,NA,NA,NA,2023-08-29 LADY MELISSA,Purse Seine,34,2,2023TagReturns,Scots Bay (Area 8),LADY MELISSA
 572780,2023-08-29,241,German Bank,43.28722222,-66.38833333,NA,2023-08-30,242,German Bank,NA,NA,NA,2023-08-30 LADY JANICE II,Purse Seine,63,1,2023TagReturns,German Bank (Area 7),LADY JANICE II
@@ -3309,10 +3309,10 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 577411,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,2,2023TagReturns,,Leroy & Barry
 577420,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 LADY MELISSA,Purse Seine,94,3,2023TagReturns,,LADY MELISSA
 577420,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 LADY MELISSA,Purse Seine,94,3,2023TagReturns,,LADY MELISSA
-577445,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,11,2023TagReturns,,Fundy Monarch
-577445,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,11,2023TagReturns,,Fundy Monarch
-577472,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,1,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
-577472,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-05,248,Seal Island,43.2666666666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,1,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+577445,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,11,2023TagReturns,,Fundy Monarch
+577445,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,11,2023TagReturns,,Fundy Monarch
+577472,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,1,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
+577472,2023-09-04,247,German Bank,43.25972222,-66.37611111,NA,2023-09-05,248,Seal Island,43.26666667,-66.35,NA,2023-09-05 Fundy Monarch,Purse Seine,185,1,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Fundy Monarch
 577556,2023-09-04,247,German Bank,43.25055556,-66.38055556,NA,2023-09-19,262,German Bank,NA,NA,NA,2023-09-19 Leroy & Barry,Purse Seine,108,15,2023TagReturns,,Leroy & Barry
 577556,2023-09-04,247,German Bank,43.25055556,-66.38055556,NA,2023-09-19,262,German Bank,NA,NA,NA,2023-09-19 Leroy & Barry,Purse Seine,108,15,2023TagReturns,,Leroy & Barry
 577577,2023-09-04,247,German Bank,43.25055556,-66.38055556,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 LADY MELISSA,Purse Seine,148,2,2023TagReturns,,LADY MELISSA
@@ -3333,8 +3333,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 577765,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Fundy Monarch,Purse Seine,165,6,2023TagReturns,,Fundy Monarch
 577774,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 SEALIFE II,Purse Seine,29,1,2023TagReturns,,SEALIFE II
 577774,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-07,250,Scots Bay,NA,NA,NA,2023-09-07 SEALIFE II,Purse Seine,29,1,2023TagReturns,,SEALIFE II
-577781,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2024-09-26,270,Scots Bay,45.1333333333333,-65.1166666666667,NA,2024-09-26 Brunswick Provider,Purse Seine,70,386,2024 Tag Returns,,Brunswick Provider
-577781,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2024-09-26,270,Scots Bay,45.1333333333333,-65.1166666666667,NA,2024-09-26 Brunswick Provider,Purse Seine,70,386,2024 Tag Returns,,Brunswick Provider
+577781,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2024-09-26,270,Scots Bay,45.13333333,-65.11666667,NA,2024-09-26 Brunswick Provider,Purse Seine,70,386,2024 Tag Returns,,Brunswick Provider
+577781,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2024-09-26,270,Scots Bay,45.13333333,-65.11666667,NA,2024-09-26 Brunswick Provider,Purse Seine,70,386,2024 Tag Returns,,Brunswick Provider
 577797,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2024-08-29,242,Scots Bay,NA,NA,NA,2024-08-29 UNKNOWN,Purse Seine,NA,358,Connors Fish Tag Data 2024,NA,UNKNOWN
 577797,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2024-08-29,242,Scots Bay,NA,NA,NA,2024-08-29 UNKNOWN,Purse Seine,NA,358,Connors Fish Tag Data 2024,NA,UNKNOWN
 577836,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-11,254,Scots Bay,NA,NA,NA,2023-09-11 Lady Melissa,Purse Seine,NA,5,2023TagReturns,,Lady Melissa
@@ -3365,14 +3365,14 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 577933,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Brunswick Provider,Purse Seine,11,6,2023TagReturns,,Brunswick Provider
 577934,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,6,2023TagReturns,,Morning Star
 577934,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,6,2023TagReturns,,Morning Star
-577946,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,9,2023TagReturns,,Fundy Monarch
-577946,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-15,258,German Bank,43.25,-66.3666666666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,9,2023TagReturns,,Fundy Monarch
+577946,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,9,2023TagReturns,,Fundy Monarch
+577946,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,NA,2023-09-15,258,German Bank,43.25,-66.36666667,NA,2023-09-15 Fundy Monarch,Purse Seine,108,9,2023TagReturns,,Fundy Monarch
 578202,2023-09-14,257,German Bank,43.3075,-66.4,NA,2023-09-19,262,German Bank,NA,NA,NA,2023-09-19 Leroy & Barry,Purse Seine,108,5,2023TagReturns,,Leroy & Barry
 578202,2023-09-14,257,German Bank,43.3075,-66.4,NA,2023-09-19,262,German Bank,NA,NA,NA,2023-09-19 Leroy & Barry,Purse Seine,108,5,2023TagReturns,,Leroy & Barry
 578413,2023-09-14,257,German Bank,43.3075,-66.4,NA,2023-09-18,261,German Bank,NA,NA,NA,2023-09-18 Morning Star,Purse Seine,121,4,2023TagReturns,,Morning Star
 578413,2023-09-14,257,German Bank,43.3075,-66.4,NA,2023-09-18,261,German Bank,NA,NA,NA,2023-09-18 Morning Star,Purse Seine,121,4,2023TagReturns,,Morning Star
-578578,2023-09-04,247,German Bank,43.25305556,-66.36638889,NA,2023-09-25,268,Seal Island,43.2933333333333,-66.1466666666667,NA,2023-09-25 Brunswick Provider,Purse Seine,118,21,2023TagReturns,,Brunswick Provider
-578578,2023-09-04,247,German Bank,43.25305556,-66.36638889,NA,2023-09-25,268,Seal Island,43.2933333333333,-66.1466666666667,NA,2023-09-25 Brunswick Provider,Purse Seine,118,21,2023TagReturns,,Brunswick Provider
+578578,2023-09-04,247,German Bank,43.25305556,-66.36638889,NA,2023-09-25,268,Seal Island,43.29333333,-66.14666667,NA,2023-09-25 Brunswick Provider,Purse Seine,118,21,2023TagReturns,,Brunswick Provider
+578578,2023-09-04,247,German Bank,43.25305556,-66.36638889,NA,2023-09-25,268,Seal Island,43.29333333,-66.14666667,NA,2023-09-25 Brunswick Provider,Purse Seine,118,21,2023TagReturns,,Brunswick Provider
 578599,2023-09-04,247,German Bank,43.25305556,-66.36638889,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 Leroy & Barry,Purse Seine,110,3,2023TagReturns,,Leroy & Barry
 578599,2023-09-04,247,German Bank,43.25305556,-66.36638889,NA,2023-09-07,250,German Bank,NA,NA,NA,2023-09-07 Leroy & Barry,Purse Seine,110,3,2023TagReturns,,Leroy & Barry
 578643,2023-09-04,247,German Bank,43.25305556,-66.36638889,NA,2023-09-06,249,German Bank,NA,NA,NA,2023-09-06 Leroy & Barry,Purse Seine,102,2,2023TagReturns,,Leroy & Barry
@@ -3389,8 +3389,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 578830,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 LADY JANICE II,Purse Seine,42,5,2023TagReturns,,LADY JANICE II
 578846,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,5,2023TagReturns,,Morning Star
 578846,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Morning Star,Purse Seine,94,5,2023TagReturns,,Morning Star
-578866,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-11,254,Scots Bay,45.1166666666667,-65.0333333333333,NA,2023-09-11 Fundy Monarch,Purse Seine,152,4,2023TagReturns,,Fundy Monarch
-578866,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-11,254,Scots Bay,45.1166666666667,-65.0333333333333,NA,2023-09-11 Fundy Monarch,Purse Seine,152,4,2023TagReturns,,Fundy Monarch
+578866,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-11,254,Scots Bay,45.11666667,-65.03333333,NA,2023-09-11 Fundy Monarch,Purse Seine,152,4,2023TagReturns,,Fundy Monarch
+578866,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-11,254,Scots Bay,45.11666667,-65.03333333,NA,2023-09-11 Fundy Monarch,Purse Seine,152,4,2023TagReturns,,Fundy Monarch
 578869,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Brunswick Provider,Purse Seine,11,5,2023TagReturns,,Brunswick Provider
 578869,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2023-09-12,255,Scots Bay,NA,NA,NA,2023-09-12 Brunswick Provider,Purse Seine,11,5,2023TagReturns,,Brunswick Provider
 578873,2023-09-07,250,Scots Bay,45.11333333,-65.09944444,NA,2024-08-30,243,Scots Bay,NA,NA,NA,2024-08-30 UNKNOWN,Purse Seine,NA,358,Connors Fish Tag Data 2024,NA,UNKNOWN
@@ -3635,13 +3635,13 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,Vessel,returnedDate,returnedJulian,returnedAr
 603527,2022-09-12,255,German Bank,43.23446667,-66.34903333,NA,2022-09-14,257,German Bank,NA,NA,NA,2022-09-14 Brunswick Provider,Purse Seine,125,2,ConnorsReturns2022.csv,NA,Brunswick Provider
 603546,2022-09-12,255,German Bank,43.23446667,-66.34903333,NA,2022-09-14,257,German Bank,NA,NA,NA,2022-09-14 Brunswick Provider,Purse Seine,125,2,ConnorsReturns2022.csv,NA,Brunswick Provider
 603546,2022-09-12,255,German Bank,43.23446667,-66.34903333,NA,2022-09-14,257,German Bank,NA,NA,NA,2022-09-14 Brunswick Provider,Purse Seine,125,2,ConnorsReturns2022.csv,NA,Brunswick Provider
-603551,2022-09-12,255,German Bank,43.23446667,-66.34903333,NA,2023-08-28,240,Scots Bay,45.1333333333333,-65.05,NA,2023-08-28 Fundy Monarch,Purse Seine,107,350,2023TagReturns,,Fundy Monarch
-603551,2022-09-12,255,German Bank,43.23446667,-66.34903333,NA,2023-08-28,240,Scots Bay,45.1333333333333,-65.05,NA,2023-08-28 Fundy Monarch,Purse Seine,107,350,2023TagReturns,,Fundy Monarch
+603551,2022-09-12,255,German Bank,43.23446667,-66.34903333,NA,2023-08-28,240,Scots Bay,45.13333333,-65.05,NA,2023-08-28 Fundy Monarch,Purse Seine,107,350,2023TagReturns,,Fundy Monarch
+603551,2022-09-12,255,German Bank,43.23446667,-66.34903333,NA,2023-08-28,240,Scots Bay,45.13333333,-65.05,NA,2023-08-28 Fundy Monarch,Purse Seine,107,350,2023TagReturns,,Fundy Monarch
 603644,2022-09-13,256,German Bank,43.25433333,-66.39785,NA,2022-09-19,262,German Bank,NA,NA,NA,2022-09-19 Leroy & Barry II,Purse Seine,102,6,ScotiaGardenReturns2022.csv,NA,Leroy & Barry II
 603644,2022-09-13,256,German Bank,43.25433333,-66.39785,NA,2022-09-19,262,German Bank,NA,NA,NA,2022-09-19 Leroy & Barry II,Purse Seine,102,6,ScotiaGardenReturns2022.csv,NA,Leroy & Barry II
 603692,2022-09-13,256,German Bank,43.25433333,-66.39785,NA,2023-08-31,243,UNKNOWN,NA,NA,NA,2023-08-31 UNKOWN,Purse Seine,NA,352,2024 Tag Returns,,UNKOWN
 603692,2022-09-13,256,German Bank,43.25433333,-66.39785,NA,2023-08-31,243,UNKNOWN,NA,NA,NA,2023-08-31 UNKOWN,Purse Seine,NA,352,2024 Tag Returns,,UNKOWN
 603829,2022-09-13,256,German Bank,43.29043333,-66.4312,NA,2022-09-21,264,Seal Island,NA,NA,NA,2022-09-21 Morning Star,Purse Seine,106,8,ScotiaGardenReturns2022.csv,NA,Morning Star
 603829,2022-09-13,256,German Bank,43.29043333,-66.4312,NA,2022-09-21,264,Seal Island,NA,NA,NA,2022-09-21 Morning Star,Purse Seine,106,8,ScotiaGardenReturns2022.csv,NA,Morning Star
-603928,2022-09-13,256,German Bank,43.29043333,-66.4312,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,351,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
-603928,2022-09-13,256,German Bank,43.29043333,-66.4312,NA,2023-08-30,242,UNKNOWN,43.264,-66.3456666666667,NA,2023-08-30 Canada 100,Purse Seine,32,351,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+603928,2022-09-13,256,German Bank,43.29043333,-66.4312,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,351,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
+603928,2022-09-13,256,German Bank,43.29043333,-66.4312,NA,2023-08-30,242,UNKNOWN,43.264,-66.34566667,NA,2023-08-30 Canada 100,Purse Seine,32,351,2024 Tag Returns,Used C1 as Connors only vessel out that day.,Canada 100
