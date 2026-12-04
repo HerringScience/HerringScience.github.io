@@ -10,8 +10,8 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,returnedDate,returnedJulian,returnedArea,retu
 522931,2022-08-24,236,German Bank,43.289,-66.368317,2022-08-22,234,Scots Bay,NA,NA,Lady Janice II,2022-08-22 Lady Janice II,Purse Seine,NA,-2,ComeauReturns2022.csv,NA,Days at large < 0 ( -2 )
 522937,2022-08-24,236,German Bank,43.289,-66.368317,2022-08-18,230,Scots Bay,NA,NA,Morning Star,2022-08-18 Morning Star,Purse Seine,113,-6,DFOmailedin2023.csv,NA,Days at large < 0 ( -6 )
 528653,2023-09-11,254,Scots Bay,45.14333333,-65.03972222,2023-08-29,241,UNKNOWN,NA,NA,Canada 100,2023-08-29 Canada 100,Purse Seine,82,-13,2024 Tag Returns,Used C1 as Connors vessel that had the biggest catch.,Days at large < 0 ( -13 )
-528707,2023-09-11,254,Scots Bay,45.14333333,-65.03972222,2023-08-29,241,Scots Bay ,45.1833333333333,-65.05,Canada 100,2023-08-29 Canada 100,Purse Seine,29,-13,2023TagReturns,,Days at large < 0 ( -13 )
-532075,2023-09-04,247,German Bank,43.25,-66.35,2023-08-30,242,Scots Bay ,45.1833333333333,-64.8833333333333,Canada 100,2023-08-30 Canada 100,Purse Seine,32,-5,2023TagReturns,,Days at large < 0 ( -5 )
+528707,2023-09-11,254,Scots Bay,45.14333333,-65.03972222,2023-08-29,241,Scots Bay ,45.18333333,-65.05,Canada 100,2023-08-29 Canada 100,Purse Seine,29,-13,2023TagReturns,,Days at large < 0 ( -13 )
+532075,2023-09-04,247,German Bank,43.25,-66.35,2023-08-30,242,Scots Bay ,45.18333333,-64.88333333,Canada 100,2023-08-30 Canada 100,Purse Seine,32,-5,2023TagReturns,,Days at large < 0 ( -5 )
 533396,2023-09-27,270,German Bank,43.20638889,-66.2886,2023-09-26,269,Scots Bay,NA,NA,Canada 100,2023-09-26 Canada 100,Purse Seine,NA,-1,2023TagReturns,,Days at large < 0 ( -1 )
 563708,NA,NA,NA,NA,NA,NA,NA,UNKNOWN,NA,NA,UNKNOWN,NA UNKNOWN,Purse Seine,NA,NA,Connors Fish Tag Data 2024,NA,Invalid returned Date
 563731,NA,NA,NA,NA,NA,NA,NA,UNKNOWN,NA,NA,UNKNOWN,NA UNKNOWN,Purse Seine,NA,NA,Connors Fish Tag Data 2024,NA,Invalid returned Date
@@ -31,16 +31,83 @@ Tag_Num,Date,Julian,Ground,Lat,Lon,returnedDate,returnedJulian,returnedArea,retu
 567482,2023-09-03,246,German Bank,43.27138889,-66.37361111,2023-09-01,244,German Bank,NA,NA,Unspecified Connors Boat,2023-09-01 Unspecified Connors Boat,Purse Seine,NA,-2,2023TagReturns,,Days at large < 0 ( -2 )
 567627,NA,NA,NA,NA,NA,NA,NA,UNKNOWN,NA,NA,UNKNOWN,NA UNKNOWN,Purse Seine,NA,NA,Connors Fish Tag Data 2024,NA,Invalid returned Date
 567881,NA,NA,NA,NA,NA,NA,NA,UNKNOWN,NA,NA,UNKNOWN,NA UNKNOWN,Purse Seine,NA,NA,Connors Fish Tag Data 2024,NA,Invalid returned Date
-567923,2023-09-10,253,Scots Bay,45.13833333,-65.0175,2023-09-05,248,Seal Island,43.2666666666667,-66.35,Fundy Monarch,2023-09-05 Fundy Monarch,Purse Seine,185,-5,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Days at large < 0 ( -5 )
+567923,2023-09-10,253,Scots Bay,45.13833333,-65.0175,2023-09-05,248,Seal Island,43.26666667,-66.35,Fundy Monarch,2023-09-05 Fundy Monarch,Purse Seine,185,-5,2023TagReturns,Used FM as it had the biggest catch that day of connors boats.,Days at large < 0 ( -5 )
 569623,NA,NA,NA,NA,NA,NA,NA,UNKNOWN,NA,NA,UNKNOWN,NA UNKNOWN,Purse Seine,NA,NA,Connors Fish Tag Data 2024,NA,Invalid returned Date
 569804,2023-09-12,255,Other,44.29472222,-66.34027778,2023-09-11,254,Scots Bay ,NA,NA,Fundy Monarch,2023-09-11 Fundy Monarch,Purse Seine,165,-1,2023TagReturns,,Days at large < 0 ( -1 )
 572411,2023-08-27,239,Scots Bay,45.13527778,-65.06972222,2023-06-01,152,UNKNOWN,NA,NA,UNKNOWN,2023-06-01 UNKNOWN,Purse Seine,NA,-87,2023TagReturns,,Days at large < 0 ( -87 )
 572457,NA,NA,NA,NA,NA,NA,NA,UNKNOWN,NA,NA,UNKNOWN,NA UNKNOWN,Purse Seine,NA,NA,Connors Fish Tag Data 2024,NA,Invalid returned Date
 572490,NA,NA,NA,NA,NA,NA,NA,UNKNOWN,NA,NA,UNKNOWN,NA UNKNOWN,Purse Seine,NA,NA,Connors Fish Tag Data 2024,NA,Invalid returned Date
-572673,2023-08-29,241,German Bank,43.24111111,-66.34,2023-08-28,240,Scots Bay,45.1333333333333,-65.05,Fundy Monarch,2023-08-28 Fundy Monarch,Purse Seine,107,-1,2023TagReturns,,Days at large < 0 ( -1 )
-574694,2023-09-21,264,German Bank,43.32944444,-66.37888889,2023-09-15,258,German Bank,43.25,-66.3666666666667,Fundy Monarch,2023-09-15 Fundy Monarch,Purse Seine,108,-6,2023TagReturns,,Days at large < 0 ( -6 )
+572673,2023-08-29,241,German Bank,43.24111111,-66.34,2023-08-28,240,Scots Bay,45.13333333,-65.05,Fundy Monarch,2023-08-28 Fundy Monarch,Purse Seine,107,-1,2023TagReturns,,Days at large < 0 ( -1 )
+574694,2023-09-21,264,German Bank,43.32944444,-66.37888889,2023-09-15,258,German Bank,43.25,-66.36666667,Fundy Monarch,2023-09-15 Fundy Monarch,Purse Seine,108,-6,2023TagReturns,,Days at large < 0 ( -6 )
 575814,NA,NA,NA,NA,NA,NA,NA,UNKNOWN,NA,NA,UNKNOWN,NA UNKNOWN,Purse Seine,NA,NA,Connors Fish Tag Data 2024,NA,Invalid returned Date
 577864,2023-09-06,249,Scots Bay,45.15833333,-65.01138889,2023-08-23,235,Scots Bay,45.1,-65.05,Brunswick Provider,2023-08-23 Brunswick Provider,Purse Seine,134,-14,2023TagReturns,,Days at large < 0 ( -14 )
 578675,2023-09-04,247,German Bank,43.25305556,-66.36638889,2023-08-23,235,Scots Bay,45.1,-65.05,Brunswick Provider,2023-08-23 Brunswick Provider,Purse Seine,134,-12,2023TagReturns,,Days at large < 0 ( -12 )
 583187,NA,NA,NA,NA,NA,2021-10-24,NA,,NA,NA,Brunswick Provider,2021-10-24 Brunswick Provider,Purse Seine,NA,NA,ConnorsReturns2021.csv,NA,Missing return area and latitude/longitude
-NA,NA,NA,NA,NA,NA,2023-09-06,NA,German Bank,,,LADY MELISSA,2023-09-06 LADY MELISSA,Purse Seine,148,NA,2023TagReturns,,Missing complete Tag Number
+NA,NA,NA,NA,NA,NA,2023-09-06,NA,German Bank,NA,NA,LADY MELISSA,2023-09-06 LADY MELISSA,Purse Seine,148,NA,2023TagReturns,,Missing complete Tag Number
+51378,NA,NA,NA,NA,NA,2021-08-16,228,NW Ledge,NA,NA,Brunswick Provider,2021-08-16 Brunswick Provider,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+56774,NA,NA,NA,NA,NA,2023-09-26,269,Scots Bay,NA,NA,Morning Star,2023-09-26 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+460583,NA,NA,NA,NA,NA,2021-08-18,230,Scots Bay,NA,NA,Brunswick Provider,2021-08-18 Brunswick Provider,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+474385,NA,NA,NA,NA,NA,2024-06-27,179,Grand Manan,NA,NA,MORNING STAR,2024-06-27 MORNING STAR,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+475008,NA,NA,NA,NA,NA,2022-09-02,245,German Bank,NA,NA,Morning Star,2022-09-02 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+475060,NA,NA,NA,NA,NA,2022-09-02,245,German Bank,NA,NA,Morning Star,2022-09-02 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+475083,NA,NA,NA,NA,NA,2022-09-02,245,German Bank,NA,NA,Morning Star,2022-09-02 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+475107,NA,NA,NA,NA,NA,2022-09-01,244,German Bank,NA,NA,Tasha Marie,2022-09-01 Tasha Marie,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+475127,NA,NA,NA,NA,NA,2022-09-01,244,German Bank (Area 7),NA,NA,Sealife II,2022-09-01 Sealife II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+475150,NA,NA,NA,NA,NA,2022-09-02,245,German Bank,NA,NA,Tasha Marie,2022-09-02 Tasha Marie,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+475395,NA,NA,NA,NA,NA,2023-07-19,200,AREA 1 GRAND MANAN,NA,NA,MELISSA / SEALIFE II MIX,2023-07-19 MELISSA / SEALIFE II MIX,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+482292,NA,NA,NA,NA,NA,2020-10-14,288,German Bank,NA,NA,Fundy Monarch,2020-10-14 Fundy Monarch,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+482669,NA,NA,NA,NA,NA,2022-09-02,245,German Bank,NA,NA,Morning Star,2022-09-02 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+482882,NA,NA,NA,NA,NA,2020-10-05,279,German Bank,NA,NA,Leroy & Barry II,2020-10-05 Leroy & Barry II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+494330,NA,NA,NA,NA,NA,2021-08-19,231,Scots Bay (Area 8),NA,NA,Lady Melissa,2021-08-19 Lady Melissa,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+495903,NA,NA,NA,NA,NA,2022-08-10,222,Scots Bay,NA,NA,Leroy & Barry II,2022-08-10 Leroy & Barry II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+495912,NA,NA,NA,NA,NA,2022-08-11,223,Scots Bay (Area 8),NA,NA,Lady Janice II,2022-08-11 Lady Janice II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+495917,NA,NA,NA,NA,NA,2022-08-10,222,Scots Bay,NA,NA,Leroy & Barry II,2022-08-10 Leroy & Barry II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+495944,NA,NA,NA,NA,NA,2022-08-10,222,Scots Bay (Area 8),NA,NA,Lady Melissa,2022-08-10 Lady Melissa,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+495945,NA,NA,NA,NA,NA,2022-08-10,222,Scots Bay (Area 8),NA,NA,Lady Melissa,2022-08-10 Lady Melissa,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+495950,NA,NA,NA,NA,NA,2024-09-17,261,UNKNOWN,NA,NA,UNKOWN,2024-09-17 UNKOWN,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+498101,NA,NA,NA,NA,NA,2022-08-12,224,Scots Bay,NA,NA,Canada 100,2022-08-12 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+498114,NA,NA,NA,NA,NA,2022-08-12,224,Scots Bay,NA,NA,Canada 100,2022-08-12 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+498122,NA,NA,NA,NA,NA,2022-08-12,224,Scots Bay,NA,NA,Canada 100,2022-08-12 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+498124,NA,NA,NA,NA,NA,2022-08-12,224,Scots Bay,NA,NA,Canada 100,2022-08-12 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+498150,NA,NA,NA,NA,NA,2022-08-12,224,Scots Bay,NA,NA,Canada 100,2022-08-12 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+500306,NA,NA,NA,NA,NA,2022-08-10,222,Scots Bay,NA,NA,Brunswick Provider,2022-08-10 Brunswick Provider,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+500326,NA,NA,NA,NA,NA,2022-08-10,222,Scots Bay (Area 8),NA,NA,Lady Janice II,2022-08-10 Lady Janice II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+500330,NA,NA,NA,NA,NA,2022-08-10,222,Scots Bay,NA,NA,Leroy & Barry II,2022-08-10 Leroy & Barry II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+500342,NA,NA,NA,NA,NA,2022-08-12,224,Scots Bay,NA,NA,Canada 100,2022-08-12 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+522964,NA,NA,NA,NA,NA,2022-09-01,244,German Bank,NA,NA,Morning Star,2022-09-01 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+522966,NA,NA,NA,NA,NA,2022-09-19,262,UNKNOWN,NA,NA,UNKNOWN,2022-09-19 UNKNOWN,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+524053,NA,NA,NA,NA,NA,2023-10-18,291,White Head,NA,NA,Canada 100,2023-10-18 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+524121,NA,NA,NA,NA,NA,2023-10-04,277,White Head ,NA,NA,Fundy Monarch,2023-10-04 Fundy Monarch,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+524164,NA,NA,NA,NA,NA,2023-10-04,277,White Head ,NA,NA,Brunswick Provider,2023-10-04 Brunswick Provider,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+524208,NA,NA,NA,NA,NA,2023-10-16,289,White Head,NA,NA,Brunswick Provider ,2023-10-16 Brunswick Provider ,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+531034,NA,NA,NA,NA,NA,2020-06-16,168,Scots Bay (Area 8),NA,NA,Lady Janice II,2020-06-16 Lady Janice II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+549606,NA,NA,NA,NA,NA,2023-07-20,201,AREA 1 GRAND MANAN,NA,NA,MELISSA / SEALIFE II MIX,2023-07-20 MELISSA / SEALIFE II MIX,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+558199,NA,NA,NA,NA,NA,2023-07-20,201,AREA 1 GRAND MANAN,NA,NA,MELISSA / SEALIFE II MIX,2023-07-20 MELISSA / SEALIFE II MIX,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+558827,NA,NA,NA,NA,NA,2023-07-19,200,AREA 1 GRAND MANAN,NA,NA,LADY MELISSA,2023-07-19 LADY MELISSA,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+558924,NA,NA,NA,NA,NA,2023-07-11,192,Grand Manan,NA,NA,LADY JANICE II,2023-07-11 LADY JANICE II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+558935,NA,NA,NA,NA,NA,2023-07-19,200,AREA 1 GRAND MANAN,NA,NA,LADY MELISSA,2023-07-19 LADY MELISSA,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+559016,NA,NA,NA,NA,NA,2023-07-20,201,Grand Manan,NA,NA,Leroy & Barry,2023-07-20 Leroy & Barry,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+559359,NA,NA,NA,NA,NA,2023-09-01,244,Northeast Bank,NA,NA,Leroy & Barry,2023-09-01 Leroy & Barry,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+559461,NA,NA,NA,NA,NA,2023-09-08,251,Scots Bay,NA,NA,Morning Star,2023-09-08 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+559752,NA,NA,NA,NA,NA,2023-07-20,201,AREA 1 GRAND MANAN,NA,NA,LADY MELISSA,2023-07-20 LADY MELISSA,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+559893,NA,NA,NA,NA,NA,2023-07-19,200,AREA 1 GRAND MANAN,NA,NA,LADY MELISSA,2023-07-19 LADY MELISSA,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+559915,NA,NA,NA,NA,NA,2024-09-17,261,UNKNOWN,NA,NA,UNKOWN,2024-09-17 UNKOWN,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+560195,NA,NA,NA,NA,NA,2023-10-18,291,White Head,NA,NA,Canada 100,2023-10-18 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+560363,NA,NA,NA,NA,NA,2023-09-12,255,Scots Bay,NA,NA,Morning Star,2023-09-12 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+561231,NA,NA,NA,NA,NA,2024-09-17,261,UNKNOWN,NA,NA,UNKOWN,2024-09-17 UNKOWN,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+561649,NA,NA,NA,NA,NA,2024-09-17,261,UNKNOWN,NA,NA,UNKOWN,2024-09-17 UNKOWN,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+562360,NA,NA,NA,NA,NA,2023-07-20,201,AREA 1 GRAND MANAN,NA,NA,LADY MELISSA,2023-07-20 LADY MELISSA,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+564556,NA,NA,NA,NA,NA,2023-08-29,241,Scots Bay,NA,NA,Canada 100,2023-08-29 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+569661,NA,NA,NA,NA,NA,2023-09-12,255,Scots Bay,NA,NA,LADY MELISSA,2023-09-12 LADY MELISSA,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+570488,NA,NA,NA,NA,NA,2022-10-13,286,German Bank (Area 7),NA,NA,Sealife II,2022-10-13 Sealife II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+570527,NA,NA,NA,NA,NA,2022-10-13,286,German Bank (Area 7),NA,NA,Sealife II,2022-10-13 Sealife II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+570583,NA,NA,NA,NA,NA,2022-10-13,286,German Bank (Area 7),NA,NA,Sealife II,2022-10-13 Sealife II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+579872,NA,NA,NA,NA,NA,2021-08-25,237,Scots Bay,NA,NA,Canada 100,2021-08-25 Canada 100,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+590714,NA,NA,NA,NA,NA,2021-08-19,231,Scots Bay,NA,NA,Fundy Monarch,2021-08-19 Fundy Monarch,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+590731,NA,NA,NA,NA,NA,2021-08-19,,Scots Bay (Area 8),NA,NA,Sealife II,2021-08-19 Sealife II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+590756,NA,NA,NA,NA,NA,2021-08-19,,Scots Bay (Area 8),NA,NA,Lady Janice II/Lady Melissa,2021-08-19 Lady Janice II/Lady Melissa,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+590768,NA,NA,NA,NA,NA,2021-08-19,,Scots Bay,NA,NA,Fundy Monarch,2021-08-19 Fundy Monarch,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+590796,NA,NA,NA,NA,NA,2021-08-19,,Scots Bay (Area 8),NA,NA,Sealife II,2021-08-19 Sealife II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+602821,NA,NA,NA,NA,NA,2023-10-13,,White Head,NA,NA,Brunswick Provider,2023-10-13 Brunswick Provider,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+5153193,NA,NA,NA,NA,NA,2021-07-19,,Scots Bay,NA,NA,Morning Star,2021-07-19 Morning Star,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
+5900081,NA,NA,NA,NA,NA,2021-08-04,,Scots Bay,NA,NA,Leroy & Barry II,2021-08-04 Leroy & Barry II,Purse Seine,,#VALUE!,complete.returns,Manual Input,Not present in Tagging Events
