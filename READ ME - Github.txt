@@ -1,0 +1,52 @@
+READ ME - GitHub
+
+This document is file 
+
+--------------- Instructions document(s):
+Purpose: 
+- Instructions for creating a survey plan using script
+- List of what data to include to run Update Data script
+- List of what files should be produced after the Update Data script ran
+- After this, the Survey Results script can be run
+
+Files needed: None.
+
+--------------- Update Data:
+Purpose:
+- Update individual survey folders with important files.
+- Update existing data frames
+
+
+Data frames needed: 
+- PlanktonData.csv (Individual Survey folder)
+- Plan Data.csv (Individual Survey folder)
+- Ruskin.xlsx (Individual Survey folder)
+- CTD_Raw.csv (Source Data) 
+- planktonSamplingData.csv (Source Data)
+- SSB Estimates.csv (Main Data)
+- Larval Measurements.csv (Source Data/Larval Data)
+- ARC Data.csv (Source Data/Larval Data)
+- Survey Data.csv (Main Data)
+
+Data frames/Files produced:
+- Tow 1.jpg (Individual Survey folder)
+- Tow 2.jpg (Individual Survey folder)
+- Table A.csv
+- Table B.csv
+- Table C.csv
+- Speed.csv
+- Distance.csv
+- Performance Total.csv
+
+
+
+Data frames/Files updated:
+- Survey Data.csv (Source Data)
+- planktonSamplingData.csv (Source Data)
+- SSB Estimates.csv (Main Data)
+- CTD Full.csv (Main Data)
+- CTD 30m.csv (Main Data)
+- CTD SST.csv (Main Data)
+- Larval Summary Table.csv (Source Data/Larval Data)
+- Full Larval.csv (Main Data)
+
