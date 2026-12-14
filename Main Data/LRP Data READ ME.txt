@@ -1,4 +1,0 @@
-LRP Data READ ME
-
-- 2025 DFO data has GB and SI combined, so SI has turnover applied. Other years do not have this.
-- Not sure how to best combine this data, and this is skewing the Total Data markdown.

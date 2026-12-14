@@ -1,0 +1,911 @@
+"","id","Tag_Num","Date","Julian","Ground","Lat","Lon","returnedDate","returnedJulian","returnedArea","GearType","daysAtLarge","ReturnedBoat","weirNo","portCode","returnedLat","returnedLon","Catch.t"
+"1","2016-09-27 Andrew & Deane",430067,"2016-08-15",228,"Other",44.2657,-67.0152,"2016-09-27",271,"Bradfords Cove Weir","Weir",43,"Andrew & Deane",364,NA,44.62983333,-66.9,45
+"2","2017-09-12 Senator Neil",444728,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-12",255,"Bradfords Cove Weir","Weir",49,"Senator Neil",364,NA,44.62983333,-66.9,51.75
+"3","2018-07-09 Michael Eileen",442510,"2018-06-26",177,"Other",44.44633333,-66.6723,"2018-07-09",190,"The Mumps Weir","Weir",13,"Michael Eileen",376,NA,44.67266667,-66.69,22.5
+"4","2018-07-29 Andrew & Deane",450446,"2018-07-02",183,"Other",44.61216667,-66.6405,"2018-07-29",210,"Money Cove Weir","Weir",27,"Andrew & Deane",337,NA,44.777,-66.82,15.19
+"5","2018-08-06 Michael Eileen",450689,"2018-07-02",183,"Other",44.61216667,-66.6405,"2018-08-06",218,"Money Cove Weir","Weir",35,"Michael Eileen",337,NA,44.777,-66.82,40.5
+"6","2018-08-07 Andrew & Deane",449786,"2018-07-02",183,"Other",44.61216667,-66.6405,"2018-08-07",219,"Money Cove Weir","Weir",36,"Andrew & Deane",337,NA,44.777,-66.82,41.06
+"7","2019-08-27 Caroline B",44089,"2019-06-05",156,"Other",44.2885,-66.9765,"2019-08-27",239,"Crow Island Weir","Weir",83,"Caroline B",609,NA,45.04116667,-66.88,12.37
+"8","2019-08-27 Silver Harvester",44358,"2019-06-05",156,"Other",44.2885,-66.9765,"2019-08-27",239,"Flagg Cove","Weir",83,"Silver Harvester",NA,25009,NA,NA,78
+"9","2019-08-28 Andrew & Deane",443959,"2019-06-04",155,"Other",44.291,-66.973,"2019-08-28",240,"Flagg Cove","Weir",85,"Andrew & Deane",851,NA,44.74283333,-66.75,11.25
+"10","2019-08-28 Caroline B",452321,"2019-07-04",185,"Other",44.28208333,-66.9652,"2019-08-28",240,"Chattis Point","Weir",55,"Caroline B",416,NA,45.016,-66.9,12.37
+"11","2019-08-30 Capelco",452653,"2019-07-04",185,"Other",44.2866,-67.1728,"2019-08-30",242,"Flagg Cove","Weir",57,"Capelco",339,NA,44.77433333,-66.76,15.309
+"12","2019-09-05 Senator Neil",456629,"2019-07-28",209,"Other",44.1137,-66.4637,"2019-09-05",248,"Seelys Head","Weir",39,"Senator Neil",727,NA,45.04533333,-66.78,14.152
+"13","2019-09-09 Senator Neil",204314,"2019-06-20",171,"Other",44.416,-66.7,"2019-09-09",252,"Spruce Island Weir","Weir",81,"Senator Neil",741,NA,45.02566667,-66.86,8.44
+"14","2019-09-09 Senator Neil",44639,"2019-06-05",156,"Other",44.2885,-66.9765,"2019-09-09",252,"Spruce Island Weir","Weir",96,"Senator Neil",741,NA,45.02566667,-66.86,8.44
+"15","2018-08-23 Michael Eileen",442864,"2018-06-27",178,"Other",44.44633333,-66.6723,"2018-08-23",235,"Ship Head","ShutOff",57,"Michael Eileen",NA,25303,NA,NA,38.81
+"16","2018-08-23 Michael Eileen",442927,"2018-06-27",178,"Other",44.44633333,-66.6723,"2018-08-23",235,"Ship Head","ShutOff",57,"Michael Eileen",NA,25303,NA,NA,38.81
+"17","2019-10-14 Brunswick Provider",111573,"2019-10-03",276,"Other",NA,NA,"2019-10-14",287,"Wolfs Bank","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,120.99996
+"18","2019-10-14 Brunswick Provider",111602,"2019-10-03",276,"Other",NA,NA,"2019-10-14",287,"Wolfs Bank","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,120.99996
+"19","2019-10-14 Brunswick Provider",111608,"2019-10-03",276,"Other",NA,NA,"2019-10-14",287,"Wolfs Bank","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,120.99996
+"20","2019-10-14 Brunswick Provider",111612,"2019-10-03",276,"Other",NA,NA,"2019-10-14",287,"Wolfs Bank","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,120.99996
+"21","2019-10-14 Brunswick Provider",111617,"2019-10-03",276,"Other",NA,NA,"2019-10-14",287,"Wolfs Bank","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,120.99996
+"22","2019-10-14 Brunswick Provider",111660,"2019-10-03",276,"Other",NA,NA,"2019-10-14",287,"Wolfs Bank","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,120.99996
+"23","2019-10-15 Canada 100",111829,"2019-10-03",276,"Other",NA,NA,"2019-10-15",288,"Wolfs Bank","Purse Seine",12,"Canada 100",NA,NA,NA,NA,9.999996
+"24","2019-06-18 Brunswick Provider",204235,"2019-06-12",163,"Other",NA,NA,"2019-06-18",169,"Northeast Bank","Purse Seine",6,"Brunswick Provider",NA,NA,NA,NA,55.00002
+"25","2019-06-20 Brunswick Provider",204236,"2019-06-12",163,"Other",NA,NA,"2019-06-20",171,"Prong","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,57.00002
+"26","2020-07-28 Brunswick Provider",204869,"2020-06-07",159,"Other",NA,NA,"2020-07-28",210,"Sandy Cove","Purse Seine",51,"Brunswick Provider",NA,NA,NA,NA,88.00002
+"27","2020-07-17 Fundy Monarch",204908,"2020-06-07",159,"Other",NA,NA,"2020-07-17",199,"Lurcher","Purse Seine",40,"Fundy Monarch",NA,NA,NA,NA,36.99999
+"28","2020-08-12 Canada 100",204921,"2020-06-07",159,"Other",NA,NA,"2020-08-12",225,"Scots Bay","Purse Seine",66,"Canada 100",NA,NA,NA,NA,43
+"29","2020-07-28 Brunswick Provider",206160,"2020-06-08",160,"Other",NA,NA,"2020-07-28",210,"Sandy Cove","Purse Seine",50,"Brunswick Provider",NA,NA,NA,NA,88.00002
+"30","2020-09-03 Brunswick Provider",206562,"2020-07-16",198,"Other",NA,NA,"2020-09-03",247,"North West Ledge","Purse Seine",49,"Brunswick Provider",NA,NA,NA,NA,114.00004
+"31","2020-10-13 Canada 100",206566,"2020-07-16",198,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",89,"Canada 100",NA,NA,NA,NA,48.461535
+"32","2020-08-17 Brunswick Provider",206567,"2020-07-16",198,"Other",NA,NA,"2020-08-17",230,"Long Island Shore","Purse Seine",32,"Brunswick Provider",NA,NA,NA,NA,84
+"33","2020-08-18 Brunswick Provider",206575,"2020-07-16",198,"Other",NA,NA,"2020-08-18",231,"Long Island Shore","Purse Seine",33,"Brunswick Provider",NA,NA,NA,NA,66.999975
+"34","2020-07-28 Brunswick Provider",206632,"2020-07-16",198,"Other",NA,NA,"2020-07-28",210,"Sandy Cove","Purse Seine",12,"Brunswick Provider",NA,NA,NA,NA,88.00002
+"35","2020-07-22 Canada 100",207368,"2020-07-17",199,"Other",NA,NA,"2020-07-22",204,"McDormand Patch","Purse Seine",5,"Canada 100",NA,NA,NA,NA,35.5
+"36","2020-07-28 Brunswick Provider",207933,"2020-07-17",199,"Other",NA,NA,"2020-07-28",210,"Sandy Cove","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,88.00002
+"37","2019-09-27 Morning Star",208065,"2019-09-12",255,"German Bank",NA,NA,"2019-09-27",270,"German Bank","Purse Seine",15,"Morning Star",NA,NA,NA,NA,123.99996
+"38","2019-09-27 Leroy & Barry II",208140,"2019-09-12",255,"German Bank",NA,NA,"2019-09-27",270,"German Bank","Purse Seine",15,"Leroy & Barry II",NA,NA,NA,NA,89
+"39","2019-08-05 Canada 100",34171,"2019-06-19",170,"Other",NA,NA,"2019-08-05",217,"Scots Bay","Purse Seine",47,"Canada 100",NA,NA,NA,NA,77.53848
+"40","2019-07-08 Brunswick Provider",34340,"2019-06-24",175,"Scots Bay",NA,NA,"2019-07-08",189,"Scots Bay","Purse Seine",14,"Brunswick Provider",NA,NA,NA,NA,92.999965
+"41","2019-07-21 Canada 100",34429,"2019-07-08",189,"Scots Bay",NA,NA,"2019-07-21",202,"Scots Bay","Purse Seine",13,"Canada 100",NA,NA,NA,NA,101.000016
+"42","2019-09-06 Canada 100",34493,"2019-07-08",189,"Scots Bay",NA,NA,"2019-09-06",249,"McDormant Patch","Purse Seine",60,"Canada 100",NA,NA,NA,NA,24
+"43","2019-08-19 Brunswick Provider",34586,"2019-07-09",190,"Scots Bay",NA,NA,"2019-08-19",231,"Scots Bay","Purse Seine",41,"Brunswick Provider",NA,NA,NA,NA,63.000015
+"44","2019-07-22 Brunswick Provider",34613,"2019-07-09",190,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",13,"Brunswick Provider",NA,NA,NA,NA,71.00002
+"45","2020-08-24 Fundy Monarch",40597,"2020-06-08",160,"Other",NA,NA,"2020-08-24",237,"Scots Bay","Purse Seine",77,"Fundy Monarch",NA,NA,NA,NA,222.99992
+"46","2020-09-04 Morning Star",40619,"2020-06-08",160,"Other",NA,NA,"2020-09-04",248,"Moore's Ledge","Purse Seine",88,"Morning Star",NA,NA,NA,NA,34
+"47","2019-09-27 Brunswick Provider",408257,"2019-09-10",253,"German Bank",NA,NA,"2019-09-27",270,"German Bank","Purse Seine",17,"Brunswick Provider",NA,NA,NA,NA,127
+"48","2020-08-24 Morning Star",41089,"2020-06-10",162,"Other",NA,NA,"2020-08-24",237,"Scots Bay","Purse Seine",75,"Morning Star",NA,NA,NA,NA,125.99998
+"49","2020-10-21 Brunswick Provider",41118,"2020-06-10",162,"Other",NA,NA,"2020-10-21",295,"Northeast Bank","Purse Seine",133,"Brunswick Provider",NA,NA,NA,NA,99
+"50","2020-07-29 Brunswick Provider",41265,"2020-06-10",162,"Other",NA,NA,"2020-07-29",211,"Sandy Cove","Purse Seine",49,"Brunswick Provider",NA,NA,NA,NA,91.99998
+"51","2020-09-28 Canada 100",414230,"2019-08-27",239,"German Bank",NA,NA,"2020-09-28",272,"German Bank","Purse Seine",398,"Canada 100",NA,NA,NA,NA,118.000005
+"52","2019-09-06 Canada 100",414521,"2019-08-28",240,"Other",NA,NA,"2019-09-06",249,"McDormant Patch","Purse Seine",9,"Canada 100",NA,NA,NA,NA,24
+"53","2019-09-04 Canada 100",414703,"2019-09-02",245,"Scots Bay",NA,NA,"2019-09-04",247,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80.66664
+"54","2019-09-03 Brunswick Provider",414708,"2019-09-02",245,"Scots Bay",NA,NA,"2019-09-03",246,"Scots Bay","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,77
+"55","2019-09-16 Brunswick Provider",414738,"2019-09-02",245,"Scots Bay",NA,NA,"2019-09-16",259,"Scots Bay","Purse Seine",14,"Brunswick Provider",NA,NA,NA,NA,90
+"56","2019-09-04 Canada 100",414789,"2019-09-02",245,"Scots Bay",NA,NA,"2019-09-04",247,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80.66664
+"57","2019-09-04 Canada 100",414867,"2019-09-02",245,"Scots Bay",NA,NA,"2019-09-04",247,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80.66664
+"58","2019-08-06 Sealife II",416008,"2019-08-05",217,"Scots Bay",NA,NA,"2019-08-06",218,"Scots Bay","Purse Seine",1,"Sealife II",NA,NA,NA,NA,97
+"59","2019-08-06 Fundy Monarch",416345,"2019-08-05",217,"Scots Bay",NA,NA,"2019-08-06",218,"Scots Bay","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,65.99999
+"60","2019-08-06 Lady Janice II",416352,"2019-08-05",217,"Scots Bay",NA,NA,"2019-08-06",218,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,60.000003
+"61","2020-08-25 Leroy & Barry II",416418,"2019-08-05",217,"Scots Bay",NA,NA,"2020-08-25",238,"Scots Bay","Purse Seine",386,"Leroy & Barry II",NA,NA,NA,NA,71.99998
+"62","2019-09-17 Brunswick Provider",416466,"2019-08-05",217,"Scots Bay",NA,NA,"2019-09-17",260,"Sandy Cove NS","Purse Seine",43,"Brunswick Provider",NA,NA,NA,NA,30.99999
+"63","2019-09-06 Brunswick Provider",416636,"2019-08-19",231,"Scots Bay",NA,NA,"2019-09-06",249,"Sandy Cove NS","Purse Seine",18,"Brunswick Provider",NA,NA,NA,NA,82.00001
+"64","2019-08-21 Fundy Monarch",416653,"2019-08-19",231,"Scots Bay",NA,NA,"2019-08-21",233,"Scots Bay","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,95.00001
+"65","2019-08-21 Fundy Monarch",416691,"2019-08-19",231,"Scots Bay",NA,NA,"2019-08-21",233,"Scots Bay","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,95.00001
+"66","2016-07-14 Canada 100",417007,"2016-07-11",193,"Other",NA,NA,"2016-07-14",196,"Southwest Bank","Purse Seine",3,"Canada 100",NA,NA,NA,NA,45
+"67","2016-08-11 Canada 100",417029,"2016-07-11",193,"Other",NA,NA,"2016-08-11",224,"Southwest Bank","Purse Seine",31,"Canada 100",NA,NA,NA,NA,35.538475
+"68","2016-08-18 Canada 100",417050,"2016-07-11",193,"Other",NA,NA,"2016-08-18",231,"Northeast Bank","Purse Seine",38,"Canada 100",NA,NA,NA,NA,55.00002
+"69","2016-08-04 Canada 100",417180,"2016-07-11",193,"Other",NA,NA,"2016-08-04",217,"Southwest Bank","Purse Seine",24,"Canada 100",NA,NA,NA,NA,72.999975
+"70","2016-08-17 Canada 100",417442,"2016-07-12",194,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",36,"Canada 100",NA,NA,NA,NA,53.99999
+"71","2016-08-22 Canada 100",417479,"2016-07-12",194,"Other",NA,NA,"2016-08-22",235,"Southwest Bank","Purse Seine",41,"Canada 100",NA,NA,NA,NA,53.99999
+"72","2016-08-17 Canada 100",417512,"2016-07-11",193,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",37,"Canada 100",NA,NA,NA,NA,53.99999
+"73","2016-08-17 Brunswick Provider",417617,"2016-07-11",193,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",37,"Brunswick Provider",NA,NA,NA,NA,53
+"74","2016-07-25 Brunswick Provider",417623,"2016-07-11",193,"Other",NA,NA,"2016-07-25",207,"Southwest Bank","Purse Seine",14,"Brunswick Provider",NA,NA,NA,NA,35
+"75","2016-08-08 Canada 100",417729,"2016-07-11",193,"Other",NA,NA,"2016-08-08",221,"Southwest Bank","Purse Seine",28,"Canada 100",NA,NA,NA,NA,66.000025
+"76","2016-08-31 Brunswick Provider",417874,"2016-07-11",193,"Other",NA,NA,"2016-08-31",244,"Northeast Bank","Purse Seine",51,"Brunswick Provider",NA,NA,NA,NA,30
+"77","2016-08-22 Canada 100",417955,"2016-07-11",193,"Other",NA,NA,"2016-08-22",235,"Southwest Bank","Purse Seine",42,"Canada 100",NA,NA,NA,NA,53.99999
+"78","2016-09-09 Canada 100",418119,"2016-07-11",193,"Other",NA,NA,"2016-09-09",253,"Northeast Bank","Purse Seine",60,"Canada 100",NA,NA,NA,NA,26
+"79","2016-09-01 Canada 100",418175,"2016-07-11",193,"Other",NA,NA,"2016-09-01",245,"Northeast Bank","Purse Seine",52,"Canada 100",NA,NA,NA,NA,63
+"80","2016-09-06 Canada 100",418828,"2016-07-12",194,"Other",NA,NA,"2016-09-06",250,"Northeast Bank","Purse Seine",56,"Canada 100",NA,NA,NA,NA,53.99999
+"81","2016-08-16 Canada 100",418844,"2016-07-12",194,"Other",NA,NA,"2016-08-16",229,"Northeast Bank","Purse Seine",35,"Canada 100",NA,NA,NA,NA,61
+"82","2016-07-27 Brunswick Provider",419130,"2016-06-15",167,"Other",NA,NA,"2016-07-27",209,"Southwest Bank","Purse Seine",42,"Brunswick Provider",NA,NA,NA,NA,41
+"83","2016-06-21 Lady Melissa",419252,"2016-06-15",167,"Other",NA,NA,"2016-06-21",173,"German Bank","Purse Seine",6,"Lady Melissa",NA,NA,NA,NA,9
+"84","2016-08-25 Sealife II",419373,"2016-06-15",167,"Other",NA,NA,"2016-08-25",238,"German Bank","Purse Seine",71,"Sealife II",NA,NA,NA,NA,70.000016
+"85","2016-06-28 Morning Star",419513,"2016-06-16",168,"Other",NA,NA,"2016-06-28",180,"Tear Drop","Purse Seine",12,"Morning Star",NA,NA,NA,NA,61.99998
+"86","2016-06-17 Lady Janice II",419530,"2016-06-16",168,"Other",NA,NA,"2016-06-17",169,"Tear Drop","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,42.506016
+"87","2016-06-17 Lady Janice II",419581,"2016-06-16",168,"Other",NA,NA,"2016-06-17",169,"German Bank","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,42.506016
+"88","2019-10-15 Lady Melissa",42041,"2019-10-13",286,"German Bank",NA,NA,"2019-10-15",288,"Seal Island","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,176.99992
+"89","2017-06-09 Sealife II",420572,"2016-06-28",180,"Other",NA,NA,"2017-06-09",160,"Tear Drop","Purse Seine",346,"Sealife II",NA,NA,NA,NA,47
+"90","2016-07-31 Morning Star",420714,"2016-06-28",180,"Other",NA,NA,"2016-07-31",213,"Scots Bay","Purse Seine",33,"Morning Star",NA,NA,NA,NA,79.99997
+"91","2016-07-05 Sealife II",420881,"2016-07-04",186,"German Bank",NA,NA,"2016-07-05",187,"NW of German Bank","Purse Seine",1,"Sealife II",NA,NA,NA,NA,100.00004
+"92","2016-07-05 Sealife II",420894,"2016-07-04",186,"German Bank",NA,NA,"2016-07-05",187,"NW of German Bank","Purse Seine",1,"Sealife II",NA,NA,NA,NA,100.00004
+"93","2016-09-02 Lady Janice II",420908,"2016-07-04",186,"German Bank",NA,NA,"2016-09-02",246,"German Bank","Purse Seine",60,"Lady Janice II",NA,NA,NA,NA,100.99998
+"94","2016-07-05 Sealife II",420925,"2016-07-04",186,"German Bank",NA,NA,"2016-07-05",187,"NW of German Bank","Purse Seine",1,"Sealife II",NA,NA,NA,NA,100.00004
+"95","2016-07-05 Sealife II",420927,"2016-07-04",186,"German Bank",NA,NA,"2016-07-05",187,"NW of German Bank","Purse Seine",1,"Sealife II",NA,NA,NA,NA,100.00004
+"96","2016-07-05 Sealife II",420971,"2016-07-04",186,"German Bank",NA,NA,"2016-07-05",187,"NW of German Bank","Purse Seine",1,"Sealife II",NA,NA,NA,NA,100.00004
+"97","2016-07-05 Sealife II",420973,"2016-07-04",186,"German Bank",NA,NA,"2016-07-05",187,"NW of German Bank","Purse Seine",1,"Sealife II",NA,NA,NA,NA,100.00004
+"98","2016-08-15 Canada 100",421170,"2016-07-04",186,"German Bank",NA,NA,"2016-08-15",228,"Scots Bay","Purse Seine",42,"Canada 100",NA,NA,NA,NA,45.99999
+"99","2016-08-29 Lady Janice II",421549,"2016-07-04",186,"German Bank",NA,NA,"2016-08-29",242,"German Bank","Purse Seine",56,"Lady Janice II",NA,NA,NA,NA,100.7143
+"100","2016-08-16 Morning Star",421619,"2016-07-05",187,"German Bank",NA,NA,"2016-08-16",229,"Scots Bay","Purse Seine",42,"Morning Star",NA,NA,NA,NA,67.999995
+"101","2016-08-25 Leroy & Barry II",421726,"2016-07-05",187,"German Bank",NA,NA,"2016-08-25",238,"German Bank","Purse Seine",51,"Leroy & Barry II",NA,NA,NA,NA,77.000025
+"102","2016-07-06 Lady Melissa",421727,"2016-07-05",187,"German Bank",NA,NA,"2016-07-06",188,"Tear Drop","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,90.99996
+"103","2016-08-22 Morning Star",421745,"2016-07-05",187,"German Bank",NA,NA,"2016-08-22",235,"German Bank","Purse Seine",48,"Morning Star",NA,NA,NA,NA,93.999962
+"104","2016-08-24 Sealife II",421877,"2016-07-05",187,"German Bank",NA,NA,"2016-08-24",237,"SpawnTow","Purse Seine",50,"Sealife II",NA,NA,NA,NA,134.000055
+"105","2016-08-30 Sealife II",422345,"2016-07-06",188,"Other",NA,NA,"2016-08-30",243,"German Bank","Purse Seine",55,"Sealife II",NA,NA,NA,NA,40.000005
+"106","2016-08-31 Leroy & Barry II",422788,"2016-08-01",214,"German Bank",NA,NA,"2016-08-31",244,"German Bank","Purse Seine",30,"Leroy & Barry II",NA,NA,NA,NA,78
+"107","2016-08-04 Morning Star",423308,"2016-08-02",215,"German Bank",NA,NA,"2016-08-04",217,"Gully 4Xq","Purse Seine",2,"Morning Star",NA,NA,NA,NA,18
+"108","2019-10-15 Lady Janice II",42335,"2019-10-13",286,"German Bank",NA,NA,"2019-10-15",288,"Seal Island","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,117.99996
+"109","2016-08-11 Morning Star",423592,"2016-08-03",216,"German Bank",NA,NA,"2016-08-11",224,"German Bank","Purse Seine",8,"Morning Star",NA,NA,NA,NA,61.00002
+"110","2017-09-07 Brunswick Provider",423786,"2016-08-03",216,"German Bank",NA,NA,"2017-09-07",250,"German Bank","Purse Seine",400,"Brunswick Provider",NA,NA,NA,NA,98
+"111","2019-10-15 Lady Melissa",42425,"2019-10-14",287,"German Bank",NA,NA,"2019-10-15",288,"Seal Island","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,176.99992
+"112","2016-08-17 Lady Janice II",424951,"2016-08-07",220,"German Bank",NA,NA,"2016-08-17",230,"German Bank","Purse Seine",10,"Lady Janice II",NA,NA,NA,NA,98.000005
+"113","2016-08-10 Leroy & Barry II",424996,"2016-08-07",220,"German Bank",NA,NA,"2016-08-10",223,"German Bank","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,75.000036
+"114","2016-07-22 Brunswick Provider",425060,"2016-07-12",194,"Other",NA,NA,"2016-07-22",204,"Southwest Bank","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,45.99999
+"115","2016-10-31 Canada 100",425379,"2016-07-25",207,"Other",NA,NA,"2016-10-31",305,"White Head","Purse Seine",98,"Canada 100",NA,NA,NA,NA,63
+"116","2021-10-26 Brunswick Provider",42544,"2019-10-14",287,"German Bank",NA,NA,"2021-10-26",299,"German Bank","Purse Seine",743,"Brunswick Provider",NA,NA,NA,NA,45.99999
+"117","2016-09-07 Canada 100",425765,"2016-07-25",207,"Other",NA,NA,"2016-09-07",251,"Northeast Bank","Purse Seine",44,"Canada 100",NA,NA,NA,NA,60
+"118","2016-07-28 Brunswick Provider",425773,"2016-07-25",207,"Other",NA,NA,"2016-07-28",210,"Southwest Bank","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,68.99998
+"119","2016-08-22 Canada 100",425809,"2016-07-25",207,"Other",NA,NA,"2016-08-22",235,"Northeast Bank","Purse Seine",28,"Canada 100",NA,NA,NA,NA,53.99999
+"120","2016-08-17 Brunswick Provider",426125,"2016-07-26",208,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",22,"Brunswick Provider",NA,NA,NA,NA,53
+"121","2016-09-07 Canada 100",426195,"2016-07-26",208,"Other",NA,NA,"2016-09-07",251,"Northeast Bank","Purse Seine",43,"Canada 100",NA,NA,NA,NA,60
+"122","2016-09-02 Canada 100",426234,"2016-07-26",208,"Other",NA,NA,"2016-09-02",246,"Northeast Bank","Purse Seine",38,"Canada 100",NA,NA,NA,NA,43.99997
+"123","2016-10-14 Brunswick Provider",426247,"2016-07-26",208,"Other",NA,NA,"2016-10-14",288,"White Head","Purse Seine",80,"Brunswick Provider",NA,NA,NA,NA,42.99997
+"124","2016-09-20 Canada 100",426501,"2016-07-26",208,"Other",NA,NA,"2016-09-20",264,"Prong","Purse Seine",56,"Canada 100",NA,NA,NA,NA,56.00001
+"125","2016-09-20 Canada 100",426600,"2016-07-26",208,"Other",NA,NA,"2016-09-20",264,"Prong","Purse Seine",56,"Canada 100",NA,NA,NA,NA,56.00001
+"126","2016-09-09 Brunswick Provider",426633,"2016-07-26",208,"Other",NA,NA,"2016-09-09",253,"Northeast Bank","Purse Seine",45,"Brunswick Provider",NA,NA,NA,NA,53.99999
+"127","2016-09-07 Morning Star",426821,"2016-08-02",215,"Other",NA,NA,"2016-09-07",251,"German Bank","Purse Seine",36,"Morning Star",NA,NA,NA,NA,65
+"128","2016-08-19 Sealife II",426936,"2016-08-02",215,"Other",NA,NA,"2016-08-19",232,"Northeast Bank","Purse Seine",17,"Sealife II",NA,NA,NA,NA,98
+"129","2019-10-15 Lady Janice II",42739,"2019-10-14",287,"German Bank",NA,NA,"2019-10-15",288,"Seal Island","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,117.99996
+"130","2016-08-17 Brunswick Provider",427393,"2016-08-02",215,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",15,"Brunswick Provider",NA,NA,NA,NA,53
+"131","2016-09-06 Canada 100",427496,"2016-08-02",215,"Other",NA,NA,"2016-09-06",250,"Northeast Bank","Purse Seine",35,"Canada 100",NA,NA,NA,NA,53.99999
+"132","2016-08-25 Canada 100",427727,"2016-08-03",216,"Other",NA,NA,"2016-08-25",238,"Northeast Bank","Purse Seine",22,"Canada 100",NA,NA,NA,NA,63.999975
+"133","2016-08-25 Canada 100",427813,"2016-08-03",216,"Other",NA,NA,"2016-08-25",238,"Northeast Bank","Purse Seine",22,"Canada 100",NA,NA,NA,NA,63.999975
+"134","2016-08-19 Brunswick Provider",427820,"2016-08-03",216,"Other",NA,NA,"2016-08-19",232,"Northeast Bank","Purse Seine",16,"Brunswick Provider",NA,NA,NA,NA,24
+"135","2019-10-15 Morning Star",42804,"2019-10-14",287,"German Bank",NA,NA,"2019-10-15",288,"Seal Island","Purse Seine",1,"Morning Star",NA,NA,NA,NA,146
+"136","2016-08-19 Canada 100",428167,"2016-08-03",216,"Other",NA,NA,"2016-08-19",232,"Northeast Bank","Purse Seine",16,"Canada 100",NA,NA,NA,NA,53.99999
+"137","2016-08-23 Canada 100",428374,"2016-08-04",217,"Other",NA,NA,"2016-08-23",236,"Northeast Bank","Purse Seine",19,"Canada 100",NA,NA,NA,NA,63.999985
+"138","2016-08-23 Canada 100",428424,"2016-08-04",217,"Other",NA,NA,"2016-08-23",236,"Southwest Bank","Purse Seine",19,"Canada 100",NA,NA,NA,NA,63.999985
+"139","2016-09-06 Canada 100",428528,"2016-08-04",217,"Other",NA,NA,"2016-09-06",250,"Northeast Bank","Purse Seine",33,"Canada 100",NA,NA,NA,NA,53.99999
+"140","2016-08-11 Canada 100",428586,"2016-08-04",217,"Other",NA,NA,"2016-08-11",224,"Northeast Bank","Purse Seine",7,"Canada 100",NA,NA,NA,NA,35.538475
+"141","2016-09-06 Canada 100",428673,"2016-08-04",217,"Other",NA,NA,"2016-09-06",250,"Northeast Bank","Purse Seine",33,"Canada 100",NA,NA,NA,NA,53.99999
+"142","2019-10-15 Morning Star",42937,"2019-10-14",287,"German Bank",NA,NA,"2019-10-15",288,"Seal Island","Purse Seine",1,"Morning Star",NA,NA,NA,NA,146
+"143","2016-08-17 Canada 100",430142,"2016-08-15",228,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",2,"Canada 100",NA,NA,NA,NA,53.99999
+"144","2016-08-17 Canada 100",430283,"2016-08-15",228,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",2,"Canada 100",NA,NA,NA,NA,53.99999
+"145","2016-08-17 Canada 100",430295,"2016-08-15",228,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",2,"Canada 100",NA,NA,NA,NA,53.99999
+"146","2016-08-17 Brunswick Provider",430464,"2016-08-15",228,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53
+"147","2016-08-17 Canada 100",430522,"2016-08-15",228,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",2,"Canada 100",NA,NA,NA,NA,53.99999
+"148","2016-08-17 Canada 100",430705,"2016-08-15",228,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",2,"Canada 100",NA,NA,NA,NA,53.99999
+"149","2016-08-17 Canada 100",430859,"2016-08-15",228,"Other",NA,NA,"2016-08-17",230,"Northeast Bank","Purse Seine",2,"Canada 100",NA,NA,NA,NA,53.99999
+"150","2016-08-22 Morning Star",431162,"2016-08-10",223,"German Bank",NA,NA,"2016-08-22",235,"German Bank","Purse Seine",12,"Morning Star",NA,NA,NA,NA,93.999962
+"151","2016-08-16 Sealife II",431354,"2016-08-10",223,"German Bank",NA,NA,"2016-08-16",229,"German Bank","Purse Seine",6,"Sealife II",NA,NA,NA,NA,123.000064
+"152","2016-09-14 Lady Janice II",431444,"2016-08-10",223,"German Bank",NA,NA,"2016-09-14",258,"Long Island","Purse Seine",35,"Lady Janice II",NA,NA,NA,NA,101
+"153","2016-08-25 Lady Janice II",431506,"2016-08-11",224,"German Bank",NA,NA,"2016-08-25",238,"German Bank","Purse Seine",14,"Lady Janice II",NA,NA,NA,NA,134.000055
+"154","2016-08-23 Sealife II",431509,"2016-08-11",224,"German Bank",NA,NA,"2016-08-23",236,"German Bank","Purse Seine",12,"Sealife II",NA,NA,NA,NA,170
+"155","2016-08-23 Sealife II",431543,"2016-08-11",224,"German Bank",NA,NA,"2016-08-23",236,"German Bank","Purse Seine",12,"Sealife II",NA,NA,NA,NA,170
+"156","2016-08-17 Lady Janice II",431545,"2016-08-11",224,"German Bank",NA,NA,"2016-08-17",230,"German Bank","Purse Seine",6,"Lady Janice II",NA,NA,NA,NA,98.000005
+"157","2016-08-23 Sealife II",431555,"2016-08-11",224,"German Bank",NA,NA,"2016-08-23",236,"German Bank","Purse Seine",12,"Sealife II",NA,NA,NA,NA,170
+"158","2016-08-16 Lady Melissa",431604,"2016-08-11",224,"German Bank",NA,NA,"2016-08-16",229,"Scots Bay","Purse Seine",5,"Lady Melissa",NA,NA,NA,NA,70.999992
+"159","2016-08-24 Sealife II",431629,"2016-08-11",224,"German Bank",NA,NA,"2016-08-24",237,"SpawnTow","Purse Seine",13,"Sealife II",NA,NA,NA,NA,134.000055
+"160","2016-08-23 Morning Star",431635,"2016-08-11",224,"German Bank",NA,NA,"2016-08-23",236,"German Bank","Purse Seine",12,"Morning Star",NA,NA,NA,NA,40.999995
+"161","2016-08-15 Sealife II",431647,"2016-08-11",224,"German Bank",NA,NA,"2016-08-15",228,"German Bank","Purse Seine",4,"Sealife II",NA,NA,NA,NA,221.99991
+"162","2016-08-17 Sealife II",431662,"2016-08-11",224,"German Bank",NA,NA,"2016-08-17",230,"German Bank","Purse Seine",6,"Sealife II",NA,NA,NA,NA,136.00002
+"163","2016-08-25 Sealife II",431690,"2016-08-11",224,"German Bank",NA,NA,"2016-08-25",238,"German Bank","Purse Seine",14,"Sealife II",NA,NA,NA,NA,70.000016
+"164","2016-08-22 Leroy & Barry II",431699,"2016-08-11",224,"German Bank",NA,NA,"2016-08-22",235,"German Bank","Purse Seine",11,"Leroy & Barry II",NA,NA,NA,NA,67.99998
+"165","2016-09-02 Morning Star",431880,"2016-08-11",224,"German Bank",NA,NA,"2016-09-02",246,"German Bank","Purse Seine",22,"Morning Star",NA,NA,NA,NA,102
+"166","2019-09-03 Brunswick Provider",432950,"2018-08-13",225,"Other",NA,NA,"2019-09-03",246,"Scots Bay","Purse Seine",386,"Brunswick Provider",NA,NA,NA,NA,77
+"167","2016-09-09 Canada 100",433341,"2016-08-16",229,"Other",NA,NA,"2016-09-09",253,"Northeast Bank","Purse Seine",24,"Canada 100",NA,NA,NA,NA,26
+"168","2016-10-04 Brunswick Provider",433596,"2016-08-17",230,"Other",NA,NA,"2016-10-04",278,"Long Island","Purse Seine",48,"Brunswick Provider",NA,NA,NA,NA,63.000015
+"169","2016-08-23 Canada 100",433731,"2016-08-17",230,"Other",NA,NA,"2016-08-23",236,"Southwest Bank","Purse Seine",6,"Canada 100",NA,NA,NA,NA,63.999985
+"170","2016-08-22 Lady Melissa",435040,"2016-08-11",224,"German Bank",NA,NA,"2016-08-22",235,"German Bank","Purse Seine",11,"Lady Melissa",NA,NA,NA,NA,140.000034
+"171","2016-08-12 Lady Janice II",435461,"2016-08-11",224,"German Bank",NA,NA,"2016-08-12",225,"German Bank","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,77.368425
+"172","2016-09-13 Lady Janice II",435502,"2016-08-11",224,"German Bank",NA,NA,"2016-09-13",257,"German Bank","Purse Seine",33,"Lady Janice II",NA,NA,NA,NA,135.999945
+"173","2016-09-02 Canada 100",436142,"2016-09-01",245,"Other",NA,NA,"2016-09-02",246,"Northeast Bank","Purse Seine",1,"Canada 100",NA,NA,NA,NA,43.99997
+"174","2016-09-06 Brunswick Provider",436331,"2016-09-01",245,"Other",NA,NA,"2016-09-06",250,"Northeast Bank","Purse Seine",5,"Brunswick Provider",NA,NA,NA,NA,78
+"175","2017-07-19 Lady Melissa",437082,"2016-08-11",224,"German Bank",NA,NA,"2017-07-19",200,"German Bank","Purse Seine",342,"Lady Melissa",NA,NA,NA,NA,33.999999
+"176","2016-09-13 Lady Janice II",437173,"2016-08-11",224,"German Bank",NA,NA,"2016-09-13",257,"German Bank","Purse Seine",33,"Lady Janice II",NA,NA,NA,NA,135.999945
+"177","2016-10-03 Brunswick Provider",437718,"2016-08-12",225,"German Bank",NA,NA,"2016-10-03",277,"North West Ledge","Purse Seine",52,"Brunswick Provider",NA,NA,NA,NA,70
+"178","2016-08-22 Lady Melissa",437865,"2016-08-12",225,"German Bank",NA,NA,"2016-08-22",235,"German Bank","Purse Seine",10,"Lady Melissa",NA,NA,NA,NA,140.000034
+"179","2019-06-06 Brunswick Provider",438411,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"180","2019-06-06 Brunswick Provider",438662,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"181","2019-06-20 Brunswick Provider",438666,"2019-06-04",155,"Other",NA,NA,"2019-06-20",171,"Prong","Purse Seine",16,"Brunswick Provider",NA,NA,NA,NA,57.00002
+"182","2019-06-24 Canada 100",438680,"2019-06-04",155,"Other",NA,NA,"2019-06-24",175,"Scots Bay","Purse Seine",20,"Canada 100",NA,NA,NA,NA,84.999957
+"183","2019-06-06 Brunswick Provider",438687,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"184","2019-06-06 Brunswick Provider",438742,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"185","2019-06-06 Brunswick Provider",438877,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"186","2019-06-06 Brunswick Provider",438889,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"187","2019-06-06 Brunswick Provider",438897,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"188","2019-06-06 Brunswick Provider",438969,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"189","2017-09-26 Brunswick Provider",439384,"2017-07-25",206,"Other",NA,NA,"2017-09-26",269,"Northeast Bank","Purse Seine",63,"Brunswick Provider",NA,NA,NA,NA,69
+"190","2017-09-25 Brunswick Provider",439468,"2017-07-25",206,"Other",NA,NA,"2017-09-25",268,"Northeast Bank","Purse Seine",62,"Brunswick Provider",NA,NA,NA,NA,63.999975
+"191","2017-09-19 Brunswick Provider",439523,"2017-07-25",206,"Other",NA,NA,"2017-09-19",262,"Northeast Bank","Purse Seine",56,"Brunswick Provider",NA,NA,NA,NA,44
+"192","2017-09-18 Canada 100",439546,"2017-07-25",206,"Other",NA,NA,"2017-09-18",261,"Northeast Bank","Purse Seine",55,"Canada 100",NA,NA,NA,NA,53.000012
+"193","2017-09-26 Brunswick Provider",439800,"2017-07-25",206,"Other",NA,NA,"2017-09-26",269,"Northeast Bank","Purse Seine",63,"Brunswick Provider",NA,NA,NA,NA,69
+"194","2017-09-26 Brunswick Provider",439808,"2017-07-25",206,"Other",NA,NA,"2017-09-26",269,"Northeast Bank","N/A",63,"Brunswick Provider",NA,NA,NA,NA,69
+"195","2017-09-26 Brunswick Provider",439872,"2017-07-25",206,"Other",NA,NA,"2017-09-26",269,"Northeast Bank","Purse Seine",63,"Brunswick Provider",NA,NA,NA,NA,69
+"196","2016-08-15 Sealife II",440021,"2016-08-07",220,"German Bank",NA,NA,"2016-08-15",228,"German Bank","Purse Seine",8,"Sealife II",NA,NA,NA,NA,221.99991
+"197","2016-10-04 Brunswick Provider",440150,"2016-08-07",220,"German Bank",NA,NA,"2016-10-04",278,"North West Ledge","Purse Seine",58,"Brunswick Provider",NA,NA,NA,NA,63.000015
+"198","2016-10-31 Canada 100",440222,"2016-08-07",220,"German Bank",NA,NA,"2016-10-31",305,"White Head","Purse Seine",85,"Canada 100",NA,NA,NA,NA,63
+"199","2016-08-16 Lady Melissa",440261,"2016-08-07",220,"German Bank",NA,NA,"2016-08-16",229,"Scots Bay","Purse Seine",9,"Lady Melissa",NA,NA,NA,NA,70.999992
+"200","2016-08-17 Lady Janice II",440457,"2016-08-07",220,"German Bank",NA,NA,"2016-08-17",230,"German Bank","Purse Seine",10,"Lady Janice II",NA,NA,NA,NA,98.000005
+"201","2016-08-25 Leroy & Barry II",440591,"2016-08-10",223,"German Bank",NA,NA,"2016-08-25",238,"German Bank","Purse Seine",15,"Leroy & Barry II",NA,NA,NA,NA,77.000025
+"202","2016-08-23 Sealife II",440787,"2016-08-10",223,"German Bank",NA,NA,"2016-08-23",236,"German Bank","Purse Seine",13,"Sealife II",NA,NA,NA,NA,170
+"203","2016-09-13 Morning Star",440888,"2016-08-10",223,"German Bank",NA,NA,"2016-09-13",257,"German Bank","Purse Seine",34,"Morning Star",NA,NA,NA,NA,55
+"204","2016-08-12 Sealife II",440910,"2016-08-10",223,"German Bank",NA,NA,"2016-08-12",225,"German Bank","Purse Seine",2,"Sealife II",NA,NA,NA,NA,15
+"205","2018-09-25 Leroy & Barry II",441773,"2018-08-13",225,"Other",NA,NA,"2018-09-25",268,"German Bank","Purse Seine",43,"Leroy & Barry II",NA,NA,NA,NA,48.999991
+"206","2019-08-05 Brunswick Provider",441801,"2018-08-13",225,"Other",NA,NA,"2019-08-05",217,"Scots Bay","Purse Seine",357,"Brunswick Provider",NA,NA,NA,NA,117
+"207","2019-06-17 Brunswick Provider",44186,"2019-06-05",156,"Other",NA,NA,"2019-06-17",168,"Prong","Purse Seine",12,"Brunswick Provider",NA,NA,NA,NA,48
+"208","2019-06-20 Brunswick Provider",44217,"2019-06-05",156,"Other",NA,NA,"2019-06-20",171,"Prong","Purse Seine",15,"Brunswick Provider",NA,NA,NA,NA,57.00002
+"209","2019-06-06 Brunswick Provider",443903,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"210","2019-06-06 Brunswick Provider",443922,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,53.999995
+"211","2019-06-19 Canada 100",443926,"2019-06-04",155,"Other",NA,NA,"2019-06-19",170,"Prong","Purse Seine",15,"Canada 100",NA,NA,NA,NA,51
+"212","2019-06-06 Fundy Monarch",443946,"2019-06-04",155,"Other",NA,NA,"2019-06-06",157,"Prong","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,72
+"213","2019-06-21 Fundy Monarch",443983,"2019-06-04",155,"Other",NA,NA,"2019-06-21",172,"Prong","Purse Seine",17,"Fundy Monarch",NA,NA,NA,NA,10
+"214","2017-09-18 Canada 100",444640,"2017-07-25",206,"Other",NA,NA,"2017-09-18",261,"Northeast Bank","Purse Seine",55,"Canada 100",NA,NA,NA,NA,53.000012
+"215","2019-06-20 Canada 100",445100,"2018-07-03",184,"Other",NA,NA,"2019-06-20",171,"Prong","Purse Seine",352,"Canada 100",NA,NA,NA,NA,24.137925
+"216","2019-09-06 Brunswick Provider",445793,"2018-08-12",224,"Other",NA,NA,"2019-09-06",249,"McDormant Patch","Purse Seine",390,"Brunswick Provider",NA,NA,NA,NA,82.00001
+"217","2018-09-24 Lady Melissa",445880,"2018-08-12",224,"Other",NA,NA,"2018-09-24",267,"German Bank","Purse Seine",43,"Lady Melissa",NA,NA,NA,NA,140.000003
+"218","2018-10-02 Morning Star",445969,"2018-08-12",224,"Other",NA,NA,"2018-10-02",275,"German Bank","Purse Seine",51,"Morning Star",NA,NA,NA,NA,63.000015
+"219","2019-07-11 Canada 100",446597,"2019-06-19",170,"Other",NA,NA,"2019-07-11",192,"Sandy Cove NS","Purse Seine",22,"Canada 100",NA,NA,NA,NA,70.99999
+"220","2017-08-14 Canada 100",448029,"2017-06-12",163,"Other",NA,NA,"2017-08-14",226,"Scots Bay","Purse Seine",63,"Canada 100",NA,NA,NA,NA,79.29824
+"221","2017-08-27 Lady Janice II",448030,"2017-06-12",163,"Other",NA,NA,"2017-08-27",239,"Scots Bay","Purse Seine",76,"Lady Janice II",NA,NA,NA,NA,183.00006
+"222","2017-08-13 Brunswick Provider",448505,"2017-06-13",164,"Other",NA,NA,"2017-08-13",225,"Scots Bay","Purse Seine",61,"Brunswick Provider",NA,NA,NA,NA,111.999995
+"223","2019-06-17 Brunswick Provider",44882,"2019-06-12",163,"Other",NA,NA,"2019-06-17",168,"Prong","Purse Seine",5,"Brunswick Provider",NA,NA,NA,NA,48
+"224","2017-07-29 Brunswick Provider",448906,"2017-06-14",165,"Other",NA,NA,"2017-07-29",210,"Scots Bay","Purse Seine",45,"Brunswick Provider",NA,NA,NA,NA,116.999965
+"225","2017-07-31 Lady Melissa",448912,"2017-06-14",165,"Other",NA,NA,"2017-07-31",212,"Scots Bay","Purse Seine",47,"Lady Melissa",NA,NA,NA,NA,209.99992
+"226","2019-06-18 Canada 100",44979,"2019-06-12",163,"Other",NA,NA,"2019-06-18",169,"Prong","Purse Seine",6,"Canada 100",NA,NA,NA,NA,17
+"227","2018-10-04 Lady Janice II",451520,"2018-09-23",266,"German Bank",NA,NA,"2018-10-04",277,"German Bank","Purse Seine",11,"Lady Janice II",NA,NA,NA,NA,116.72724
+"228","2019-07-10 Brunswick Provider",452393,"2019-07-04",185,"Other",NA,NA,"2019-07-10",191,"Sandy Cove NS","Purse Seine",6,"Brunswick Provider",NA,NA,NA,NA,141.999965
+"229","2019-09-02 Canada 100",452549,"2019-07-04",185,"Other",NA,NA,"2019-09-02",245,"Scots Bay","Purse Seine",60,"Canada 100",NA,NA,NA,NA,76.00003
+"230","2019-08-19 Brunswick Provider",452940,"2019-07-07",188,"Scots Bay",NA,NA,"2019-08-19",231,"Scots Bay","Purse Seine",43,"Brunswick Provider",NA,NA,NA,NA,63.000015
+"231","2018-06-01 Canada 100",453163,"2017-07-27",208,"German Bank",NA,NA,"2018-06-01",152,"Long Island","Purse Seine",309,"Canada 100",NA,NA,NA,NA,47
+"232","2017-08-31 Leroy & Barry II",454158,"2017-07-25",206,"German Bank",NA,NA,"2017-08-31",243,"German Bank","Purse Seine",37,"Leroy & Barry II",NA,NA,NA,NA,134.000055
+"233","2017-09-11 Morning Star",454497,"2017-07-26",207,"German Bank",NA,NA,"2017-09-11",254,"German Bank","Purse Seine",47,"Morning Star",NA,NA,NA,NA,113.99996
+"234","2019-08-20 Brunswick Provider",455068,"2019-07-21",202,"Scots Bay",NA,NA,"2019-08-20",232,"Sandy Cove NS","Purse Seine",30,"Brunswick Provider",NA,NA,NA,NA,95
+"235","2019-07-22 Lady Melissa",455076,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,30.99999
+"236","2019-07-22 Lady Janice II",455079,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"237","2019-07-22 Lady Janice II",455080,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"238","2019-07-22 Leroy & Barry II",455086,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,49.13045
+"239","2019-07-22 Leroy & Barry II",455133,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,49.13045
+"240","2019-07-22 Lady Janice II",455143,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"241","2019-07-22 Lady Janice II",455147,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"242","2019-07-22 Leroy & Barry II",455193,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,49.13045
+"243","2019-07-22 Lady Janice II",455260,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"244","2019-07-22 Lady Janice II",455308,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"245","2019-07-22 Lady Janice II",455322,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"246","2019-08-01 Brunswick Provider",455333,"2019-07-21",202,"Scots Bay",NA,NA,"2019-08-01",213,"McDormant Patch","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,35
+"247","2019-07-22 Lady Janice II",455336,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"248","2019-07-22 Lady Janice II",455352,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"249","2019-07-22 Leroy & Barry II",455355,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,49.13045
+"250","2019-07-22 Lady Janice II",455358,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"251","2019-07-22 Lady Janice II",455361,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"252","2019-07-22 Lady Janice II",455365,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"253","2019-07-22 Leroy & Barry II",455390,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,49.13045
+"254","2019-07-22 Lady Janice II",455392,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"255","2019-07-22 Lady Janice II",455493,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"256","2019-07-22 Lady Janice II",455499,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"257","2019-07-22 Lady Janice II",455500,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,111.000015
+"258","2019-08-20 Brunswick Provider",455602,"2019-07-21",202,"Other",NA,NA,"2019-08-20",232,"Sandy Cove NS","Purse Seine",30,"Brunswick Provider",NA,NA,NA,NA,95
+"259","2019-09-06 Brunswick Provider",455750,"2019-07-21",202,"Other",NA,NA,"2019-09-06",249,"McDormant Patch","Purse Seine",47,"Brunswick Provider",NA,NA,NA,NA,82.00001
+"260","2019-09-16 Canada 100",455887,"2019-07-23",204,"Other",NA,NA,"2019-09-16",259,"Scots Bay","Purse Seine",55,"Canada 100",NA,NA,NA,NA,68.13331
+"261","2019-09-03 Lady Janice II",455889,"2019-07-23",204,"Other",NA,NA,"2019-09-03",246,"Scots Bay","Purse Seine",42,"Lady Janice II",NA,NA,NA,NA,73.33333
+"262","2019-08-20 Brunswick Provider",455976,"2019-07-23",204,"Other",NA,NA,"2019-08-20",232,"Sandy Cove NS","Purse Seine",28,"Brunswick Provider",NA,NA,NA,NA,95
+"263","2019-08-28 Canada 100",456401,"2019-07-26",207,"Other",NA,NA,"2019-08-28",240,"Sandy Cove NS","Purse Seine",33,"Canada 100",NA,NA,NA,NA,23
+"264","2019-09-16 Morning Star",456509,"2019-07-28",209,"Other",NA,NA,"2019-09-16",259,"Scots Bay","Purse Seine",50,"Morning Star",NA,NA,NA,NA,100
+"265","2017-08-16 Leroy & Barry II",457012,"2017-07-20",201,"Other",NA,NA,"2017-08-16",228,"German Bank","Purse Seine",27,"Leroy & Barry II",NA,NA,NA,NA,106
+"266","2017-07-26 Lady Melissa",457449,"2017-07-25",206,"German Bank",NA,NA,"2017-07-26",207,"German Bank","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,148.00002
+"267","2017-09-12 Canada 100",457452,"2017-07-25",206,"German Bank",NA,NA,"2017-09-12",255,"Northeast Bank","Purse Seine",49,"Canada 100",NA,NA,NA,NA,25
+"268","2017-08-17 Brunswick Provider",457506,"2017-07-25",206,"German Bank",NA,NA,"2017-08-17",229,"German Bank","Purse Seine",23,"Brunswick Provider",NA,NA,NA,NA,107.00004
+"269","2017-07-26 Lady Janice II",457550,"2017-07-25",206,"German Bank",NA,NA,"2017-07-26",207,"German Bank","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,102.3392
+"270","2017-07-27 Lady Melissa",457674,"2017-07-25",206,"German Bank",NA,NA,"2017-07-27",208,"German Bank","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,187.00002
+"271","2017-07-27 Canada 100",457761,"2017-07-25",206,"German Bank",NA,NA,"2017-07-27",208,"German Bank","Purse Seine",2,"Canada 100",NA,NA,NA,NA,58.36362
+"272","2017-07-27 Lady Melissa",458295,"2017-07-26",207,"German Bank",NA,NA,"2017-07-27",208,"German Bank","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,187.00002
+"273","2017-07-27 Lady Melissa",458336,"2017-07-26",207,"German Bank",NA,NA,"2017-07-27",208,"German Bank","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,187.00002
+"274","2017-08-21 Canada 100",458887,"2017-07-27",208,"German Bank",NA,NA,"2017-08-21",233,"German Bank","Purse Seine",25,"Canada 100",NA,NA,NA,NA,108.99999
+"275","2019-07-22 Brunswick Provider",459121,"2019-07-07",188,"Scots Bay",NA,NA,"2019-07-22",203,"Scots Bay","Purse Seine",15,"Brunswick Provider",NA,NA,NA,NA,71.00002
+"276","2019-07-23 Fundy Monarch",459126,"2019-07-07",188,"Scots Bay",NA,NA,"2019-07-23",204,"White Head","Purse Seine",16,"Fundy Monarch",NA,NA,NA,NA,51
+"277","2019-08-20 Lady Melissa",459268,"2019-08-05",217,"Scots Bay",NA,NA,"2019-08-20",232,"Scots Bay","Purse Seine",15,"Lady Melissa",NA,NA,NA,NA,176.000006
+"278","2019-09-06 Brunswick Provider",459313,"2019-08-05",217,"Scots Bay",NA,NA,"2019-09-06",249,"Sandy Cove NS","Purse Seine",32,"Brunswick Provider",NA,NA,NA,NA,82.00001
+"279","2019-08-29 Brunswick Provider",459364,"2019-08-05",217,"Scots Bay",NA,NA,"2019-08-29",241,"Sandy Cove NS","Purse Seine",24,"Brunswick Provider",NA,NA,NA,NA,30
+"280","2019-08-28 Canada 100",459394,"2019-08-05",217,"Scots Bay",NA,NA,"2019-08-28",240,"Sandy Cove NS","Purse Seine",23,"Canada 100",NA,NA,NA,NA,23
+"281","2019-08-19 Leroy & Barry II",459473,"2019-08-06",218,"Scots Bay",NA,NA,"2019-08-19",231,"Long Island","Purse Seine",13,"Leroy & Barry II",NA,NA,NA,NA,70.999966
+"282","2019-08-19 Leroy & Barry II",459573,"2019-08-06",218,"Scots Bay",NA,NA,"2019-08-19",231,"Leroy Island Shore (4WX)","Purse Seine",13,"Leroy & Barry II",NA,NA,NA,NA,70.999966
+"283","2019-08-21 Brunswick Provider",459703,"2019-08-19",231,"Scots Bay",NA,NA,"2019-08-21",233,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,110.999955
+"284","2019-09-03 Brunswick Provider",459975,"2019-09-02",245,"Scots Bay",NA,NA,"2019-09-03",246,"Scots Bay","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,77
+"285","2019-09-04 Canada 100",459985,"2019-09-02",245,"Scots Bay",NA,NA,"2019-09-04",247,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80.66664
+"286","2019-09-06 Brunswick Provider",460003,"2019-07-23",204,"Other",NA,NA,"2019-09-06",249,"Sandy Cove NS","Purse Seine",45,"Brunswick Provider",NA,NA,NA,NA,82.00001
+"287","2019-08-20 Brunswick Provider",460094,"2019-07-23",204,"Other",NA,NA,"2019-08-20",232,"Sandy Cove NS","Purse Seine",28,"Brunswick Provider",NA,NA,NA,NA,95
+"288","2019-09-03 Morning Star",460131,"2019-07-23",204,"Other",NA,NA,"2019-09-03",246,"Scots Bay","Purse Seine",42,"Morning Star",NA,NA,NA,NA,123.000014
+"289","2019-10-01 Lady Melissa",460132,"2019-07-23",204,"Other",NA,NA,"2019-10-01",274,"German Bank","Purse Seine",70,"Lady Melissa",NA,NA,NA,NA,200.000066
+"290","2019-09-17 Brunswick Provider",460183,"2019-07-24",205,"Other",NA,NA,"2019-09-17",260,"Sandy Cove NS","Purse Seine",55,"Brunswick Provider",NA,NA,NA,NA,30.99999
+"291","2019-09-06 Canada 100",460329,"2019-07-24",205,"Other",NA,NA,"2019-09-06",249,"McDormant Patch","Purse Seine",44,"Canada 100",NA,NA,NA,NA,24
+"292","2018-09-04 Morning Star",461321,"2018-09-03",246,"Scots Bay",NA,NA,"2018-09-04",247,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,101.08
+"293","2018-09-04 Morning Star",461337,"2018-09-03",246,"Scots Bay",NA,NA,"2018-09-04",247,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,101.08
+"294","2018-09-04 Morning Star",461393,"2018-09-03",246,"Scots Bay",NA,NA,"2018-09-04",247,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,101.08
+"295","2018-09-13 Morning Star",461768,"2018-09-10",253,"German Bank",NA,NA,"2018-09-13",256,"Seal Island","Purse Seine",3,"Morning Star",NA,NA,NA,NA,42
+"296","2021-08-04 Morning Star",462553,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-04",216,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,28
+"297","2021-08-18 Sealife II",462600,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-18",230,"Scots Bay (Area 8)","Purse Seine",16,"Sealife II",NA,NA,NA,NA,16
+"298","2021-08-04 Morning Star",462740,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-04",216,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,28
+"299","2021-08-04 Morning Star",462835,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-04",216,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,28
+"300","2021-08-04 Morning Star",462879,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-04",216,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,28
+"301","2021-08-19 Fundy Monarch",463270,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,26.00001
+"302","2021-08-19 Lady Melissa",463346,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,79
+"303","2021-08-19 Fundy Monarch",463444,"2021-08-18",230,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,26.00001
+"304","2021-09-15 Canada 100",463482,"2021-08-18",230,"Scots Bay",NA,NA,"2021-09-15",258,"German Bank","Purse Seine",28,"Canada 100",NA,NA,NA,NA,91.000032
+"305","2021-09-01 Canada 100",463776,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"306","2021-09-15 Canada 100",463779,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-15",258,"German Bank","Purse Seine",16,"Canada 100",NA,NA,NA,NA,91.000032
+"307","2021-09-01 Canada 100",463783,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"308","2021-09-01 Canada 100",463789,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"309","2021-09-01 Morning Star",463797,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,78
+"310","2021-09-01 Canada 100",463807,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"311","2021-09-01 Canada 100",463831,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"312","2021-09-01 Canada 100",463875,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"313","2021-09-01 Canada 100",463935,"2021-08-31",243,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,80
+"314","2021-09-09 Brunswick Provider",463962,"2021-08-31",243,"Scots Bay",NA,NA,"2021-09-09",252,"German Bank","Purse Seine",9,"Brunswick Provider",NA,NA,NA,NA,101.000025
+"315","2021-09-08 Canada 100",464297,"2021-06-17",168,"Other",NA,NA,"2021-09-08",251,"German Bank","Purse Seine",83,"Canada 100",NA,NA,NA,NA,60.000005
+"316","2021-07-28 Leroy & Barry II",464823,"2021-06-25",176,"Other",NA,NA,"2021-07-28",209,"Gannet Dry Ledge","Purse Seine",33,"Leroy & Barry II",NA,NA,NA,NA,67.68
+"317","2020-07-06 Sealife II",465034,"2020-06-28",180,"Other",NA,NA,"2020-07-06",188,"SW GROUNDS AREA 11","Purse Seine",8,"Sealife II",NA,NA,NA,NA,113.00004
+"318","2020-07-02 Lady Janice II",465602,"2020-07-01",183,"Other",NA,NA,"2020-07-02",184,"SW GROUNDS AREA 11","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,98
+"319","2020-07-06 Sealife II",465834,"2020-07-01",183,"Other",NA,NA,"2020-07-06",188,"SW GROUNDS AREA 11","Purse Seine",5,"Sealife II",NA,NA,NA,NA,113.00004
+"320","2020-07-07 Morning Star",465926,"2020-07-02",184,"German Bank",NA,NA,"2020-07-07",189,"Casper","Purse Seine",5,"Morning Star",NA,NA,NA,NA,100.99998
+"321","2022-09-02 Morning Star",467016,"2022-08-29",241,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",4,"Morning Star",NA,NA,NA,NA,107.000025
+"322","2022-09-02 Morning Star",467021,"2022-08-29",241,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",4,"Morning Star",NA,NA,NA,NA,107.000025
+"323","2022-09-01 Sealife II",467067,"2022-08-29",241,"German Bank",NA,NA,"2022-09-01",244,"German Bank (Area 7)","Purse Seine",3,"Sealife II",NA,NA,NA,NA,35.999985
+"324","2022-08-31 Lady Janice II",467076,"2022-08-29",241,"German Bank",NA,NA,"2022-08-31",243,"German Bank (Area 7)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,78
+"325","2022-09-01 Morning Star",467273,"2022-08-30",242,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,78
+"326","2022-09-02 Tasha Marie",467290,"2022-08-30",242,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",3,"Tasha Marie",NA,NA,NA,NA,65.99999
+"327","2022-09-01 Morning Star",467344,"2022-08-30",242,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,78
+"328","2022-09-02 Morning Star",467356,"2022-08-30",242,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",3,"Morning Star",NA,NA,NA,NA,107.000025
+"329","2022-09-01 Sealife II",467367,"2022-08-30",242,"German Bank",NA,NA,"2022-09-01",244,"German Bank (Area 7)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,35.999985
+"330","2022-09-01 Morning Star",467423,"2022-08-30",242,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,78
+"331","2022-09-01 Tasha Marie",467488,"2022-08-31",243,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",1,"Tasha Marie",NA,NA,NA,NA,16.15
+"332","2022-09-02 Morning Star",467545,"2022-08-31",243,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,107.000025
+"333","2022-09-02 Morning Star",467673,"2022-08-31",243,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,107.000025
+"334","2021-07-19 Morning Star",469668,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-19",200,"Scots Bay ","Purse Seine",1,"Morning Star",NA,NA,NA,NA,57
+"335","2021-10-14 Brunswick Provider",469700,"2021-07-18",199,"Scots Bay",NA,NA,"2021-10-14",287,"Grand Manan Banks","Purse Seine",88,"Brunswick Provider",NA,NA,NA,NA,71.000024
+"336","2021-07-20 Leroy & Barry II",469701,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-20",201,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,81.999996
+"337","2021-07-20 Lady Janice II",469727,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-20",201,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,142.000068
+"338","2021-07-19 Sealife II",469743,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-19",200,"Scots Bay (Area 8)","Purse Seine",1,"Sealife II",NA,NA,NA,NA,88
+"339","2022-08-02 Canada 100",469756,"2021-07-18",199,"Scots Bay",NA,NA,"2022-08-02",214,"Scots Bay","Purse Seine",380,"Canada 100",NA,NA,NA,NA,129.999985
+"340","2021-07-20 Leroy & Barry II",469891,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-20",201,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,81.999996
+"341","2021-07-21 Lady Melissa",469895,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-21",202,"45 18,81N 690 52,34W","Purse Seine",3,"Lady Melissa",NA,NA,NA,NA,41.999992
+"342","2022-07-29 Lady Janice II",470031,"2022-07-26",207,"Scots Bay",NA,NA,"2022-07-29",210,"Scots Bay (Area 8)","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,68.999976
+"343","2022-07-29 Leroy & Barry II",470090,"2022-07-26",207,"Scots Bay",NA,NA,"2022-07-29",210,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98.999975
+"344","2022-08-08 Lady Janice II",470267,"2022-07-28",209,"Scots Bay",NA,NA,"2022-08-08",220,"Scots Bay (Area 8)","Purse Seine",11,"Lady Janice II",NA,NA,NA,NA,45
+"345","2022-09-13 Fundy Monarch",473252,"2022-09-12",255,"German Bank",NA,NA,"2022-09-13",256,"German Bank","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,193.00008
+"346","2022-09-14 Brunswick Provider",473264,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"347","2022-09-21 Morning Star",473378,"2022-09-13",256,"German Bank",NA,NA,"2022-09-21",264,"Seal Island","Purse Seine",8,"Morning Star",NA,NA,NA,NA,105.999985
+"348","2022-09-02 Morning Star",475464,"2022-08-31",243,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,107.000025
+"349","2022-09-19 Canada 100",475710,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-19",262,"Scots Bay","Purse Seine",13,"Canada 100",NA,NA,NA,NA,71.999968
+"350","2022-09-08 Canada 100",475807,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-08",251,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,47
+"351","2022-09-08 Canada 100",475812,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-08",251,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,47
+"352","2022-09-07 Lady Janice II",475834,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-07",250,"Scots Bay (Area 8)","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,49
+"353","2022-09-19 Fundy Monarch",475939,"2022-09-07",250,"Scots Bay",NA,NA,"2022-09-19",262,"Scots Bay","Purse Seine",12,"Fundy Monarch",NA,NA,NA,NA,189
+"354","2022-09-19 Canada 100",475984,"2022-09-07",250,"Scots Bay",NA,NA,"2022-09-19",262,"Scots Bay","Purse Seine",12,"Canada 100",NA,NA,NA,NA,71.999968
+"355","2020-08-24 Fundy Monarch",480396,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-24",237,"Scots Bay","Purse Seine",14,"Fundy Monarch",NA,NA,NA,NA,222.99992
+"356","2020-08-12 Lady Melissa",480442,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-12",225,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,102.00002
+"357","2022-08-24 Brunswick Provider",480599,"2020-08-11",224,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",743,"Brunswick Provider",NA,NA,NA,NA,50.000005
+"358","2020-08-12 Lady Melissa",480600,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-12",225,"Scots Bay (Area 8)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,102.00002
+"359","2020-08-12 Brunswick Provider",480601,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-12",225,"White Head","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,74.000025
+"360","2020-08-25 Lady Janice II",480616,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-25",238,"Scots Bay (Area 8)","Purse Seine",14,"Lady Janice II",NA,NA,NA,NA,102
+"361","2020-08-12 Canada 100",480623,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-12",225,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,43
+"362","2020-08-12 Canada 100",480667,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-12",225,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,43
+"363","2020-08-25 Canada 100",480705,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-25",238,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,135.000064
+"364","2020-08-25 Canada 100",480712,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-25",238,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,135.000064
+"365","2020-08-25 Canada 100",480757,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-25",238,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,135.000064
+"366","2020-08-25 Morning Star",480864,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-25",238,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,66
+"367","2020-08-25 Leroy & Barry II",480874,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-25",238,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,71.99998
+"368","2020-08-25 Canada 100",480894,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-25",238,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,135.000064
+"369","2020-09-08 Fundy Monarch",480898,"2020-08-24",237,"Scots Bay",NA,NA,"2020-09-08",252,"Lurcher","Purse Seine",15,"Fundy Monarch",NA,NA,NA,NA,168.00003
+"370","2020-09-21 Fundy Monarch",480952,"2020-09-07",251,"Scots Bay",NA,NA,"2020-09-21",265,"Scots Bay","Purse Seine",14,"Fundy Monarch",NA,NA,NA,NA,95.999952
+"371","2020-10-05 Leroy & Barry II",481022,"2020-09-14",258,"German Bank",NA,NA,"2020-10-05",279,"German Bank","Purse Seine",21,"Leroy & Barry II",NA,NA,NA,NA,63.999975
+"372","2022-08-30 Fundy Monarch",481051,"2020-09-14",258,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",715,"Fundy Monarch",NA,NA,NA,NA,193.99992
+"373","2021-09-09 Lady Melissa",481072,"2020-09-14",258,"German Bank",NA,NA,"2021-09-09",252,"German Bank (Area 7)","Purse Seine",360,"Lady Melissa",NA,NA,NA,NA,104.000007
+"374","2020-09-16 Morning Star",481556,"2020-09-14",258,"German Bank",NA,NA,"2020-09-16",260,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,59.999995
+"375","2020-09-25 Leroy & Barry II",481652,"2020-09-24",268,"German Bank",NA,NA,"2020-09-25",269,"Seal Island","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,69.000001
+"376","2020-09-25 Morning Star",481720,"2020-09-24",268,"German Bank",NA,NA,"2020-09-25",269,"Seal Island","Purse Seine",1,"Morning Star",NA,NA,NA,NA,83.000035
+"377","2021-10-26 Lady Janice II",481753,"2020-09-24",268,"German Bank",NA,NA,"2021-10-26",299,"German Bank (Area 7)","Purse Seine",397,"Lady Janice II",NA,NA,NA,NA,55.78573
+"378","2021-10-05 Sealife II",481979,"2020-09-28",272,"German Bank",NA,NA,"2021-10-05",278,"German Bank (Area 7)","Purse Seine",372,"Sealife II",NA,NA,NA,NA,117.61541
+"379","2022-09-06 Canada 100",484666,"2021-07-13",194,"Other",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",420,"Canada 100",NA,NA,NA,NA,37.666667
+"380","2021-08-09 Fundy Monarch",484725,"2021-07-13",194,"Other",NA,NA,"2021-08-09",221,"Prong","Purse Seine",27,"Fundy Monarch",NA,NA,NA,NA,89.000015
+"381","2021-08-17 Morning Star",484789,"2021-07-13",194,"Other",NA,NA,"2021-08-17",229,"Scots Bay","Purse Seine",35,"Morning Star",NA,NA,NA,NA,61.00002
+"382","2021-07-14 Brunswick Provider",485775,"2021-06-13",164,"Other",NA,NA,"2021-07-14",195,"Prong","Purse Seine",31,"Brunswick Provider",NA,NA,NA,NA,87.99999
+"383","2021-08-27 Canada 100",485856,"2021-06-13",164,"Other",NA,NA,"2021-08-27",239,"Scots Bay","Purse Seine",75,"Canada 100",NA,NA,NA,NA,63.999975
+"384","2021-08-03 Lady Melissa",486889,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay (Area 8)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,55
+"385","2021-08-04 Morning Star",486910,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-04",216,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,28
+"386","2021-08-03 Lady Melissa",486911,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay (Area 8)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,55
+"387","2022-10-17 Leroy & Barry II",487227,"2022-10-12",285,"Other",NA,NA,"2022-10-17",290,"Grand Manan ","Purse Seine",5,"Leroy & Barry II",NA,NA,NA,NA,103
+"388","2021-09-01 Fundy Monarch",488050,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,51.000015
+"389","2021-09-01 Canada 100",488052,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"390","2021-09-01 Brunswick Provider",488070,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,27
+"391","2021-09-01 Canada 100",488081,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"392","2021-09-01 Canada 100",488101,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"393","2021-09-01 Fundy Monarch",488122,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,51.000015
+"394","2021-09-01 Brunswick Provider",488138,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,27
+"395","2021-09-01 Morning Star",488142,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,78
+"396","2021-09-15 Canada 100",488198,"2021-08-31",243,"Scots Bay",NA,NA,"2021-09-15",258,"German Bank","Purse Seine",15,"Canada 100",NA,NA,NA,NA,91.000032
+"397","2021-09-01 Canada 100",488203,"2021-08-31",243,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,80
+"398","2021-09-01 Brunswick Provider",488244,"2021-08-31",243,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,27
+"399","2021-09-01 Canada 100",488248,"2021-08-31",243,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,80
+"400","2021-09-02 Fundy Monarch",488266,"2021-09-01",244,"German Bank",NA,NA,"2021-09-02",245,"German Bank","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,156
+"401","2021-09-02 Fundy Monarch",488355,"2021-09-01",244,"German Bank",NA,NA,"2021-09-02",245,"German Bank","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,156
+"402","2021-09-08 Fundy Monarch",488502,"2021-09-01",244,"German Bank",NA,NA,"2021-09-08",251,"German Bank","Purse Seine",7,"Fundy Monarch",NA,NA,NA,NA,104.00004
+"403","2021-09-02 Fundy Monarch",488533,"2021-09-01",244,"German Bank",NA,NA,"2021-09-02",245,"German Bank","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,156
+"404","2021-09-02 Fundy Monarch",488534,"2021-09-01",244,"German Bank",NA,NA,"2021-09-02",245,"German Bank","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,156
+"405","2021-09-09 Morning Star",488585,"2021-09-01",244,"German Bank",NA,NA,"2021-09-09",252,"German Bank","Purse Seine",8,"Morning Star",NA,NA,NA,NA,43.071435
+"406","2021-09-09 Morning Star",488595,"2021-09-01",244,"German Bank",NA,NA,"2021-09-09",252,"German Bank","Purse Seine",8,"Morning Star",NA,NA,NA,NA,43.071435
+"407","2021-09-02 Fundy Monarch",488618,"2021-09-01",244,"German Bank",NA,NA,"2021-09-02",245,"German Bank","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,156
+"408","2021-09-09 Morning Star",488738,"2021-09-07",250,"German Bank",NA,NA,"2021-09-09",252,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,43.071435
+"409","2022-09-21 Lady Janice II",489322,"2021-09-21",264,"German Bank",NA,NA,"2022-09-21",264,"Seal Island","Purse Seine",365,"Lady Janice II",NA,NA,NA,NA,40.999995
+"410","2021-09-23 Morning Star",489473,"2021-09-21",264,"German Bank",NA,NA,"2021-09-23",266,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,95
+"411","2021-09-09 Leroy & Barry II",489754,"2021-09-07",250,"German Bank",NA,NA,"2021-09-09",252,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,32.999995
+"412","2021-09-14 Brunswick Provider",490522,"2021-06-21",172,"Other",NA,NA,"2021-09-14",257,"Scots Bay","Purse Seine",85,"Brunswick Provider",NA,NA,NA,NA,122.00004
+"413","2022-08-24 Brunswick Provider",491020,"2022-06-12",163,"Other",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",73,"Brunswick Provider",NA,NA,NA,NA,50.000005
+"414","2022-09-14 Brunswick Provider",491282,"2022-09-12",255,"Other",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"415","2022-09-19 Lady Melissa",491324,"2022-09-12",255,"Other",NA,NA,"2022-09-19",262,"German Bank","Purse Seine",7,"Lady Melissa",NA,NA,NA,NA,115.00005
+"416","2022-09-14 Brunswick Provider",491344,"2022-09-12",255,"Other",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"417","2022-09-14 Brunswick Provider",491352,"2022-09-12",255,"Other",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"418","2022-09-14 Leroy & Barry II",491360,"2022-09-12",255,"Other",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,115.00002
+"419","2022-09-14 Brunswick Provider",491365,"2022-09-12",255,"Other",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"420","2022-09-14 Morning Star",491388,"2022-09-12",255,"Other",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,58.99998
+"421","2022-09-14 Leroy & Barry II",491420,"2022-09-12",255,"Other",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,115.00002
+"422","2022-09-14 Sealife II",491540,"2022-09-13",256,"German Bank",NA,NA,"2022-09-14",257,"German Bank (Area 7)","Purse Seine",1,"Sealife II",NA,NA,NA,NA,86.00004
+"423","2022-09-14 Lady Melissa",491543,"2022-09-13",256,"German Bank",NA,NA,"2022-09-14",257,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,79
+"424","2022-09-14 Lady Melissa",491577,"2022-09-13",256,"German Bank",NA,NA,"2022-09-14",257,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,79
+"425","2022-09-14 Lady Melissa",491582,"2022-09-13",256,"German Bank",NA,NA,"2022-09-14",257,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,79
+"426","2022-09-14 Lady Melissa",491590,"2022-09-13",256,"German Bank",NA,NA,"2022-09-14",257,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,79
+"427","2022-09-14 Lady Melissa",491594,"2022-09-13",256,"German Bank",NA,NA,"2022-09-14",257,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,79
+"428","2022-09-14 Lady Melissa",491701,"2022-09-13",256,"German Bank",NA,NA,"2022-09-14",257,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,79
+"429","2021-10-22 Lady Janice II",493022,"2021-10-20",293,"German Bank",NA,NA,"2021-10-22",295,"German Bank (Area 7)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,66.780486
+"430","2021-10-26 Leroy & Barry II",493025,"2021-10-20",293,"German Bank",NA,NA,"2021-10-26",299,"German Bank","Purse Seine",6,"Leroy & Barry II",NA,NA,NA,NA,88.00002
+"431","2021-10-21 Morning Star",493029,"2021-10-20",293,"German Bank",NA,NA,"2021-10-21",294,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,115
+"432","2021-10-26 Lady Janice II",493151,"2021-10-21",294,"German Bank",NA,NA,"2021-10-26",299,"German Bank (Area 7)","Purse Seine",5,"Lady Janice II",NA,NA,NA,NA,55.78573
+"433","2022-06-02 Canada 100",493287,"2021-10-22",295,"German Bank",NA,NA,"2022-06-02",153,"Southwest Bank","Purse Seine",223,"Canada 100",NA,NA,NA,NA,68.00001
+"434","2021-11-03 Brunswick Provider",493430,"2021-10-25",298,"German Bank",NA,NA,"2021-11-03",307,"German Bank","Purse Seine",9,"Brunswick Provider",NA,NA,NA,NA,143.00006
+"435","2021-08-18 Morning Star",494299,"2021-08-16",228,"Scots Bay",NA,NA,"2021-08-18",230,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,54
+"436","2021-08-19 Sealife II",494355,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay (Area 8)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,87
+"437","2021-08-25 Fundy Monarch",494378,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-25",237,"Scots Bay","Purse Seine",8,"Fundy Monarch",NA,NA,NA,NA,102.000001
+"438","2021-08-18 Leroy & Barry II",494402,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-18",230,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,41.999999
+"439","2021-08-19 Sealife II",494405,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay (Area 8)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,87
+"440","2021-08-27 Canada 100",494446,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-27",239,"Scots Bay","Purse Seine",10,"Canada 100",NA,NA,NA,NA,63.999975
+"441","2021-08-19 Lady Melissa",494476,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,79
+"442","2021-08-27 Canada 100",494720,"2021-08-19",231,"Scots Bay",NA,NA,"2021-08-27",239,"Scots Bay","Purse Seine",8,"Canada 100",NA,NA,NA,NA,63.999975
+"443","2021-08-27 Canada 100",494768,"2021-08-19",231,"Scots Bay",NA,NA,"2021-08-27",239,"Scots Bay","Purse Seine",8,"Canada 100",NA,NA,NA,NA,63.999975
+"444","2021-09-01 Fundy Monarch",494926,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,51.000015
+"445","2021-09-01 Morning Star",494947,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,78
+"446","2021-09-01 Brunswick Provider",494962,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,27
+"447","2022-08-09 Morning Star",495455,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"448","2022-08-09 Morning Star",495458,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"449","2022-08-09 Morning Star",495462,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"450","2022-08-09 Brunswick Provider",495463,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,114.99996
+"451","2022-08-09 Morning Star",495471,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"452","2022-08-09 Morning Star",495479,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"453","2022-08-09 Morning Star",495488,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"454","2022-08-09 Morning Star",495489,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"455","2022-08-10 Canada 100",495496,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Canada 100",NA,NA,NA,NA,87.99999
+"456","2022-08-09 Morning Star",495498,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"457","2022-08-09 Morning Star",495506,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"458","2022-08-09 Morning Star",495517,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"459","2022-08-09 Brunswick Provider",495520,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,114.99996
+"460","2022-08-10 Lady Melissa",495548,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Melissa",NA,NA,NA,NA,110.999955
+"461","2022-08-09 Morning Star",495553,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"462","2022-08-09 Morning Star",495555,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"463","2022-08-09 Sealife II",495558,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay (Area 8)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,52.85715
+"464","2022-08-09 Lady Janice II",495560,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,89.000015
+"465","2022-08-09 Morning Star",495565,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"466","2022-08-09 Morning Star",495566,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"467","2022-08-09 Morning Star",495600,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"468","2022-08-10 Lady Janice II",495625,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,74.000016
+"469","2022-08-10 Lady Janice II",495659,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,74.000016
+"470","2022-08-10 Leroy & Barry II",495666,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"471","2022-08-10 Leroy & Barry II",495670,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"472","2022-08-10 Canada 100",495675,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Canada 100",NA,NA,NA,NA,87.99999
+"473","2022-08-10 Leroy & Barry II",495691,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"474","2022-08-10 Lady Janice II",495701,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,74.000016
+"475","2022-08-10 Leroy & Barry II",495703,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"476","2022-08-24 Brunswick Provider",495779,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",17,"Brunswick Provider",NA,NA,NA,NA,50.000005
+"477","2022-08-12 Canada 100",495826,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",5,"Canada 100",NA,NA,NA,NA,107.99998
+"478","2022-08-10 Leroy & Barry II",495848,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"479","2022-08-10 Lady Janice II",495858,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,74.000016
+"480","2022-08-11 Lady Melissa",495866,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",4,"Lady Melissa",NA,NA,NA,NA,33
+"481","2022-08-10 Lady Janice II",495876,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,74.000016
+"482","2022-08-10 Lady Melissa",495883,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Melissa",NA,NA,NA,NA,110.999955
+"483","2022-08-10 Leroy & Barry II",495962,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"484","2022-08-10 Leroy & Barry II",495990,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"485","2022-08-17 Morning Star",495992,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-17",229,"Scots Bay","Purse Seine",10,"Morning Star",NA,NA,NA,NA,112.99995
+"486","2022-08-10 Leroy & Barry II",495993,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"487","2022-07-15 Brunswick Provider",496468,"2022-06-20",171,"Other",NA,NA,"2022-07-15",196,"White Head","Purse Seine",25,"Brunswick Provider",NA,NA,NA,NA,83.99997
+"488","2022-07-15 Brunswick Provider",496592,"2022-06-20",171,"Other",NA,NA,"2022-07-15",196,"White Head","Purse Seine",25,"Brunswick Provider",NA,NA,NA,NA,83.99997
+"489","2022-07-08 Brunswick Provider",496891,"2022-06-21",172,"Other",NA,NA,"2022-07-08",189,"White Head","Purse Seine",17,"Brunswick Provider",NA,NA,NA,NA,61.99999
+"490","2022-08-12 Canada 100",498082,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,107.99998
+"491","2022-08-26 Sealife II",498250,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",10,"Sealife II",NA,NA,NA,NA,96
+"492","2022-08-26 Leroy & Barry II",498282,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",10,"Leroy & Barry II",NA,NA,NA,NA,68.99997
+"493","2022-08-26 Morning Star",498300,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",10,"Morning Star",NA,NA,NA,NA,89
+"494","2022-08-31 Lady Janice II",498315,"2022-08-16",228,"German Bank",NA,NA,"2022-08-31",243,"German Bank (Area 7)","Purse Seine",15,"Lady Janice II",NA,NA,NA,NA,78
+"495","2022-08-26 Morning Star",498371,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",10,"Morning Star",NA,NA,NA,NA,89
+"496","2022-08-26 Lady Janice II",498420,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",10,"Lady Janice II",NA,NA,NA,NA,51.000015
+"497","2022-08-30 Lady Janice II",498441,"2022-08-16",228,"German Bank",NA,NA,"2022-08-30",242,"German Bank (Area 7)","Purse Seine",14,"Lady Janice II",NA,NA,NA,NA,151.00005
+"498","2022-09-21 Morning Star",498466,"2022-08-16",228,"German Bank",NA,NA,"2022-09-21",264,"Seal Island","Purse Seine",36,"Morning Star",NA,NA,NA,NA,105.999985
+"499","2022-08-26 Sealife II",498479,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",10,"Sealife II",NA,NA,NA,NA,96
+"500","2022-08-30 Lady Janice II",498533,"2022-08-16",228,"German Bank",NA,NA,"2022-08-30",242,"German Bank (Area 7)","Purse Seine",14,"Lady Janice II",NA,NA,NA,NA,151.00005
+"501","2022-08-26 Sealife II",498552,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",10,"Sealife II",NA,NA,NA,NA,96
+"502","2022-09-01 Morning Star",498624,"2022-08-16",228,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",16,"Morning Star",NA,NA,NA,NA,78
+"503","2022-08-31 Lady Melissa",498641,"2022-08-16",228,"German Bank",NA,NA,"2022-08-31",243,"German Bank (Area 7)","Purse Seine",15,"Lady Melissa",NA,NA,NA,NA,74.00003
+"504","2022-08-30 Fundy Monarch",498647,"2022-08-16",228,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",14,"Fundy Monarch",NA,NA,NA,NA,193.99992
+"505","2022-08-24 Fundy Monarch",498732,"2022-08-22",234,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,97.00002
+"506","2022-08-24 Brunswick Provider",498747,"2022-08-22",234,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,50.000005
+"507","2022-08-24 Brunswick Provider",498778,"2022-08-23",235,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,50.000005
+"508","2022-08-24 Fundy Monarch",498795,"2022-08-23",235,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,97.00002
+"509","2022-09-06 Canada 100",498814,"2022-08-23",235,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",14,"Canada 100",NA,NA,NA,NA,37.666667
+"510","2022-08-24 Fundy Monarch",498828,"2022-08-23",235,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,97.00002
+"511","2022-08-24 Fundy Monarch",498866,"2022-08-23",235,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,97.00002
+"512","2022-09-06 Sealife II",498868,"2022-08-23",235,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay (Area 8)","Purse Seine",14,"Sealife II",NA,NA,NA,NA,44
+"513","2022-08-24 Fundy Monarch",498899,"2022-08-23",235,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,97.00002
+"514","2022-08-24 Fundy Monarch",498935,"2022-08-23",235,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,97.00002
+"515","2022-09-06 Canada 100",498963,"2022-08-23",235,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",14,"Canada 100",NA,NA,NA,NA,37.666667
+"516","2022-08-17 Morning Star",499078,"2022-07-27",208,"Scots Bay",NA,NA,"2022-08-17",229,"Scots Bay","Purse Seine",21,"Morning Star",NA,NA,NA,NA,112.99995
+"517","2022-07-29 Lady Janice II",499124,"2022-07-27",208,"Scots Bay",NA,NA,"2022-07-29",210,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,68.999976
+"518","2022-07-28 Leroy & Barry II",499156,"2022-07-27",208,"Scots Bay",NA,NA,"2022-07-28",209,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,55.00002
+"519","2022-08-09 Morning Star",499203,"2022-07-27",208,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",13,"Morning Star",NA,NA,NA,NA,115.99995
+"520","2022-08-16 Brunswick Provider",499869,"2022-08-15",227,"German Bank",NA,NA,"2022-08-16",228,"German Bank","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,116.00004
+"521","2022-08-26 Morning Star",499884,"2022-08-15",227,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",11,"Morning Star",NA,NA,NA,NA,89
+"522","2022-08-16 Lady Melissa",499939,"2022-08-15",227,"German Bank",NA,NA,"2022-08-16",228,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,99
+"523","2022-08-16 Lady Melissa",499943,"2022-08-15",227,"German Bank",NA,NA,"2022-08-16",228,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,99
+"524","2022-08-16 Lady Melissa",499949,"2022-08-15",227,"German Bank",NA,NA,"2022-08-16",228,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,99
+"525","2022-08-26 Morning Star",499954,"2022-08-15",227,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",11,"Morning Star",NA,NA,NA,NA,89
+"526","2022-08-26 Sealife II",499957,"2022-08-15",227,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",11,"Sealife II",NA,NA,NA,NA,96
+"527","2022-08-16 Lady Melissa",499966,"2022-08-15",227,"German Bank",NA,NA,"2022-08-16",228,"German Bank (Area 7)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,99
+"528","2022-08-10 Leroy & Barry II",500041,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"529","2022-08-10 Leroy & Barry II",500047,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"530","2022-08-10 Lady Melissa",500048,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Lady Melissa",NA,NA,NA,NA,110.999955
+"531","2022-08-11 Lady Janice II",500049,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",4,"Lady Janice II",NA,NA,NA,NA,161.999945
+"532","2022-08-10 Leroy & Barry II",500052,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"533","2022-08-10 Canada 100",500056,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Canada 100",NA,NA,NA,NA,87.99999
+"534","2022-08-10 Leroy & Barry II",500063,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"535","2022-08-10 Leroy & Barry II",500073,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"536","2022-08-10 Leroy & Barry II",500103,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"537","2022-08-10 Lady Janice II",500115,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,74.000016
+"538","2022-08-10 Leroy & Barry II",500131,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"539","2022-08-10 Brunswick Provider",500184,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"540","2022-08-10 Leroy & Barry II",500195,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"541","2022-08-10 Lady Janice II",500213,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,74.000016
+"542","2022-09-07 Fundy Monarch",500217,"2022-08-07",219,"Scots Bay",NA,NA,"2022-09-07",250,"Scots Bay","Purse Seine",31,"Fundy Monarch",NA,NA,NA,NA,146.000065
+"543","2022-08-17 Leroy & Barry II",500225,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-17",229,"Scots Bay","Purse Seine",10,"Leroy & Barry II",NA,NA,NA,NA,115.000032
+"544","2022-08-10 Canada 100",500226,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Canada 100",NA,NA,NA,NA,87.99999
+"545","2022-08-12 Canada 100",500245,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",5,"Canada 100",NA,NA,NA,NA,107.99998
+"546","2022-08-11 Lady Janice II",500249,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",4,"Lady Janice II",NA,NA,NA,NA,161.999945
+"547","2022-08-10 Brunswick Provider",500252,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"548","2022-08-10 Leroy & Barry II",500256,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"549","2022-08-17 Morning Star",500270,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-17",229,"Scots Bay","Purse Seine",10,"Morning Star",NA,NA,NA,NA,112.99995
+"550","2022-08-11 Brunswick Provider",500271,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-11",223,"Long Island Shore","Purse Seine",4,"Brunswick Provider",NA,NA,NA,NA,15
+"551","2022-08-10 Canada 100",500283,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Canada 100",NA,NA,NA,NA,87.99999
+"552","2022-08-09 Morning Star",500296,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"553","2022-08-10 Lady Melissa",500297,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Melissa",NA,NA,NA,NA,110.999955
+"554","2022-08-10 Brunswick Provider",500301,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"555","2022-08-11 Lady Janice II",500352,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,161.999945
+"556","2022-08-12 Canada 100",500392,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",3,"Canada 100",NA,NA,NA,NA,107.99998
+"557","2022-08-11 Sealife II",500396,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,72.999972
+"558","2022-08-12 Canada 100",500458,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",3,"Canada 100",NA,NA,NA,NA,107.99998
+"559","2022-08-11 Sealife II",500486,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,72.999972
+"560","2022-08-24 Fundy Monarch",500558,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-24",236,"Scots Bay","Purse Seine",15,"Fundy Monarch",NA,NA,NA,NA,97.00002
+"561","2022-08-11 Sealife II",500598,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,72.999972
+"562","2022-08-12 Canada 100",500658,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",3,"Canada 100",NA,NA,NA,NA,107.99998
+"563","2022-08-12 Canada 100",500695,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,107.99998
+"564","2022-08-30 Fundy Monarch",500735,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",20,"Fundy Monarch",NA,NA,NA,NA,193.99992
+"565","2022-08-12 Canada 100",500952,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,107.99998
+"566","2022-08-12 Canada 100",500961,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,107.99998
+"567","2022-09-08 Lady Janice II",502044,"2022-08-22",234,"Scots Bay",NA,NA,"2022-09-08",251,"Scots Bay (Area 8)","Purse Seine",17,"Lady Janice II",NA,NA,NA,NA,20
+"568","2022-09-19 Fundy Monarch",502085,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-19",262,"Scots Bay","Purse Seine",26,"Fundy Monarch",NA,NA,NA,NA,189
+"569","2022-09-06 Brunswick Provider",502094,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Brunswick Provider",NA,NA,NA,NA,100.00004
+"570","2022-09-06 Canada 100",502095,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Canada 100",NA,NA,NA,NA,37.666667
+"571","2022-09-06 Canada 100",502111,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Canada 100",NA,NA,NA,NA,37.666667
+"572","2022-09-06 Canada 100",502129,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Canada 100",NA,NA,NA,NA,37.666667
+"573","2022-09-06 Canada 100",502148,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Canada 100",NA,NA,NA,NA,37.666667
+"574","2022-09-06 Canada 100",502190,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Canada 100",NA,NA,NA,NA,37.666667
+"575","2022-09-06 Brunswick Provider",502247,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Brunswick Provider",NA,NA,NA,NA,100.00004
+"576","2022-09-08 Canada 100",502292,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-08",251,"Scots Bay","Purse Seine",15,"Canada 100",NA,NA,NA,NA,47
+"577","2022-08-30 Morning Star",502308,"2022-08-24",236,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",6,"Morning Star",NA,NA,NA,NA,116.00004
+"578","2022-09-02 Morning Star",502309,"2022-08-24",236,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",9,"Morning Star",NA,NA,NA,NA,107.000025
+"579","2022-08-31 Lady Janice II",502315,"2022-08-24",236,"German Bank",NA,NA,"2022-08-31",243,"German Bank (Area 7)","Purse Seine",7,"Lady Janice II",NA,NA,NA,NA,78
+"580","2022-09-01 Morning Star",502337,"2022-08-24",236,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",8,"Morning Star",NA,NA,NA,NA,78
+"581","2022-08-26 Leroy & Barry II",502361,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,68.99997
+"582","2022-09-01 Morning Star",502380,"2022-08-24",236,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",8,"Morning Star",NA,NA,NA,NA,78
+"583","2022-08-26 Sealife II",502385,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,96
+"584","2022-08-26 Sealife II",502429,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,96
+"585","2022-09-01 Morning Star",502496,"2022-08-24",236,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",8,"Morning Star",NA,NA,NA,NA,78
+"586","2022-08-26 Lady Janice II",502516,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,51.000015
+"587","2022-08-26 Lady Janice II",502546,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,51.000015
+"588","2022-08-26 Sealife II",502550,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,96
+"589","2022-08-31 Lady Melissa",502622,"2022-08-24",236,"German Bank",NA,NA,"2022-08-31",243,"German Bank (Area 7)","Purse Seine",7,"Lady Melissa",NA,NA,NA,NA,74.00003
+"590","2022-09-02 Morning Star",502653,"2022-08-24",236,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",9,"Morning Star",NA,NA,NA,NA,107.000025
+"591","2022-08-30 Fundy Monarch",502692,"2022-08-24",236,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",6,"Fundy Monarch",NA,NA,NA,NA,193.99992
+"592","2022-08-26 Lady Janice II",502718,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,51.000015
+"593","2022-08-30 Morning Star",502723,"2022-08-24",236,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",6,"Morning Star",NA,NA,NA,NA,116.00004
+"594","2022-08-26 Leroy & Barry II",502724,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,68.99997
+"595","2022-08-26 Leroy & Barry II",502769,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,68.99997
+"596","2022-08-30 Morning Star",502796,"2022-08-24",236,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",6,"Morning Star",NA,NA,NA,NA,116.00004
+"597","2022-08-26 Leroy & Barry II",502797,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,68.99997
+"598","2022-08-31 Morning Star",502847,"2022-08-24",236,"German Bank",NA,NA,"2022-08-31",243,"German Bank","Purse Seine",7,"Morning Star",NA,NA,NA,NA,13.000005
+"599","2022-08-31 Lady Janice II",502850,"2022-08-24",236,"German Bank",NA,NA,"2022-08-31",243,"German Bank (Area 7)","Purse Seine",7,"Lady Janice II",NA,NA,NA,NA,78
+"600","2022-08-26 Lady Janice II",502885,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank (Area 7)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,51.000015
+"601","2022-08-30 Fundy Monarch",502898,"2022-08-24",236,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",6,"Fundy Monarch",NA,NA,NA,NA,193.99992
+"602","2022-09-02 Morning Star",502903,"2022-08-24",236,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",9,"Morning Star",NA,NA,NA,NA,107.000025
+"603","2022-08-26 Morning Star",502933,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,89
+"604","2022-08-26 Leroy & Barry II",502976,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,68.99997
+"605","2022-09-01 Morning Star",502992,"2022-08-30",242,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,78
+"606","2022-08-10 Brunswick Provider",506114,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"607","2022-08-10 Leroy & Barry II",506117,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,98
+"608","2022-08-10 Brunswick Provider",506149,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"609","2022-09-19 Canada 100",506218,"2022-08-09",221,"Scots Bay",NA,NA,"2022-09-19",262,"Scots Bay","Purse Seine",41,"Canada 100",NA,NA,NA,NA,71.999968
+"610","2022-07-08 Canada 100",507389,"2022-07-04",185,"German Bank",NA,NA,"2022-07-08",189,"White Head","Purse Seine",4,"Canada 100",NA,NA,NA,NA,28.999992
+"611","2022-07-15 Brunswick Provider",507438,"2022-07-04",185,"German Bank",NA,NA,"2022-07-15",196,"White Head","Purse Seine",11,"Brunswick Provider",NA,NA,NA,NA,83.99997
+"612","2022-07-15 Brunswick Provider",507609,"2022-07-05",186,"German Bank",NA,NA,"2022-07-15",196,"White Head","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,83.99997
+"613","2022-07-15 Brunswick Provider",507716,"2022-07-05",186,"German Bank",NA,NA,"2022-07-15",196,"White Head","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,83.99997
+"614","2022-07-08 Brunswick Provider",507736,"2022-07-05",186,"German Bank",NA,NA,"2022-07-08",189,"White Head","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,61.99999
+"615","2022-07-08 Brunswick Provider",507737,"2022-07-05",186,"German Bank",NA,NA,"2022-07-08",189,"White Head","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,61.99999
+"616","2021-09-01 Brunswick Provider",510055,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,27
+"617","2021-09-01 Canada 100",510072,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"618","2021-10-21 Morning Star",510089,"2021-10-18",291,"German Bank",NA,NA,"2021-10-21",294,"German Bank","Purse Seine",3,"Morning Star",NA,NA,NA,NA,115
+"619","2021-10-22 Morning Star",510101,"2021-10-18",291,"German Bank",NA,NA,"2021-10-22",295,"German Bank","Purse Seine",4,"Morning Star",NA,NA,NA,NA,53
+"620","2021-10-21 Morning Star",510146,"2021-10-18",291,"German Bank",NA,NA,"2021-10-21",294,"German Bank","Purse Seine",3,"Morning Star",NA,NA,NA,NA,115
+"621","2021-10-21 Brunswick Provider",510156,"2021-10-18",291,"German Bank",NA,NA,"2021-10-21",294,"German Bank","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,101.999952
+"622","2022-09-01 Sealife II",510467,"2022-08-29",241,"German Bank",NA,NA,"2022-09-01",244,"German Bank (Area 7)","Purse Seine",3,"Sealife II",NA,NA,NA,NA,35.999985
+"623","2022-09-02 Morning Star",510529,"2022-08-29",241,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",4,"Morning Star",NA,NA,NA,NA,107.000025
+"624","2022-09-01 Sealife II",510552,"2022-08-29",241,"German Bank",NA,NA,"2022-09-01",244,"German Bank (Area 7)","Purse Seine",3,"Sealife II",NA,NA,NA,NA,35.999985
+"625","2022-08-31 Lady Janice II",510570,"2022-08-29",241,"German Bank",NA,NA,"2022-08-31",243,"German Bank (Area 7)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,78
+"626","2022-09-02 Morning Star",510587,"2022-08-29",241,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",4,"Morning Star",NA,NA,NA,NA,107.000025
+"627","2022-09-01 Tasha Marie",510594,"2022-08-29",241,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",3,"Tasha Marie",NA,NA,NA,NA,16.15
+"628","2022-08-31 Lady Melissa",510611,"2022-08-29",241,"German Bank",NA,NA,"2022-08-31",243,"German Bank (Area 7)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,74.00003
+"629","2022-09-02 Morning Star",510638,"2022-09-01",244,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,107.000025
+"630","2021-06-14 Lady Melissa",511097,"2021-06-13",164,"Other",NA,NA,"2021-06-14",165,"GANNET DRY LEDGE-AREA 5","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,56.000027
+"631","2021-06-14 Sealife II",511150,"2021-06-13",164,"Other",NA,NA,"2021-06-14",165,"GANNET DRY LEDGE-AREA 5","Purse Seine",1,"Sealife II",NA,NA,NA,NA,34
+"632","2021-09-15 Canada 100",511231,"2021-06-14",165,"Other",NA,NA,"2021-09-15",258,"German Bank","Purse Seine",93,"Canada 100",NA,NA,NA,NA,91.000032
+"633","2021-08-02 Fundy Monarch",511454,"2021-06-17",168,"Other",NA,NA,"2021-08-02",214,"Scots Bay","Purse Seine",46,"Fundy Monarch",NA,NA,NA,NA,68.00003
+"634","2021-08-04 Brunswick Provider",511675,"2021-06-20",171,"Scots Bay",NA,NA,"2021-08-04",216,"McDormand Patch","Purse Seine",45,"Brunswick Provider",NA,NA,NA,NA,45.99999
+"635","2021-08-03 Canada 100",511729,"2021-06-20",171,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay","Purse Seine",44,"Canada 100",NA,NA,NA,NA,22.33334
+"636","2021-08-04 Morning Star",512120,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-04",216,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,28
+"637","2022-07-28 Lady Janice II",512376,"2021-08-04",216,"Scots Bay",NA,NA,"2022-07-28",209,"Scots Bay (Area 8)","Purse Seine",358,"Lady Janice II",NA,NA,NA,NA,185
+"638","2021-08-10 Canada 100",512503,"2021-08-09",221,"Other",NA,NA,"2021-08-10",222,"Moore's Ledge","Purse Seine",1,"Canada 100",NA,NA,NA,NA,21
+"639","2021-08-10 Canada 100",512543,"2021-08-09",221,"Other",NA,NA,"2021-08-10",222,"Moore's Ledge & Prong","Purse Seine",1,"Canada 100",NA,NA,NA,NA,21
+"640","2021-08-10 Canada 100",512567,"2021-08-09",221,"Other",NA,NA,"2021-08-10",222,"Moore's Ledge","Purse Seine",1,"Canada 100",NA,NA,NA,NA,21
+"641","2021-10-06 Morning Star",514164,"2021-10-04",277,"German Bank",NA,NA,"2021-10-06",279,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,137
+"642","2021-10-06 Morning Star",514422,"2021-10-05",278,"German Bank",NA,NA,"2021-10-06",279,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,137
+"643","2021-10-06 Morning Star",514447,"2021-10-05",278,"German Bank",NA,NA,"2021-10-06",279,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,137
+"644","2021-10-07 Brunswick Provider",514635,"2021-10-05",278,"German Bank",NA,NA,"2021-10-07",280,"Seal Island","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,133.000064
+"645","2021-10-07 Brunswick Provider",514668,"2021-10-05",278,"German Bank",NA,NA,"2021-10-07",280,"Seal Island","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,133.000064
+"646","2021-10-07 Leroy & Barry II",514724,"2021-10-05",278,"German Bank",NA,NA,"2021-10-07",280,"Seal Island ","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,108.000048
+"647","2021-10-07 Brunswick Provider",514729,"2021-10-05",278,"German Bank",NA,NA,"2021-10-07",280,"Seal Island","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,133.000064
+"648","2021-10-07 Leroy & Barry II",514759,"2021-10-05",278,"German Bank",NA,NA,"2021-10-07",280,"Seal Island ","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,108.000048
+"649","2021-10-07 Brunswick Provider",514777,"2021-10-05",278,"German Bank",NA,NA,"2021-10-07",280,"Seal Island","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,133.000064
+"650","2021-10-07 Leroy & Barry II",514778,"2021-10-05",278,"German Bank",NA,NA,"2021-10-07",280,"Seal Island ","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,108.000048
+"651","2021-10-07 Brunswick Provider",514801,"2021-10-06",279,"German Bank",NA,NA,"2021-10-07",280,"Seal Island","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,133.000064
+"652","2021-07-19 Lady Janice II",515196,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-19",200,"Scots Bay (Area 8)","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,125.125
+"653","2021-07-20 Leroy & Barry II",515202,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-20",201,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,81.999996
+"654","2021-08-04 Brunswick Provider",515215,"2021-07-18",199,"Scots Bay",NA,NA,"2021-08-04",216,"McDormand Patch","Purse Seine",17,"Brunswick Provider",NA,NA,NA,NA,45.99999
+"655","2021-07-20 Lady Melissa",515504,"2021-07-18",199,"Scots Bay",NA,NA,"2021-07-20",201,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,72.000009
+"656","2022-08-10 Brunswick Provider",516366,"2021-10-07",280,"Other",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",307,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"657","2021-10-21 Morning Star",516640,"2021-10-20",293,"German Bank",NA,NA,"2021-10-21",294,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,115
+"658","2021-10-21 Morning Star",516656,"2021-10-20",293,"German Bank",NA,NA,"2021-10-21",294,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,115
+"659","2021-10-22 Lady Janice II",516733,"2021-10-21",294,"German Bank",NA,NA,"2021-10-22",295,"German Bank (Area 7)","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,66.780486
+"660","2021-10-22 Morning Star",516745,"2021-10-21",294,"German Bank",NA,NA,"2021-10-22",295,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,53
+"661","2021-10-22 Morning Star",516759,"2021-10-21",294,"German Bank",NA,NA,"2021-10-22",295,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,53
+"662","2021-10-26 Leroy & Barry II",516760,"2021-10-21",294,"German Bank",NA,NA,"2021-10-26",299,"German Bank","Purse Seine",5,"Leroy & Barry II",NA,NA,NA,NA,88.00002
+"663","2021-10-26 Leroy & Barry II",516963,"2021-10-21",294,"German Bank",NA,NA,"2021-10-26",299,"German Bank","Purse Seine",5,"Leroy & Barry II",NA,NA,NA,NA,88.00002
+"664","2022-08-10 Lady Melissa",518505,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,110.999955
+"665","2022-08-10 Leroy & Barry II",518513,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,98
+"666","2022-08-10 Leroy & Barry II",518517,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,98
+"667","2022-08-10 Lady Janice II",518533,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,74.000016
+"668","2022-08-10 Lady Janice II",518601,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,74.000016
+"669","2022-08-10 Leroy & Barry II",518626,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,98
+"670","2022-08-10 Leroy & Barry II",518630,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,98
+"671","2022-08-10 Lady Melissa",518644,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,110.999955
+"672","2022-08-11 Lady Janice II",518667,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay","Purse Seine",3,"Lady Janice II",NA,NA,NA,NA,161.999945
+"673","2022-08-10 Lady Janice II",518726,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,74.000016
+"674","2022-08-10 Leroy & Barry II",518735,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,98
+"675","2022-08-10 Leroy & Barry II",518748,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,98
+"676","2022-08-10 Lady Janice II",518776,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,74.000016
+"677","2022-08-10 Leroy & Barry II",518780,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,98
+"678","2022-08-11 Sealife II",518791,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",3,"Sealife II",NA,NA,NA,NA,72.999972
+"679","2022-08-10 Lady Janice II",518800,"2022-08-08",220,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,74.000016
+"680","2022-09-06 Canada 100",522021,"2022-08-11",223,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",26,"Canada 100",NA,NA,NA,NA,37.666667
+"681","2022-08-12 Canada 100",522025,"2022-08-11",223,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,107.99998
+"682","2022-08-12 Canada 100",522029,"2022-08-11",223,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,107.99998
+"683","2022-08-23 Lady Melissa",522223,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-23",235,"Scots Bay (Area 8)","Purse Seine",13,"Lady Melissa",NA,NA,NA,NA,40
+"684","2022-08-11 Lady Janice II",522291,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,161.999945
+"685","2022-08-11 Sealife II",522380,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",1,"Sealife II",NA,NA,NA,NA,72.999972
+"686","2022-08-11 Sealife II",522389,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-11",223,"Scots Bay (Area 8)","Purse Seine",1,"Sealife II",NA,NA,NA,NA,72.999972
+"687","2022-08-17 Morning Star",522397,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-17",229,"Scots Bay","Purse Seine",7,"Morning Star",NA,NA,NA,NA,112.99995
+"688","2022-09-02 Morning Star",522460,"2022-08-16",228,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",17,"Morning Star",NA,NA,NA,NA,107.000025
+"689","2022-08-26 Morning Star",522469,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",10,"Morning Star",NA,NA,NA,NA,89
+"690","2022-08-12 Canada 100",522501,"2022-08-11",223,"Scots Bay",NA,NA,"2022-08-12",224,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,107.99998
+"691","2022-09-02 Morning Star",522544,"2022-08-11",223,"Scots Bay",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",22,"Morning Star",NA,NA,NA,NA,107.000025
+"692","2022-08-17 Morning Star",522563,"2022-08-11",223,"Scots Bay",NA,NA,"2022-08-17",229,"Scots Bay","Purse Seine",6,"Morning Star",NA,NA,NA,NA,112.99995
+"693","2022-08-26 Morning Star",522665,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",10,"Morning Star",NA,NA,NA,NA,89
+"694","2022-08-26 Morning Star",522729,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",10,"Morning Star",NA,NA,NA,NA,89
+"695","2022-08-26 Leroy & Barry II",522747,"2022-08-16",228,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",10,"Leroy & Barry II",NA,NA,NA,NA,68.99997
+"696","2022-08-30 Fundy Monarch",522754,"2022-08-16",228,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",14,"Fundy Monarch",NA,NA,NA,NA,193.99992
+"697","2022-09-02 Morning Star",522803,"2022-08-24",236,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",9,"Morning Star",NA,NA,NA,NA,107.000025
+"698","2022-08-26 Morning Star",522854,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,89
+"699","2022-09-02 Tasha Marie",522875,"2022-08-24",236,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",9,"Tasha Marie",NA,NA,NA,NA,65.99999
+"700","2022-08-30 Morning Star",522877,"2022-08-24",236,"German Bank",NA,NA,"2022-08-30",242,"German Bank","Purse Seine",6,"Morning Star",NA,NA,NA,NA,116.00004
+"701","2022-08-26 Leroy & Barry II",522891,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,68.99997
+"702","2022-08-26 Morning Star",522911,"2022-08-24",236,"German Bank",NA,NA,"2022-08-26",238,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,89
+"703","2022-09-01 Morning Star",522938,"2022-08-24",236,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",8,"Morning Star",NA,NA,NA,NA,78
+"704","2021-10-08 Morning Star",526523,"2021-10-05",278,"German Bank",NA,NA,"2021-10-08",281,"Seal Island ","Purse Seine",3,"Morning Star",NA,NA,NA,NA,39
+"705","2021-10-21 Morning Star",526873,"2021-10-20",293,"German Bank",NA,NA,"2021-10-21",294,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,115
+"706","2021-09-01 Canada 100",527118,"2020-08-24",237,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",373,"Canada 100",NA,NA,NA,NA,80
+"707","2020-06-15 Morning Star",531273,"2020-06-14",166,"Scots Bay",NA,NA,"2020-06-15",167,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,131
+"708","2020-08-12 Lady Melissa",531356,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-12",225,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,102.00002
+"709","2020-08-12 Lady Melissa",531383,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-12",225,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,102.00002
+"710","2020-08-18 Lady Melissa",531489,"2020-08-17",230,"German Bank",NA,NA,"2020-08-18",231,"German Bank","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,99
+"711","2020-08-12 Canada 100",550014,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-12",225,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,43
+"712","2020-08-11 Canada 100",550036,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-11",224,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,110.00004
+"713","2020-08-12 Leroy & Barry II",550037,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-12",225,"Scots Bay","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,71.000024
+"714","2020-08-24 Fundy Monarch",550123,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-24",237,"Scots Bay","Purse Seine",14,"Fundy Monarch",NA,NA,NA,NA,222.99992
+"715","2020-08-11 Sealife II",550158,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-11",224,"Scots Bay (Area 8)","Purse Seine",1,"Sealife II",NA,NA,NA,NA,50.000005
+"716","2020-08-11 Morning Star",550159,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-11",224,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,79.99996
+"717","2020-08-11 Lady Janice II",550166,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-11",224,"Scots Bay (Area 8)","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,99.4012
+"718","2020-08-11 Canada 100",550167,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-11",224,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,110.00004
+"719","2020-08-11 Canada 100",550194,"2020-08-10",223,"Scots Bay",NA,NA,"2020-08-11",224,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,110.00004
+"720","2020-10-15 Fundy Monarch",551097,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"721","2020-10-15 Fundy Monarch",551110,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"722","2020-10-15 Fundy Monarch",551142,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"723","2020-10-15 Fundy Monarch",551214,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"724","2022-07-15 Canada 100",551575,"2022-07-08",189,"Other",NA,NA,"2022-07-15",196,"White Head","Purse Seine",7,"Canada 100",NA,NA,NA,NA,64.999998
+"725","2020-10-15 Canada 100",552010,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Canada 100",NA,NA,NA,NA,44.00001
+"726","2020-10-13 Brunswick Provider",552014,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,72
+"727","2020-10-15 Fundy Monarch",552081,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"728","2020-10-14 Fundy Monarch",552085,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"German Bank","Purse Seine",8,"Fundy Monarch",NA,NA,NA,NA,22
+"729","2020-10-20 Brunswick Provider",552177,"2020-10-06",280,"Other",NA,NA,"2020-10-20",294,"Wolves","Purse Seine",14,"Brunswick Provider",NA,NA,NA,NA,11.000004
+"730","2020-10-16 Brunswick Provider",552243,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"731","2020-10-16 Brunswick Provider",552271,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"732","2020-10-14 Brunswick Provider",552293,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"733","2020-10-16 Brunswick Provider",552305,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"734","2020-10-15 Fundy Monarch",552318,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"735","2020-10-15 Fundy Monarch",552378,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"736","2020-10-14 Brunswick Provider",552456,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"737","2020-10-14 Fundy Monarch",552588,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"German Bank","Purse Seine",8,"Fundy Monarch",NA,NA,NA,NA,22
+"738","2020-10-15 Fundy Monarch",552635,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"739","2020-10-14 Brunswick Provider",552683,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"740","2020-10-16 Brunswick Provider",552707,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"741","2020-10-13 Canada 100",552758,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Canada 100",NA,NA,NA,NA,48.461535
+"742","2020-10-15 Brunswick Provider",552817,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Brunswick Provider",NA,NA,NA,NA,76.000001
+"743","2020-10-14 Brunswick Provider",552826,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"744","2020-10-15 Fundy Monarch",552845,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"745","2020-10-15 Fundy Monarch",552867,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"746","2020-10-15 Fundy Monarch",552975,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"747","2020-10-15 Fundy Monarch",553003,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"748","2020-10-15 Fundy Monarch",553019,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"749","2020-10-13 Brunswick Provider",553023,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,72
+"750","2020-10-14 Brunswick Provider",553089,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"751","2020-10-15 Canada 100",553247,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Canada 100",NA,NA,NA,NA,44.00001
+"752","2020-10-15 Fundy Monarch",553280,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"753","2020-10-16 Brunswick Provider",553314,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"754","2020-10-13 Brunswick Provider",553350,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,72
+"755","2020-10-14 Brunswick Provider",553369,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"756","2020-10-13 Canada 100",553378,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Canada 100",NA,NA,NA,NA,48.461535
+"757","2020-10-14 Brunswick Provider",553399,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"758","2020-10-16 Brunswick Provider",553403,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"759","2020-10-16 Brunswick Provider",553422,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"760","2020-10-13 Canada 100",553430,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Canada 100",NA,NA,NA,NA,48.461535
+"761","2020-10-14 Brunswick Provider",553467,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"762","2020-10-14 Brunswick Provider",553500,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"763","2020-10-13 Brunswick Provider",553507,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,72
+"764","2020-10-16 Brunswick Provider",553511,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"765","2020-10-13 Canada 100",553519,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Canada 100",NA,NA,NA,NA,48.461535
+"766","2020-10-13 Brunswick Provider",553597,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,72
+"767","2020-10-13 Canada 100",553671,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Canada 100",NA,NA,NA,NA,48.461535
+"768","2020-10-13 Brunswick Provider",553675,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,72
+"769","2020-10-13 Brunswick Provider",553679,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,72
+"770","2020-10-15 Fundy Monarch",553795,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Fundy Monarch",NA,NA,NA,NA,78
+"771","2020-10-13 Canada 100",553853,"2020-10-06",280,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",7,"Canada 100",NA,NA,NA,NA,48.461535
+"772","2020-10-14 Brunswick Provider",553900,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"773","2020-10-15 Brunswick Provider",553909,"2020-10-06",280,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",9,"Brunswick Provider",NA,NA,NA,NA,76.000001
+"774","2020-10-16 Brunswick Provider",553929,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"775","2020-10-16 Brunswick Provider",553947,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"776","2020-10-16 Brunswick Provider",553962,"2020-10-06",280,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",10,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"777","2020-10-14 Brunswick Provider",553967,"2020-10-06",280,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",8,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"778","2020-10-14 Brunswick Provider",554001,"2020-10-13",287,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"779","2020-10-20 Brunswick Provider",554015,"2020-10-13",287,"Other",NA,NA,"2020-10-20",294,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,11.000004
+"780","2020-10-14 Brunswick Provider",554021,"2020-10-13",287,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"781","2020-10-15 Brunswick Provider",554063,"2020-10-13",287,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,76.000001
+"782","2020-10-15 Fundy Monarch",554103,"2020-10-13",287,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,78
+"783","2020-10-16 Brunswick Provider",554261,"2020-10-13",287,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"784","2020-10-16 Brunswick Provider",554368,"2020-10-13",287,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"785","2020-10-15 Fundy Monarch",554402,"2020-10-13",287,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,78
+"786","2020-10-14 Brunswick Provider",554416,"2020-10-13",287,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"787","2020-10-16 Brunswick Provider",554430,"2020-10-13",287,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"788","2020-10-15 Fundy Monarch",554437,"2020-10-13",287,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,78
+"789","2020-10-15 Fundy Monarch",554485,"2020-10-13",287,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,78
+"790","2020-10-14 Brunswick Provider",554500,"2020-10-13",287,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"791","2020-10-15 Fundy Monarch",554518,"2020-10-13",287,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,78
+"792","2020-10-15 Fundy Monarch",554550,"2020-10-13",287,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,78
+"793","2020-10-20 Brunswick Provider",554579,"2020-10-13",287,"Other",NA,NA,"2020-10-20",294,"Wolves","Purse Seine",7,"Brunswick Provider",NA,NA,NA,NA,11.000004
+"794","2020-10-16 Brunswick Provider",554603,"2020-10-13",287,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"795","2020-10-14 Brunswick Provider",554610,"2020-10-13",287,"Other",NA,NA,"2020-10-14",288,"Wolves","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,54.999984
+"796","2020-10-15 Brunswick Provider",554626,"2020-10-13",287,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,76.000001
+"797","2020-10-15 Fundy Monarch",554654,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"798","2020-10-20 Brunswick Provider",554677,"2020-10-11",285,"Other",NA,NA,"2020-10-20",294,"Wolves","Purse Seine",9,"Brunswick Provider",NA,NA,NA,NA,11.000004
+"799","2020-10-15 Fundy Monarch",554678,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"800","2020-10-14 Fundy Monarch",554687,"2020-10-11",285,"Other",NA,NA,"2020-10-14",288,"German Bank","Purse Seine",3,"Fundy Monarch",NA,NA,NA,NA,22
+"801","2020-10-14 Fundy Monarch",554694,"2020-10-11",285,"Other",NA,NA,"2020-10-14",288,"German Bank","Purse Seine",3,"Fundy Monarch",NA,NA,NA,NA,22
+"802","2020-10-15 Fundy Monarch",554699,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"803","2020-10-14 Fundy Monarch",554713,"2020-10-11",285,"Other",NA,NA,"2020-10-14",288,"German Bank","Purse Seine",3,"Fundy Monarch",NA,NA,NA,NA,22
+"804","2020-10-14 Fundy Monarch",554718,"2020-10-11",285,"Other",NA,NA,"2020-10-14",288,"German Bank","Purse Seine",3,"Fundy Monarch",NA,NA,NA,NA,22
+"805","2020-10-14 Fundy Monarch",554722,"2020-10-11",285,"Other",NA,NA,"2020-10-14",288,"German Bank","Purse Seine",3,"Fundy Monarch",NA,NA,NA,NA,22
+"806","2020-10-14 Fundy Monarch",554792,"2020-10-11",285,"Other",NA,NA,"2020-10-14",288,"German Bank","Purse Seine",3,"Fundy Monarch",NA,NA,NA,NA,22
+"807","2020-10-13 Brunswick Provider",554798,"2020-10-11",285,"Other",NA,NA,"2020-10-13",287,"Wolves","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,72
+"808","2020-10-15 Fundy Monarch",554869,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"809","2020-10-16 Brunswick Provider",554885,"2020-10-11",285,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",5,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"810","2020-10-15 Fundy Monarch",554891,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"811","2020-10-16 Brunswick Provider",554926,"2020-10-11",285,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",5,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"812","2020-10-16 Brunswick Provider",554941,"2020-10-11",285,"Other",NA,NA,"2020-10-16",290,"Wolves","Purse Seine",5,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"813","2020-10-15 Fundy Monarch",554994,"2020-10-11",285,"Other",NA,NA,"2020-10-15",289,"Wolves","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,78
+"814","2021-10-05 Fundy Monarch",580027,"2021-06-14",165,"Other",NA,NA,"2021-10-05",278,"Northeast Bank","Purse Seine",113,"Fundy Monarch",NA,NA,NA,NA,104.999996
+"815","2021-07-19 Morning Star",580083,"2021-06-14",165,"Other",NA,NA,"2021-07-19",200,"Scots Bay","Purse Seine",35,"Morning Star",NA,NA,NA,NA,57
+"816","2021-08-31 Sealife II",580175,"2021-06-14",165,"Other",NA,NA,"2021-08-31",243,"Scots Bay (Area 8)","Purse Seine",78,"Sealife II",NA,NA,NA,NA,52.14285
+"817","2021-06-18 Leroy & Barry II",580326,"2021-06-16",167,"Other",NA,NA,"2021-06-18",169,"Gannet Dry Ledge","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,114.999962
+"818","2021-09-08 Fundy Monarch",580818,"2021-06-17",168,"Other",NA,NA,"2021-09-08",251,"German Bank","Purse Seine",83,"Fundy Monarch",NA,NA,NA,NA,104.00004
+"819","2021-09-15 Canada 100",580835,"2021-06-17",168,"Other",NA,NA,"2021-09-15",258,"German Bank","Purse Seine",90,"Canada 100",NA,NA,NA,NA,91.000032
+"820","2021-06-08 Lady Melissa",581083,"2021-06-06",157,"Scots Bay",NA,NA,"2021-06-08",159,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,150.999926
+"821","2021-06-10 Fundy Monarch",581226,"2021-06-06",157,"Scots Bay",NA,NA,"2021-06-10",161,"Scots Bay","Purse Seine",4,"Fundy Monarch",NA,NA,NA,NA,67.00001
+"822","2021-09-08 Fundy Monarch",581796,"2021-06-13",164,"Other",NA,NA,"2021-09-08",251,"German Bank","Purse Seine",87,"Fundy Monarch",NA,NA,NA,NA,104.00004
+"823","2021-09-14 Brunswick Provider",581803,"2021-06-13",164,"Other",NA,NA,"2021-09-14",257,"Scots Bay","Purse Seine",93,"Brunswick Provider",NA,NA,NA,NA,122.00004
+"824","2021-08-11 Fundy Monarch",583902,"2021-07-15",196,"Other",NA,NA,"2021-08-11",223,"White Head","Purse Seine",27,"Fundy Monarch",NA,NA,NA,NA,34
+"825","2021-08-13 Brunswick Provider",584493,"2021-07-05",186,"Other",NA,NA,"2021-08-13",225,"Northeast Bank","Purse Seine",39,"Brunswick Provider",NA,NA,NA,NA,37.000005
+"826","2021-10-24 Canada 100",584951,"2021-07-06",187,"Other",NA,NA,"2021-10-24",297,"Grand Manan Banks","Purse Seine",110,"Canada 100",NA,NA,NA,NA,35.929824
+"827","2022-07-19 Brunswick Provider",585004,"2022-06-05",156,"Other",NA,NA,"2022-07-19",200,"Brier","Purse Seine",44,"Brunswick Provider",NA,NA,NA,NA,32.999995
+"828","2022-07-21 Brunswick Provider",585308,"2022-06-07",158,"Other",NA,NA,"2022-07-21",202,"Sandy Cove","Purse Seine",44,"Brunswick Provider",NA,NA,NA,NA,88
+"829","2022-07-22 Brunswick Provider",585545,"2022-06-13",164,"Other",NA,NA,"2022-07-22",203,"Seal Cove","Purse Seine",39,"Brunswick Provider",NA,NA,NA,NA,3.000004
+"830","2022-06-14 Fundy Monarch",585563,"2022-06-13",164,"Other",NA,NA,"2022-06-14",165,"South East Banks","Purse Seine",1,"Fundy Monarch",NA,NA,NA,NA,64.99998
+"831","2022-07-12 Brunswick Provider",585683,"2022-06-13",164,"Other",NA,NA,"2022-07-12",193,"Scots Bay","Purse Seine",29,"Brunswick Provider",NA,NA,NA,NA,116
+"832","2022-08-09 Morning Star",585852,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"833","2022-08-09 Lady Janice II",585855,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,89.000015
+"834","2022-08-09 Morning Star",585856,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"835","2022-08-09 Morning Star",585858,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"836","2022-08-09 Morning Star",585860,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"837","2022-08-09 Morning Star",585864,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"838","2022-08-09 Morning Star",585876,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"839","2022-08-10 Brunswick Provider",585883,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Brunswick Provider",NA,NA,NA,NA,37.99999
+"840","2022-08-09 Morning Star",585885,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"841","2022-08-09 Morning Star",585894,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"842","2022-08-09 Morning Star",585900,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"843","2022-08-09 Sealife II",585903,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay (Area 8)","Purse Seine",2,"Sealife II",NA,NA,NA,NA,52.85715
+"844","2022-08-09 Morning Star",585910,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"845","2022-08-09 Morning Star",585912,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"846","2022-08-10 Leroy & Barry II",585919,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay","Purse Seine",3,"Leroy & Barry II",NA,NA,NA,NA,98
+"847","2022-08-09 Morning Star",585920,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"848","2022-08-09 Morning Star",585938,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"849","2022-08-09 Morning Star",585942,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"850","2022-08-10 Lady Melissa",585944,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-10",222,"Scots Bay (Area 8)","Purse Seine",3,"Lady Melissa",NA,NA,NA,NA,110.999955
+"851","2022-08-09 Morning Star",585945,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"852","2022-08-09 Morning Star",585964,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"853","2022-08-09 Morning Star",585967,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"854","2022-08-09 Morning Star",585970,"2022-08-07",219,"Scots Bay",NA,NA,"2022-08-09",221,"Scots Bay","Purse Seine",2,"Morning Star",NA,NA,NA,NA,115.99995
+"855","2022-09-02 Morning Star",586078,"2022-09-01",244,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",1,"Morning Star",NA,NA,NA,NA,107.000025
+"856","2021-09-01 Brunswick Provider",587290,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,27
+"857","2021-08-31 Leroy & Barry II",587293,"2021-08-30",242,"Scots Bay",NA,NA,"2021-08-31",243,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,68.00001
+"858","2021-09-01 Canada 100",587334,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"859","2021-09-01 Canada 100",587360,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"860","2021-09-01 Brunswick Provider",587582,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,27
+"861","2021-09-01 Canada 100",587583,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"862","2021-09-01 Canada 100",587637,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"863","2021-09-01 Canada 100",587730,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"864","2021-09-01 Canada 100",587744,"2021-08-30",242,"Scots Bay",NA,NA,"2021-09-01",244,"Scots Bay","Purse Seine",2,"Canada 100",NA,NA,NA,NA,80
+"865","2021-08-03 Lady Melissa",589502,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay (Area 8)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,55
+"866","2021-08-03 Lady Melissa",589507,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay (Area 8)","Purse Seine",1,"Lady Melissa",NA,NA,NA,NA,55
+"867","2021-08-03 Sealife II",589533,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay (Area 8)","Purse Seine",1,"Sealife II",NA,NA,NA,NA,21.2
+"868","2021-08-03 Lady Janice II",589646,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay (Area 8)","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,20.810812
+"869","2021-08-03 Morning Star",589705,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,16.000005
+"870","2021-08-03 Morning Star",589736,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,16.000005
+"871","2021-08-03 Lady Janice II",589805,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay (Area 8)","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,20.810812
+"872","2021-08-03 Leroy & Barry II",589826,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,26.999986
+"873","2021-08-03 Canada 100",589836,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay","Purse Seine",1,"Canada 100",NA,NA,NA,NA,22.33334
+"874","2021-08-03 Leroy & Barry II",589875,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,26.999986
+"875","2021-08-03 Brunswick Provider",589877,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay","Purse Seine",1,"Brunswick Provider",NA,NA,NA,NA,68.00003
+"876","2021-08-03 Morning Star",589884,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-03",215,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,16.000005
+"877","2021-08-04 Morning Star",589935,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-04",216,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,28
+"878","2021-08-04 Morning Star",589949,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-04",216,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,28
+"879","2021-08-19 Lady Melissa",590150,"2021-08-16",228,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay (Area 8)","Purse Seine",3,"Lady Melissa",NA,NA,NA,NA,79
+"880","2021-08-18 Brunswick Provider",590170,"2021-08-16",228,"Scots Bay",NA,NA,"2021-08-18",230,"Scots Bay","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,61.99998
+"881","2021-08-17 Lady Janice II",590200,"2021-08-16",228,"Scots Bay",NA,NA,"2021-08-17",229,"Scots Bay (Area 8)","Purse Seine",1,"Lady Janice II",NA,NA,NA,NA,92.65
+"882","2021-08-18 Morning Star",590321,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-18",230,"Scots Bay","Purse Seine",1,"Morning Star",NA,NA,NA,NA,54
+"883","2021-08-27 Canada 100",590330,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-27",239,"Scots Bay","Purse Seine",10,"Canada 100",NA,NA,NA,NA,63.999975
+"884","2021-08-18 Morning Star",590372,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-18",230,"Scots Bay ","Purse Seine",1,"Morning Star",NA,NA,NA,NA,54
+"885","2021-08-19 Lady Janice II",590536,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay (Area 8)","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,23.499997
+"886","2021-08-19 Fundy Monarch",590663,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay","Purse Seine",2,"Fundy Monarch",NA,NA,NA,NA,26.00001
+"887","2021-08-19 Lady Melissa",590687,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-19",231,"Scots Bay (Area 8)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,79
+"888","2021-09-01 Lady Melissa",590862,"2021-08-25",237,"German Bank",NA,NA,"2021-09-01",244,"German Bank (Area 7)","Purse Seine",7,"Lady Melissa",NA,NA,NA,NA,129.000062
+"889","2022-09-06 Brunswick Provider",594007,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Brunswick Provider",NA,NA,NA,NA,100.00004
+"890","2022-09-06 Canada 100",594164,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Canada 100",NA,NA,NA,NA,37.666667
+"891","2022-09-06 Brunswick Provider",594185,"2022-08-24",236,"Scots Bay",NA,NA,"2022-09-06",249,"Scots Bay","Purse Seine",13,"Brunswick Provider",NA,NA,NA,NA,100.00004
+"892","2022-10-07 Leroy & Barry II",600440,"2022-10-06",279,"German Bank",NA,NA,"2022-10-07",280,"Seal Island","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,135.00006
+"893","2022-10-07 Leroy & Barry II",600457,"2022-10-06",279,"German Bank",NA,NA,"2022-10-07",280,"Seal Island","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,135.00006
+"894","2022-10-07 Leroy & Barry II",600479,"2022-10-06",279,"German Bank",NA,NA,"2022-10-07",280,"Seal Island","Purse Seine",1,"Leroy & Barry II",NA,NA,NA,NA,135.00006
+"895","2022-09-21 Lady Janice II",601148,"2022-09-19",262,"German Bank",NA,NA,"2022-09-21",264,"Seal Island","Purse Seine",2,"Lady Janice II",NA,NA,NA,NA,40.999995
+"896","2022-09-21 Leroy & Barry II",601184,"2022-09-19",262,"German Bank",NA,NA,"2022-09-21",264,"Seal Island","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,45.000018
+"897","2022-09-21 Morning Star",601230,"2022-09-19",262,"German Bank",NA,NA,"2022-09-21",264,"Seal Island","Purse Seine",2,"Morning Star",NA,NA,NA,NA,105.999985
+"898","2022-09-30 Leroy & Barry II",601412,"2022-09-28",271,"German Bank",NA,NA,"2022-09-30",273,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,83.000001
+"899","2022-09-01 Morning Star",603036,"2022-08-30",242,"German Bank",NA,NA,"2022-09-01",244,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,78
+"900","2022-09-02 Morning Star",603451,"2022-08-31",243,"German Bank",NA,NA,"2022-09-02",245,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,107.000025
+"901","2022-09-14 Morning Star",603503,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Morning Star",NA,NA,NA,NA,58.99998
+"902","2022-09-14 Brunswick Provider",603505,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"903","2022-09-14 Lady Melissa",603511,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank (Area 7)","Purse Seine",2,"Lady Melissa",NA,NA,NA,NA,79
+"904","2022-09-14 Leroy & Barry II",603519,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Leroy & Barry II",NA,NA,NA,NA,115.00002
+"905","2022-09-14 Brunswick Provider",603522,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"906","2022-09-14 Brunswick Provider",603526,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"907","2022-09-14 Brunswick Provider",603527,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"908","2022-09-14 Brunswick Provider",603546,"2022-09-12",255,"German Bank",NA,NA,"2022-09-14",257,"German Bank","Purse Seine",2,"Brunswick Provider",NA,NA,NA,NA,119.000045
+"909","2022-09-19 Leroy & Barry II",603644,"2022-09-13",256,"German Bank",NA,NA,"2022-09-19",262,"German Bank","Purse Seine",6,"Leroy & Barry II",NA,NA,NA,NA,102.00003
+"910","2022-09-21 Morning Star",603829,"2022-09-13",256,"German Bank",NA,NA,"2022-09-21",264,"Seal Island","Purse Seine",8,"Morning Star",NA,NA,NA,NA,105.999985
