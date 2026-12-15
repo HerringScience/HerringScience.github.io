@@ -159,7 +159,9 @@ mismatch_list <- lapply(
 
 mismatch <- bind_rows(mismatch_list)
 
+############################################################
 # Export mismatch records
+############################################################
 
 if(nrow(mismatch) > 0){
   

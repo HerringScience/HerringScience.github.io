@@ -51,22 +51,9 @@ library(httr)
 
 setwd("C:/Users/herri/OneDrive - Herring Science Council/Documents/GitHub/HerringScience.github.io/Source Data/Survey Factors")
 
-repo <- repo <- file.path(
-  "C:",
-  "Users",
-  "herri",
-  "Desktop",
-  "HerringScience.github.io"
-)
-
-
 #Updating survey Factors with rest of info
 
-
-Survey_Factors <- read_csv(file.path(repo,
-                                     "Source Data",
-                                     "Survey Factors",
-                                     "surveyFactorsAll.csv")) %>%
+Survey_Factors <- read_csv("surveyFactorsAll.csv") %>%
   mutate(
     Survey_Date = as.Date(Survey_Date),
     Julian = yday(Survey_Date),
@@ -75,9 +62,7 @@ Survey_Factors <- read_csv(file.path(repo,
 
 #Use these dataframes to update survey factors.
 
-SSBEstimates <- read_csv(file.path(repo,
-                                   "Main Data",
-                                   "SSB Estimates.csv")) %>%
+SSBEstimates <- read_csv("C:/Users/herri/OneDrive - Herring Science Council/Documents/GitHub/HerringScience.github.io/Main Data/SSB Estimates.csv") %>%
   mutate(
     Survey_Number = as.character(Survey_Number),
     Ground = case_when(
@@ -86,19 +71,15 @@ SSBEstimates <- read_csv(file.path(repo,
     )) %>%
       filter(Ground != "Seal Island")
   
-## This is missing some of the survey start times.
 
-Survey_Data <- read_csv(file.path(repo,
-                                  "Main Data",
-                                  "Survey Data.csv")) %>%
+Survey_Data <- read_csv("C:/Users/herri/OneDrive - Herring Science Council/Documents/GitHub/HerringScience.github.io/Main Data/Survey Data.csv") %>%
   mutate(
-    Survey.No = as.character(Survey.No))
-
-
+    Survey.No = as.character(Survey.No),
+  )
 Survey_Data$Date <- dmy(Survey_Data$Date)
 
 Survey_Data2 <- Survey_Data %>%
-  dplyr::rename(
+  rename(
     Survey_Number = Survey.No,
     Survey_Date = Date,
     No_of_Vessels = Vessel.No,
@@ -107,11 +88,13 @@ Survey_Data2 <- Survey_Data %>%
   mutate(
     Survey_Number = as.character(Survey_Number),
     No_of_Vessels = as.numeric(No_of_Vessels),
-    Ground = case_when(
-      Ground == "Scots Bay" ~ "SB",
-      Ground == "German Bank" ~ "GB",
-      TRUE ~ Ground
-    ))
+    Ground = recode(
+      Ground,
+      "Scots Bay" = "SB",
+      "German Bank" = "GB"
+    )
+  )
+
 
 #Add new information
 
@@ -150,11 +133,7 @@ Survey_Factors <- bind_rows(
 
 
 ## Add ID to rows
-max_id <- ifelse(
-  all(is.na(Survey_Factors$id)),
-  0,
-  max(Survey_Factors$id, na.rm = TRUE)
-)
+max_id <- max(Survey_Factors$id, na.rm = TRUE)
 
 missing_rows <- which(is.na(Survey_Factors$id))
 
@@ -219,10 +198,7 @@ Survey_Factors <- Survey_Factors %>%
   mutate(
     `Survey Started` = if_else(
       is.na(`Survey Started`),
-      paste(
-        as.character(Survey_Date),
-        as.character(Survey_Start)
-      ),
+      paste(Survey_Date, Survey_Start),
       as.character(`Survey Started`)
     )
   )
@@ -231,9 +207,10 @@ Survey_Factors <- Survey_Factors %>%
 Survey_Factors <- Survey_Factors %>%
   mutate(
     Julian = coalesce(
-      as.numeric(Julian),
-      as.numeric(yday(Survey_Date))
-    ))
+      Julian,
+      yday(Survey_Date)
+    )
+  )
 
 
 
@@ -268,7 +245,7 @@ SunsetLookup <- Survey_Factors %>%
 SunsetTimes <- SunsetLookup %>%
   rowwise() %>%
   mutate(
-    sunset = suncalc::getSunlightTimes(
+    sunset = getSunlightTimes(
       date = Survey_Date,
       lat = lat,
       lon = lon,
@@ -538,16 +515,6 @@ nearest_high_tide <- function(survey_time, ground, high_tides_df) {
   
   candidate_tides <- high_tides_df %>%
     filter(Ground == ground)
-  
-  if (nrow(candidate_tides) == 0) {
-    return(
-      tibble(
-        Ground = ground,
-        High_Tide_Time = as.POSIXct(NA),
-        High_Tide_Height = NA_real_
-      )
-    )
-  }
   
   idx <- which.min(
     abs(
