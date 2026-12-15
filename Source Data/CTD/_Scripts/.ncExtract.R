@@ -69,6 +69,8 @@ dir.create(out_dir, showWarnings = FALSE)
 ## if changes need to be made, see the script search_polys.R
 # C:\Users\herri\OneDrive\Documents\GitHub\HerringScience.github.io\Source Data\CTD\_Scripts
                                     
+getwd()
+                                    
 search_polys <- readRDS("search_polys.rds")
 # alternate - all data, all years;
 search_polys <- readRDS("search_polys_allData.rds")
