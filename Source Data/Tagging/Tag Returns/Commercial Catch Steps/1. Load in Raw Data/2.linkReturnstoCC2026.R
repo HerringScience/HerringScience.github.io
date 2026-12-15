@@ -378,7 +378,18 @@ returnData <- returnData %>%
 
 
 file="returnData2026.RData"
-save(returnData, file="returnData2026.RData", compress=T)
+save(returnData, file=file.path(repo, 
+                                     "Source Data",
+                                     "Tagging",
+                                     "Tag Returns",
+                                     "returnData2026.RData"), compress=T)
+
+file="mobileF.RData.RData"
+save(mobileF, file=file.path(repo, 
+                             "Source Data",
+                             "Tagging",
+                             "Tag Returns", 
+                             "mobileF.RData"), compress=T)
 
 ### Save file with linked commercial catch data.
 

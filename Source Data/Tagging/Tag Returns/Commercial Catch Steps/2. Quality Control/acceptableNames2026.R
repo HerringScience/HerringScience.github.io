@@ -1,284 +1,312 @@
+### Remove data
 
-## 
+rm(list=ls())
 
-# Match returns to commercial catch for GPS location, and when there are multiple landings for the same day vessel, go with the landing of the largest catch weight (most likely)
 
-RLibrary( "lubridate", "ggplot2", "reshape", "pastecs", "raster", "psych", "Hmisc", "plyr", "PBSmapping", "mapdata", "adehabitat", "PBSmodelling","maptools","RColorBrewer", "classInt", "rgeos", "SDMTools", "mapproj", "ggmap", "ggthemes", "maps", "stringr", "reshape2", "pander", "xlsx", "measurements", "sp", "ggrepel", "gtools", "dplyr", "rgdal","sf", "data.table")
+# Match Returns to Commercial Catches
 
-loadfunctions( "acousticHerring")
-                    
-# Need to load in the df with the fishing grounds and alternate names
-# Here is where the alternate names for each fishing ground are listed:
-                  
-                 
-      load("mobileF.RData")      
-      unique(mobileF$catchAREA)
-         x = mobileF
-      
-# Step1:
-      
-      # Grand Manan
-         AcceptableNamesGM = c("Grand Manan", "Prong", "White Head", "White Head Grand Manan")
-      #Long Island
-         AcceptableNamesLI = c("Long Island", "Sandy Cove NS", "North West Ledge", "McDormant Patch")
-      # Trinity
-         AcceptableNamesT = c("Trinity","McDormant Patch")
-      # Gannet Dry Ledge
-         AcceptableNamesGDL = c("Gannet Dry Ledge", "NW of German Bank", "German Bank", "Tear Drop")
-      # Seal Island
-         AcceptableNamesSI = c("Seal Island", "German Bank")
-      # German Bank
-         AcceptableNamesGB = c("German Bank", "Tear Drop", "SpawnTow", "Seal Island", "Gully 4Xq", "Undetermined")
-      # NB Coastal
-         AcceptableNamesNB = c("NB Coastal", "Wolfs Bank")
-      # Offshore Banks
-         AcceptableNamesOB = c("Offshore Banks", "the Patch", "The Patch", "Patch")
-      # Grand Manan Banks
-         AcceptableNamesGMB = c("Grand Manan Banks", "Prong", "Southwest Bank", "Northeast Bank")
-      
-# Step 2:
-      
-      # NB Coastal
-         areaNB=x[which(x$Name == "NB Coastal"), ]
-         AreaNB = areaNB$catchAREA 
-      # Grand Manan  
-         areaGM=x[which(x$Name == "Grand Manan"), ]
-         AreaGM = areaGM$catchAREA
-      # Grand Manan Banks  
-         areaGMB=x[which(x$Name == "Grand Manan Banks"), ]
-         AreaGMB = areaGMB$catchAREA
-      # Long Island  
-         areaLI=x[which(x$Name == "Long Island"), ]
-         AreaLI = areaLI$catchAREA
-      # German Bank
-         areaGB=x[which(x$Name == "German Bank"), ]
-         AreaGB = areaGB$catchAREA
-      # Seal Island
-         areaSI=x[which(x$Name == "Seal Island"), ]
-         AreaSI = areaSI$catchAREA
-      # Scots Bay  
-         areaSB=x[which(x$Name == "Scots Bay"), ]
-         AreaSB = areaSB$catchAREA
-      # Trinity  
-         areaT=x[which(x$Name == "Trinity"), ]
-         AreaT = areaT$catchAREA
-      # Gannet Dry Ledge  
-         areaGDL=x[which(x$Name == "Gannet Dry Ledge"), ]
-         AreaGDL = areaGDL$catchAREA  
-      # Browns Bank
-         areaBB=x[which(x$Name == "Browns Bank"), ]
-         AreaBB = areaBB$catchAREA  
-      # SW Ground
-         areaSW=x[which(x$Name == "SW Grounds"), ]
-         AreaSW = areaSW$catchAREA  
-      # Yankee Bank
-         areaYB=x[which(x$Name == "Yankee Bank"), ]
-         AreaYB = areaYB$catchAREA  
-      # Lurcher
-         areaL=x[which(x$Name == "Lurcher"), ]
-         AreaL = areaL$catchAREA  
-         
-      
-      
-      # Step 3:
-      names(AcceptableNamesNB) = AcceptableNamesNB 
-      names(AcceptableNamesGMB) = AcceptableNamesGMB 
-      names(AcceptableNamesGM) = AcceptableNamesGM 
-      names(AcceptableNamesGB) = AcceptableNamesGB 
-      names(AcceptableNamesT) = AcceptableNamesT 
-      names(AcceptableNamesSI) = AcceptableNamesSI 
-      names(AcceptableNamesGDL) = AcceptableNamesGDL 
-      
-                  AcceptableNamesNB[AreaNB]
-                  AcceptableNamesGMB[AreaGMB]
-                  AcceptableNamesGM[AreaGM]
-                  AcceptableNamesGB[AreaGB]
-                  AcceptableNamesT[AreaT]
-                  AcceptableNamesSI[AreaSI]
-                  AcceptableNamesGDL[AreaGDL]
-                  
-# Subset the dataframe catchesAroundReturns for each unique fishing ground (DFO). If all is well this step should have the result cahracter (0)
+# Purpose:
+# 1. Compare DFO spawning-ground assignments to catch areas.
+# 2. Identify fishing-ground mismatches.
+# 3. Automatically assign GPS locations where only one
+#    possible catch exists for a tag return.
+# 4. Generate a list of candidate IDs for further processing.
 
-                  AreaNB[which(is.na(AcceptableNamesNB[AreaNB]))]
-                    # Good
+library(lubridate)
+library(ggplot2)
+library(reshape)
+library(pastecs)
+library(raster)
+library(psych)
+library(Hmisc)
+library(plyr)
+library(PBSmapping)
+library(mapdata)
+#library(adehabitat)
+library(PBSmodelling)
+#library(maptools)
+library(RColorBrewer)
+library(classInt)
+library(rgeos)
+#library(SDMTools)
+library(mapproj)
+library(ggmap)
+library(ggthemes)
+library(maps)
+library(stringr)
+library(reshape2)
+library(pander)
+#library(xlsx)
+library(measurements)
+library(sp)
+library(ggrepel)
+library(gtools)
+library(dplyr)
+#library(rgdal)
+library(sf)
+library(data.table)
 
-                  AreaGMB[which(is.na(AcceptableNamesGMB[AreaGMB]))]
-                     #list = AreaGMB[which(is.na(AcceptableNamesGMB[AreaGMB]))]
-                      #me = unique(list)
-                    # Now subset this observations from catchesAroundReturns:
-                      #areaGMB_error = areaGMB[which((areaGMB$catchAREA %in% me)), ]
-                      
-                  AreaGM[which(is.na(AcceptableNamesGM[AreaGM]))]
-                     #list = AreaGM[which(is.na(AcceptableNamesGM[AreaGM]))]
-                       # me = unique(list)
-                        #areaGM_error = areaGM[which((areaGM$catchAREA %in% me)), ]
-                  
-                  AreaGB[which(is.na(AcceptableNamesGB[AreaGB]))]
-                    list = AreaGB[which(is.na(AcceptableNamesGB[AreaGB]))]
-                        me = unique(list)
-                          areaGB_error = areaGB[which((areaGB$catchAREA %in% me)), ]
-                
-                  AreaT[which(is.na(AcceptableNamesT[AreaT]))]
-                    list = AreaT[which(is.na(AcceptableNamesT[AreaT]))]
-                        me = unique(list)
-                          areaT_error = areaT[which((areaT$catchAREA %in% me)), ]
-                        
-                  AreaSI[which(is.na(AcceptableNamesSI[AreaSI]))]
-                    list = AreaSI[which(is.na(AcceptableNamesSI[AreaSI]))]
-                      me = unique(list)
-                        areaSI_error = areaSI[which((areaSI$catchAREA %in% me)), ]
-                  
-                  AreaGDL[which(is.na(AcceptableNamesGDL[AreaGDL]))]
-                    list = AreaGDL[which(is.na(AcceptableNamesGDL[AreaGDL]))]
-                      me = unique(list)
-                        areaGDL_error = areaGDL[which((areaGDL$catchAREA %in% me)), ]
-                    
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-                        
-# QC for when there are mismatches:
-                        
-                              # NB Coastal, Grand Manan, Seal Island and Gannet Dry Ledge have no mis-matches
-                              # There is at least one mis-match with Grand Manan Banks, German Bank and Trinity 
-                              
-                              # Export the .csv - mismatchFishingGrounds
-                               #mismatch = rbind(areaGMB_error, areaGM_error, areaGB_error, areaT_error, areaGDL_error, areaSI_error)
-                              
-                               
-                               # this was the original without the extra dates:  
-                                 # write.table(mismatch, file= "mismatchFishingGrounds.csv", sep = ",", quote=FALSE, row.names=FALSE, col.names=TRUE) 
-                                
-                                #write.table(mismatch, file= "mismatchedFishingGrounds.csv", sep = ",", quote=FALSE, row.names=FALSE, col.names=TRUE) 
-                    
-                  
-                  ### need to be able to export the mismatchFishingGrounds also to see which tag numbers need to be looked at. edit the scipt...
-                  
-                  
-                  
-                  
-                  
-# To make the QC easier - for instances where there has been only one catch for the date and vessel provided then this GPS coordinate can be automatically assigned
-                  
-                     catchesAroundReturns = x   
-                        
-                  head(catchesAroundReturns)
-                  catchesAroundReturns$no  = 1:1
-                  
-                  # need to select for tag numbers where there is only one, i.e unique, or count
-                  
-                  solo <-aggregate(no~TAG_NUMBER, catchesAroundReturns, FUN=sum)
-                  oneChoice = solo[which(solo$no < 2), ]
-                  tags = oneChoice$TAG_NUMBER
-                  
-                  head(catchesAroundReturns)
-                  
-                  catchesAroundReturns = as.data.frame(catchesAroundReturns)
-                  
-                  
-                  # Now use the list created (tags) to select those values in the catchesAroundReturns df
-                  
-                  jennaGPS = catchesAroundReturns[which((catchesAroundReturns$TAG_NUMBER %in% tags)), ]
-                  head(jennaGPS)
-                  # Remove some of the unneeded columns now - this DF should be simple
-                  head(jennaGPS)    
-                  jennaGPS$extraDate = NULL
-                  jennaGPS$minusDate = NULL
-                  jennaGPS$id1 = NULL
-                  jennaGPS$id2 = NULL
-                  jennaGPS$no = NULL
-                  jennaGPS$BOAT = NULL
-                  jennaGPS$DATE = NULL
-                  
-                  # Now these GPS locations can be compared with those that were generated by DFO
-                  dim(jennaGPS)
-                  
-                  # currently I have 303 PS tag returns, and 193 GPS locations can be automatically generated.
-                  sum(344-193)
-                  
-                  # This leaves 151 that have to be sorted through with more than one possible location possible.
-                  # All I really care about however are those returns where there are more than one fishing area possible, for example if withint the three day window there was fishing in Scots Bay, then German Bank. In those cases I will have to do some investigation. What I can do next is look at all the tags which have different options for GPS location, i.e. >1, but they are all in the same fishing area. For these I can just choose one location as it doesn't really make a difference for analyses.
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  area3$statement = AcceptableNamesGMB[area3$catchAREA]
-                  head(area3$statement)
-                  new_DF <- GMBanks[rowSums(is.na(GMBanks)) > 0,]
-                  
-                  area3[which(is.na(AcceptableNamesGMB[area3$catchAREA]))]
-                  
-                  ## Acceptable names
-                  FishingGround[which(!is.na(AcceptableNames[FishingGround]))]
-                  [1] "Lobster Bay" "Deep Cove"
-                  
-                  
-                  t=boxes[which(boxes$Box == "GermanBank"), ]
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  
-                  ##### exrtra for having the extra dates
-                  df1 <- data.frame(matrix(unlist(id1), nrow=length(id1), byrow=T))
-                  df1$returnNo = 1:299
-                  head(df1)
-                  
-                  df2 <- data.frame(matrix(unlist(id2), nrow=length(id2), byrow=T))
-                  df2$returnNo = 1:299
-                  
-                  df3 <- data.frame(matrix(unlist(psReturns$id), nrow=length(psReturns$id), byrow=T))
-                  df3$returnNo = 1:299
-                  
-                  colnames(df1) = c("id", "returnNo")
-                  colnames(df2) = c("id", "returnNo")
-                  colnames(df3) = c("id", "returnNo")
-                  
-                  
-                  df_ = rbind(df1, df2,df3)
-                  head(df_)
-                  dim(df_)
-                  summary(df_)   
-                  
-                  
-                  
-                  
-                  # use the day of, before and after:
-                  listofIDS = df_$id
-                  length(listofIDS)
+
+### Acoustic Herring function is out of date.
+#source("C:/Users/herri/Desktop/HerringScience.github.io/Source Data/Tagging/Tag Returns/Old Files/acousticHerring.R")
+
+# Load Data
+
+repo <- file.path(
+  "C:",
+  "Users",
+  "herri",
+  "Desktop",
+  "HerringScience.github.io"
+)
+
+
+loaded <- load(file.path(
+  repo,
+  "Source Data",
+  "Tagging",
+  "Tag Returns",
+  "mobileF.RData"
+))
+
+
+x <- mobileF
+
+
+# Acceptable Catch Area Names
+
+acceptable_names <- list(
+  
+  ### Scots Bay was not in this list? Not sure why this is the case. Because there isn't any different variable for it maybe?
+
+  "NB Coastal" =
+    c("NB Coastal",
+      "Wolfs Bank"),
+  
+  "Grand Manan" =
+    c("Grand Manan",
+      "Prong",
+      "White Head",
+      "White Head Grand Manan"),
+  
+  "Grand Manan Banks" =
+    c("Grand Manan Banks",
+      "Prong",
+      "Southwest Bank",
+      "Northeast Bank"),
+  
+  "Long Island" =
+    c("Long Island",
+      "Sandy Cove NS",
+      "North West Ledge",
+      "McDormant Patch"),
+  
+  "Trinity" =
+    c("Trinity",
+      "McDormant Patch"),
+  
+  
+  ### As of 2025, Seal Island was added into the German Bank index, so I have added it into the renaming section.
+  
+  "German Bank" =
+    c("German Bank",
+      "Tear Drop",
+      "SpawnTow",
+      "Seal Island",
+      "Gully 4Xq",
+      "Undetermined",
+      "German Bank (Area 7)",
+      "NW of German Bank",
+      "Seal Island"),
+  
+  # "Seal Island" =
+  #   c("Seal Island",
+  #     "German Bank"),
+  
+  "Gannet Dry Ledge" =
+    c("Gannet Dry Ledge",
+      "NW of German Bank",
+      "German Bank",
+      "Tear Drop"),
+  
+  "Offshore Banks" =
+    c("Offshore Banks",
+      "the Patch",
+      "The Patch",
+      "Patch")
+)
+
+
+# Fishing Ground QC
+
+
+grounds_to_check <- names(acceptable_names)
+
+mismatch_list <- lapply(
+  grounds_to_check,
+  function(g){
+    
+    tmp <- x %>%
+      filter(Ground == g)
+    
+    tmp %>%
+      filter(
+        !(returnedArea %in% acceptable_names[[g]])
+      )
+    
+  }
+)
+
+mismatch <- bind_rows(mismatch_list)
+
+############################################################
+# Export mismatch records
+############################################################
+
+if(nrow(mismatch) > 0){
+  
+  write.csv(
+    mismatch, file.path(repo,
+                        "Source Data",
+                        "Tagging",
+                        "Tag Returns",
+                        "mismatchedFishingGrounds2026.csv"),
+    row.names = FALSE
+  )
+  
+}
+
+# Automatic GPS Assignment
+
+catchesAroundReturns <- x
+
+catchesAroundReturns$no <- 1
+
+solo <- catchesAroundReturns %>%
+  group_by(Tag_Num) %>%
+  summarise(
+    no = n(),
+    .groups = "drop"
+  )
+
+oneChoice <- solo %>%
+  filter(no < 2)
+
+tags <- oneChoice$Tag_Num
+
+
+# GPS locations with only one possible match
+
+jennaGPS <- catchesAroundReturns %>%
+  filter(Tag_Num %in% tags)
+
+# Remove unneeded columns
+
+jennaGPS <- jennaGPS %>%
+  select(
+    -any_of(
+      c(
+        "extraDate",
+        "minusDate",
+        "id1",
+        "id2",
+        "no",
+        "BOAT",
+        "DATE"
+      )
+    )
+  )
+
+# Summary
+
+cat("\nGPS assignments generated:", nrow(jennaGPS), "\n")
+cat("Unique tag numbers:", length(unique(jennaGPS$Tag_Num)), "\n")
+
+catches = read.csv(file.path(repo,
+                             "Source Data",
+                             "Tagging",
+                             "Tag Returns",
+                             "catches.csv"
+            ))
+
+## Create unique IDs for each individual catch to more easily link.
+
+df_ <- catches %>%
+  dplyr::rename(id1 = X)
+  
+
+##### I believe this commented out section is used in acousticherring. I've edited so that this is not necessary.
+
+# # Generate ID Lookup Table
+# 
+# df1 <- data.frame(
+#   id = unlist(id1),
+#   returnNo = rep(
+#     seq_along(id1),
+#     lengths(id1)
+#   )
+# )
+# 
+# df2 <- data.frame(
+#   id = unlist(id2),
+#   returnNo = rep(
+#     seq_along(id2),
+#     lengths(id2)
+#   )
+# )
+# 
+# df3 <- data.frame(
+#   id = psReturns$id,
+#   returnNo = seq_along(psReturns$id)
+# )
+# 
+# # Combine Candidate IDs
+# 
+# df_ <- bind_rows(
+#   df1,
+#   df2,
+#   df3
+# )
+
+# Create Unique List of Candidate IDs
+
+listofIDS <- unique(df_$id)
+
+cat(
+  "\nTotal unique candidate IDs:",
+  length(listofIDS),
+  "\n"
+)
+
+# Save Outputs
+
+save(
+  mismatch,
+  jennaGPS,
+  listofIDS,
+  file = file.path(repo,
+                   "Source Data",
+                   "Tagging",
+                   "Tag Returns",
+                   "GPS_QC_Outputs2026.RData"
+    ))
+
+write.csv(
+  jennaGPS,
+  file.path(repo,
+               "Source Data",
+               "Tagging",
+               "Tag Returns",
+               "jennaGPS2026.csv"),
+  row.names = FALSE
+)
+
+write.csv(
+  data.frame(id = listofIDS),
+  file.path(repo,
+            "Source Data",
+            "Tagging",
+            "Tag Returns",
+            "candidateIDs2026.csv"),
+  row.names = FALSE
+)
