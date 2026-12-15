@@ -70,6 +70,10 @@ dir.create(out_dir, showWarnings = FALSE)
 # C:\Users\herri\OneDrive\Documents\GitHub\HerringScience.github.io\Source Data\CTD\_Scripts
                                     
 search_polys <- readRDS("search_polys.rds")
+# alternate - all data, all years;
+search_polys <- readRDS("search_polys_allData.rds")
+
+
 # German Bank polygon
 germanseal_poly <- search_polys %>%
   filter(area_poly == "German Bank")
@@ -77,6 +81,8 @@ germanseal_poly <- search_polys %>%
 # Scots Bay polygon
 SB_poly <- search_polys %>%
   filter(area_poly == "Scots Bay")
+
+
 
 ############ LOOP:
 #### LOOP - load year files in .nc folder                  
@@ -419,6 +425,8 @@ print(unique_dates)
 dim(final_casts)
 unique(final_casts$area)
 
+
+# final_casts is the DFO sources environmental data.
 write.csv(final_casts, "final_casts.csv")
 
 ### Look at German Bank/Seal Island data:
@@ -435,11 +443,15 @@ scots_casts <- final_casts %>%
 ### Add HSC data:
 # Load HSC data
 HSC = readRDS("Oceans.rds")
-  # Won't look at the historic data for now:
+    #write.csv(HSC, "Oceans.csv")
+  
+# Won't look at the historic data for now:
     HSC=HSC[which(HSC$Source == "HSC"), ]
     HSC$area = HSC$ground
 
+    unique(HSC$Year)
         # filter year here:
+      # skip for sound speed dataset export for A.D
           HSC <- HSC %>%
               filter(Year <= 2023)
 
@@ -653,13 +665,15 @@ plot_df <- bind_rows(lurcher_df, hsc_df, prince5_df, scots_df)
                   legend.text = element_text(size = 8)
                 )
 
-              
   
               
               
               
 # Need to combine HSC and final_casts ###################################################
-
+              
+unique(HSC$Year)  
+unique(final_casts$date)              
+              
 HSC2 <- HSC %>%
   transmute(
     date = Date,
@@ -723,7 +737,10 @@ all_casts <- bind_rows(
   final_casts2[, common_cols]
 )
 
-        saveRDS(all_casts, "all_casts.rds")
+head(all_casts)
+unique(all_casts$Year)
+        
+saveRDS(all_casts, "all_casts.rds")
 
 
 
