@@ -128,7 +128,7 @@ if(!is.na(first(Plankton$CTD_ID))){
   # CTDTotal = full_join(CTDRaw, CTDData)
   # CTDTotal %>% write_csv("CTD_Raw.csv")
   
-### This code should (hopefully) stop any accidental duplications.
+### This code should (hopefully) stop any accidental duplication.
   
   CTDTotal <- bind_rows(CTDRaw, CTDData)
 
