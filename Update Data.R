@@ -122,8 +122,20 @@ if(!is.na(first(Plankton$CTD_ID))){
   CTDRaw = read_csv("CTD_Raw.csv")
   CTDData$Year = as.numeric(CTDData$Year)
   CTDData$Survey = as.numeric(CTDData$Survey)
-  CTDTotal = full_join(CTDRaw, CTDData)
+  
+### Commented out code below is the original code that causes duplicates if the code is run multiple times.
+  
+  # CTDTotal = full_join(CTDRaw, CTDData)
+  # CTDTotal %>% write_csv("CTD_Raw.csv")
+  
+### This code should (hopefully) stop any accidental duplications.
+  CTDTotal <- bind_rows(CTDRaw, CTDData)
+
+  CTDTotal <- CTDTotal %>%
+    distinct()
+
   CTDTotal %>% write_csv("CTD_Raw.csv")
+  
   Plankton = Plankton %>%
     mutate(AvgTemp = mean(CTDData$Temperature),
            AvgSalinity = mean(CTDData$Salinity))
