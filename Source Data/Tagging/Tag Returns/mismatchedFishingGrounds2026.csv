@@ -1,0 +1,23 @@
+"Tag_Num","Date","Julian","Ground","Lat","Lon","returnedDate","returnedJulian","returnedArea","returnedLat","returnedLon","id","GearType","daysAtLarge","dataorigin","Comments","ReturnedBoat","Catch.t","DATE"
+421170,"2016-07-04",186,"German Bank",43.5,-66.7233,"2016-08-15",228,"Scots Bay",NA,NA,"2016-08-15 Canada 100","Purse Seine",42,"rawReturn.csv",NA,"Canada 100",45.99999,NA
+421619,"2016-07-05",187,"German Bank",43.545,-66.6783,"2016-08-16",229,"Scots Bay",NA,NA,"2016-08-16 Morning Star","Purse Seine",42,"rawReturn.csv",NA,"Morning Star",67.999995,NA
+431444,"2016-08-10",223,"German Bank",43.4248,-66.398,"2016-09-14",258,"Long Island",NA,NA,"2016-09-14 Lady Janice II","Purse Seine",35,"rawReturn.csv",NA,"Lady Janice II",101,NA
+431604,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-16",229,"Scots Bay",NA,NA,"2016-08-16 Lady Melissa","Purse Seine",5,"rawReturn.csv",NA,"Lady Melissa",70.999992,NA
+437718,"2016-08-12",225,"German Bank",43.3017,-66.3945,"2016-10-03",277,"North West Ledge",NA,NA,"2016-10-03 Brunswick Provider","Purse Seine",52,"rawReturn.csv",NA,"Brunswick Provider",70,NA
+440150,"2016-08-07",220,"German Bank",43.456,-66.3372,"2016-10-04",278,"North West Ledge",NA,NA,"2016-10-04 Brunswick Provider","Purse Seine",58,"rawReturn.csv",NA,"Brunswick Provider",63.000015,NA
+440222,"2016-08-07",220,"German Bank",43.456,-66.3372,"2016-10-31",305,"White Head",NA,NA,"2016-10-31 Canada 100","Purse Seine",85,"rawReturn.csv",NA,"Canada 100",63,NA
+440261,"2016-08-07",220,"German Bank",43.456,-66.3372,"2016-08-16",229,"Scots Bay",NA,NA,"2016-08-16 Lady Melissa","Purse Seine",9,"rawReturn.csv",NA,"Lady Melissa",70.999992,NA
+453163,"2017-07-27",208,"German Bank",43.43233333,-66.4178,"2018-06-01",152,"Long Island",NA,NA,"2018-06-01 Canada 100","Purse Seine",309,"rawReturn.csv",NA,"Canada 100",47,NA
+457452,"2017-07-25",206,"German Bank",43.43866667,-66.3812,"2017-09-12",255,"Northeast Bank",NA,NA,"2017-09-12 Canada 100","Purse Seine",49,"rawReturn.csv",NA,"Canada 100",25,NA
+465926,"2020-07-02",184,"German Bank",43.15397,-66.0777,"2020-07-07",189,"Casper",NA,NA,"2020-07-07 Morning Star","Purse Seine",5,"ScotiaGardenReturns2020.csv",NA,"Morning Star",100.99998,NA
+493287,"2021-10-22",295,"German Bank",43.309967,-66.385633,"2022-06-02",153,"Southwest Bank",NA,NA,"2022-06-02 Canada 100","Purse Seine",223,"ConnorsReturns2022.csv",NA,"Canada 100",68.00001,NA
+507389,"2022-07-04",185,"German Bank",43.6,-66.633333,"2022-07-08",189,"White Head",NA,NA,"2022-07-08 Canada 100","Purse Seine",4,"ConnorsReturns2022.csv",NA,"Canada 100",28.999992,NA
+507438,"2022-07-04",185,"German Bank",43.6,-66.633333,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Brunswick Provider","Purse Seine",11,"ConnorsReturns2022.csv",NA,"Brunswick Provider",83.99997,NA
+507609,"2022-07-05",186,"German Bank",43.616667,-66.633333,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Brunswick Provider","Purse Seine",10,"ConnorsReturns2022.csv",NA,"Brunswick Provider",83.99997,NA
+507716,"2022-07-05",186,"German Bank",43.633333,-66.65,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Brunswick Provider","Purse Seine",10,"ConnorsReturns2022.csv",NA,"Brunswick Provider",83.99997,NA
+507736,"2022-07-05",186,"German Bank",43.633333,-66.65,"2022-07-08",189,"White Head",NA,NA,"2022-07-08 Brunswick Provider","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Brunswick Provider",61.99999,NA
+507737,"2022-07-05",186,"German Bank",43.633333,-66.65,"2022-07-08",189,"White Head",NA,NA,"2022-07-08 Brunswick Provider","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Brunswick Provider",61.99999,NA
+514724,"2021-10-05",278,"German Bank",43.33833333,-66.16666667,"2021-10-07",280,"Seal Island ",NA,NA,"2021-10-07 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",108.000048,NA
+514759,"2021-10-05",278,"German Bank",43.355,-66.165,"2021-10-07",280,"Seal Island ",NA,NA,"2021-10-07 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",108.000048,NA
+514778,"2021-10-05",278,"German Bank",43.355,-66.165,"2021-10-07",280,"Seal Island ",NA,NA,"2021-10-07 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",108.000048,NA
+526523,"2021-10-05",278,"German Bank",43.30836667,-66.46606667,"2021-10-08",281,"Seal Island ",NA,NA,"2021-10-08 Morning Star","Purse Seine",3,"ScotiaGardenReturns2021.csv",NA,"Morning Star",39,NA

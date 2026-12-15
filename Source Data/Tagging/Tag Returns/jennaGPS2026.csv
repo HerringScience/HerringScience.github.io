@@ -1,0 +1,895 @@
+"Tag_Num","Date","Julian","Ground","Lat","Lon","returnedDate","returnedJulian","returnedArea","returnedLat","returnedLon","id","GearType","daysAtLarge","dataorigin","Comments","ReturnedBoat","Catch.t"
+111573,"2019-10-03",276,"Other",44.8713,-66.7281,"2019-10-14",287,"Wolfs Bank",NA,NA,"2019-10-14 Brunswick Provider","Purse Seine",11,"rawReturn.csv",NA,"Brunswick Provider",120.99996
+111602,"2019-10-03",276,"Other",44.8713,-66.7281,"2019-10-14",287,"Wolfs Bank",NA,NA,"2019-10-14 Brunswick Provider","Purse Seine",11,"rawReturn.csv",NA,"Brunswick Provider",120.99996
+111608,"2019-10-03",276,"Other",44.8713,-66.7281,"2019-10-14",287,"Wolfs Bank",NA,NA,"2019-10-14 Brunswick Provider","Purse Seine",11,"rawReturn.csv",NA,"Brunswick Provider",120.99996
+111612,"2019-10-03",276,"Other",44.8713,-66.7281,"2019-10-14",287,"Wolfs Bank",NA,NA,"2019-10-14 Brunswick Provider","Purse Seine",11,"rawReturn.csv",NA,"Brunswick Provider",120.99996
+111617,"2019-10-03",276,"Other",44.8713,-66.7281,"2019-10-14",287,"Wolfs Bank",NA,NA,"2019-10-14 Brunswick Provider","Purse Seine",11,"rawReturn.csv",NA,"Brunswick Provider",120.99996
+111660,"2019-10-03",276,"Other",44.8713,-66.7281,"2019-10-14",287,"Wolfs Bank",NA,NA,"2019-10-14 Brunswick Provider","Purse Seine",11,"rawReturn.csv",NA,"Brunswick Provider",120.99996
+111829,"2019-10-03",276,"Other",44.8713,-66.7281,"2019-10-15",288,"Wolfs Bank",NA,NA,"2019-10-15 Canada 100","Purse Seine",12,"rawReturn.csv",NA,"Canada 100",9.999996
+204235,"2019-06-12",163,"Other",44.392,-66.7198,"2019-06-18",169,"Northeast Bank",NA,NA,"2019-06-18 Brunswick Provider","Purse Seine",6,"rawReturn.csv",NA,"Brunswick Provider",55.00002
+204236,"2019-06-12",163,"Other",44.392,-66.7198,"2019-06-20",171,"Prong",NA,NA,"2019-06-20 Brunswick Provider","Purse Seine",8,"rawReturn.csv",NA,"Brunswick Provider",57.00002
+204869,"2020-06-07",159,"Other",44.27216667,-67.0127,"2020-07-28",210,"Sandy Cove",NA,NA,"2020-07-28 Brunswick Provider","Purse Seine",51,"ConnorsReturns2020.csv",NA,"Brunswick Provider",88.00002
+204908,"2020-06-07",159,"Other",44.27216667,-67.0127,"2020-07-17",199,"Lurcher",NA,NA,"2020-07-17 Fundy Monarch","Purse Seine",40,"ConnorsReturns2020.csv",NA,"Fundy Monarch",36.99999
+204921,"2020-06-07",159,"Other",44.27216667,-67.0127,"2020-08-12",225,"Scots Bay",NA,NA,"2020-08-12 Canada 100","Purse Seine",66,"ConnorsReturns2020.csv",NA,"Canada 100",43
+206160,"2020-06-08",160,"Other",44.28066667,-66.9967,"2020-07-28",210,"Sandy Cove",NA,NA,"2020-07-28 Brunswick Provider","Purse Seine",50,"ConnorsReturns2020.csv",NA,"Brunswick Provider",88.00002
+206562,"2020-07-16",198,"Other",44.07733,-66.435,"2020-09-03",247,"North West Ledge",NA,NA,"2020-09-03 Brunswick Provider","Purse Seine",49,"ConnorsReturns2020.csv",NA,"Brunswick Provider",114.00004
+206566,"2020-07-16",198,"Other",44.07733,-66.435,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Canada 100","Purse Seine",89,"ConnorsReturns2020.csv",NA,"Canada 100",48.461535
+206567,"2020-07-16",198,"Other",44.07733,-66.435,"2020-08-17",230,"Long Island Shore",NA,NA,"2020-08-17 Brunswick Provider","Purse Seine",32,"ConnorsReturns2020.csv",NA,"Brunswick Provider",84
+206575,"2020-07-16",198,"Other",44.07733,-66.435,"2020-08-18",231,"Long Island Shore",NA,NA,"2020-08-18 Brunswick Provider","Purse Seine",33,"ConnorsReturns2020.csv",NA,"Brunswick Provider",66.999975
+206632,"2020-07-16",198,"Other",44.07733,-66.435,"2020-07-28",210,"Sandy Cove",NA,NA,"2020-07-28 Brunswick Provider","Purse Seine",12,"ConnorsReturns2020.csv",NA,"Brunswick Provider",88.00002
+207368,"2020-07-17",199,"Other",44.06417,-66.4312,"2020-07-22",204,"McDormand Patch",NA,NA,"2020-07-22 Canada 100","Purse Seine",5,"ConnorsReturns2020.csv",NA,"Canada 100",35.5
+207933,"2020-07-17",199,"Other",44.13183,-66.4868,"2020-07-28",210,"Sandy Cove",NA,NA,"2020-07-28 Brunswick Provider","Purse Seine",11,"ConnorsReturns2020.csv",NA,"Brunswick Provider",88.00002
+208065,"2019-09-12",255,"German Bank",43.27,-66.3662,"2019-09-27",270,"German Bank",NA,NA,"2019-09-27 Morning Star","Purse Seine",15,"rawReturn.csv",NA,"Morning Star",123.99996
+208140,"2019-09-12",255,"German Bank",43.27,-66.3662,"2019-09-27",270,"German Bank",NA,NA,"2019-09-27 Leroy & Barry II","Purse Seine",15,"rawReturn.csv",NA,"Leroy & Barry II",89
+34171,"2019-06-19",170,"Other",43.57593333,-66.8387,"2019-08-05",217,"Scots Bay",NA,NA,"2019-08-05 Canada 100","Purse Seine",47,"rawReturn.csv",NA,"Canada 100",77.53848
+34340,"2019-06-24",175,"Scots Bay",45.29605,-64.8439,"2019-07-08",189,"Scots Bay",NA,NA,"2019-07-08 Brunswick Provider","Purse Seine",14,"rawReturn.csv",NA,"Brunswick Provider",92.999965
+34429,"2019-07-08",189,"Scots Bay",45.14918333,-64.9086,"2019-07-21",202,"Scots Bay",NA,NA,"2019-07-21 Canada 100","Purse Seine",13,"rawReturn.csv",NA,"Canada 100",101.000016
+34493,"2019-07-08",189,"Scots Bay",45.14918333,-64.9086,"2019-09-06",249,"McDormant Patch",NA,NA,"2019-09-06 Canada 100","Purse Seine",60,"rawReturn.csv",NA,"Canada 100",24
+34586,"2019-07-09",190,"Scots Bay",45.13606667,-64.9398,"2019-08-19",231,"Scots Bay",NA,NA,"2019-08-19 Brunswick Provider","Purse Seine",41,"rawReturn.csv",NA,"Brunswick Provider",63.000015
+34613,"2019-07-09",190,"Scots Bay",45.13606667,-64.9398,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Brunswick Provider","Purse Seine",13,"rawReturn.csv",NA,"Brunswick Provider",71.00002
+40597,"2020-06-08",160,"Other",43.64667,-66.865,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-24 Fundy Monarch","Purse Seine",77,"ConnorsReturns2020.csv",NA,"Fundy Monarch",222.99992
+40619,"2020-06-08",160,"Other",43.64667,-66.865,"2020-09-04",248,"Moore's Ledge",NA,NA,"2020-09-04 Morning Star","Purse Seine",88,"CapeBreezeReturns2020.csv",NA,"Morning Star",34
+408257,"2019-09-10",253,"German Bank",43.27106667,-66.3585,"2019-09-27",270,"German Bank",NA,NA,"2019-09-27 Brunswick Provider","Purse Seine",17,"rawReturn.csv",NA,"Brunswick Provider",127
+41089,"2020-06-10",162,"Other",43.76833333,-66.8817,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-24 Morning Star","Purse Seine",75,"ScotiaGardenReturns2020.csv",NA,"Morning Star",125.99998
+41118,"2020-06-10",162,"Other",43.76833333,-66.8817,"2020-10-21",295,"Northeast Bank",NA,NA,"2020-10-21 Brunswick Provider","Purse Seine",133,"ConnorsReturns2020.csv",NA,"Brunswick Provider",99
+41265,"2020-06-10",162,"Other",43.76833333,-66.8817,"2020-07-29",211,"Sandy Cove",NA,NA,"2020-07-29 Brunswick Provider","Purse Seine",49,"ConnorsReturns2020.csv",NA,"Brunswick Provider",91.99998
+414230,"2019-08-27",239,"German Bank",43.39391667,-66.3496,"2020-09-28",272,"German Bank",NA,NA,"2020-09-28 Canada 100","Purse Seine",398,"ConnorsReturns2020.csv",NA,"Canada 100",118.000005
+414521,"2019-08-28",240,"Other",44.13136667,-66.4824,"2019-09-06",249,"McDormant Patch",NA,NA,"2019-09-06 Canada 100","Purse Seine",9,"rawReturn.csv",NA,"Canada 100",24
+414703,"2019-09-02",245,"Scots Bay",45.16045,-64.9516,"2019-09-04",247,"Scots Bay",NA,NA,"2019-09-04 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",80.66664
+414708,"2019-09-02",245,"Scots Bay",45.16045,-64.9516,"2019-09-03",246,"Scots Bay",NA,NA,"2019-09-03 Brunswick Provider","Purse Seine",1,"rawReturn.csv",NA,"Brunswick Provider",77
+414738,"2019-09-02",245,"Scots Bay",45.16045,-64.9516,"2019-09-16",259,"Scots Bay",NA,NA,"2019-09-16 Brunswick Provider","Purse Seine",14,"rawReturn.csv",NA,"Brunswick Provider",90
+414789,"2019-09-02",245,"Scots Bay",45.16045,-64.9516,"2019-09-04",247,"Scots Bay",NA,NA,"2019-09-04 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",80.66664
+414867,"2019-09-02",245,"Scots Bay",45.13745,-64.9817,"2019-09-04",247,"Scots Bay",NA,NA,"2019-09-04 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",80.66664
+416008,"2019-08-05",217,"Scots Bay",45.2091,-64.8406,"2019-08-06",218,"Scots Bay",NA,NA,"2019-08-06 Sealife II","Purse Seine",1,"rawReturn.csv",NA,"Sealife II",97
+416345,"2019-08-05",217,"Scots Bay",45.2091,-64.8406,"2019-08-06",218,"Scots Bay",NA,NA,"2019-08-06 Fundy Monarch","Purse Seine",1,"rawReturn.csv",NA,"Fundy Monarch",65.99999
+416352,"2019-08-05",217,"Scots Bay",45.2091,-64.8406,"2019-08-06",218,"Scots Bay",NA,NA,"2019-08-06 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",60.000003
+416418,"2019-08-05",217,"Scots Bay",45.16448,-65.0497,"2020-08-25",238,"Scots Bay",NA,NA,"2020-08-25 Leroy & Barry II","Purse Seine",386,"ScotiaGardenReturns2020.csv",NA,"Leroy & Barry II",71.99998
+416466,"2019-08-05",217,"Scots Bay",45.16448,-65.0497,"2019-09-17",260,"Sandy Cove NS",NA,NA,"2019-09-17 Brunswick Provider","Purse Seine",43,"rawReturn.csv",NA,"Brunswick Provider",30.99999
+416636,"2019-08-19",231,"Scots Bay",45.202,-64.98,"2019-09-06",249,"Sandy Cove NS",NA,NA,"2019-09-06 Brunswick Provider","Purse Seine",18,"rawReturn.csv",NA,"Brunswick Provider",82.00001
+416653,"2019-08-19",231,"Scots Bay",45.202,-64.98,"2019-08-21",233,"Scots Bay",NA,NA,"2019-08-21 Fundy Monarch","Purse Seine",2,"rawReturn.csv",NA,"Fundy Monarch",95.00001
+416691,"2019-08-19",231,"Scots Bay",45.202,-64.98,"2019-08-21",233,"Scots Bay",NA,NA,"2019-08-21 Fundy Monarch","Purse Seine",2,"rawReturn.csv",NA,"Fundy Monarch",95.00001
+417007,"2016-07-11",193,"Other",44.13,-67.1183,"2016-07-14",196,"Southwest Bank",NA,NA,"2016-07-14 Canada 100","Purse Seine",3,"rawReturn.csv",NA,"Canada 100",45
+417029,"2016-07-11",193,"Other",44.13,-67.1183,"2016-08-11",224,"Southwest Bank",NA,NA,"2016-08-11 Canada 100","Purse Seine",31,"rawReturn.csv",NA,"Canada 100",35.538475
+417050,"2016-07-11",193,"Other",44.13,-67.1183,"2016-08-18",231,"Northeast Bank",NA,NA,"2016-08-18 Canada 100","Purse Seine",38,"rawReturn.csv",NA,"Canada 100",55.00002
+417180,"2016-07-11",193,"Other",44.13,-67.1183,"2016-08-04",217,"Southwest Bank",NA,NA,"2016-08-04 Canada 100","Purse Seine",24,"rawReturn.csv",NA,"Canada 100",72.999975
+417442,"2016-07-12",194,"Other",44.1042,-67.1233,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Canada 100","Purse Seine",36,"rawReturn.csv",NA,"Canada 100",53.99999
+417479,"2016-07-12",194,"Other",44.1042,-67.1233,"2016-08-22",235,"Southwest Bank",NA,NA,"2016-08-22 Canada 100","Purse Seine",41,"rawReturn.csv",NA,"Canada 100",53.99999
+417512,"2016-07-11",193,"Other",44.13,-67.1183,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Canada 100","Purse Seine",37,"rawReturn.csv",NA,"Canada 100",53.99999
+417617,"2016-07-11",193,"Other",44.13,-67.1183,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Brunswick Provider","Purse Seine",37,"rawReturn.csv",NA,"Brunswick Provider",53
+417623,"2016-07-11",193,"Other",44.13,-67.1183,"2016-07-25",207,"Southwest Bank",NA,NA,"2016-07-25 Brunswick Provider","Purse Seine",14,"rawReturn.csv",NA,"Brunswick Provider",35
+417729,"2016-07-11",193,"Other",44.13,-67.1183,"2016-08-08",221,"Southwest Bank",NA,NA,"2016-08-08 Canada 100","Purse Seine",28,"rawReturn.csv",NA,"Canada 100",66.000025
+417874,"2016-07-11",193,"Other",44.13,-67.1183,"2016-08-31",244,"Northeast Bank",NA,NA,"2016-08-31 Brunswick Provider","Purse Seine",51,"rawReturn.csv",NA,"Brunswick Provider",30
+417955,"2016-07-11",193,"Other",44.13,-67.1183,"2016-08-22",235,"Southwest Bank",NA,NA,"2016-08-22 Canada 100","Purse Seine",42,"rawReturn.csv",NA,"Canada 100",53.99999
+418119,"2016-07-11",193,"Other",44.13,-67.1183,"2016-09-09",253,"Northeast Bank",NA,NA,"2016-09-09 Canada 100","Purse Seine",60,"rawReturn.csv",NA,"Canada 100",26
+418175,"2016-07-11",193,"Other",44.13,-67.1183,"2016-09-01",245,"Northeast Bank",NA,NA,"2016-09-01 Canada 100","Purse Seine",52,"rawReturn.csv",NA,"Canada 100",63
+418828,"2016-07-12",194,"Other",44.1042,-67.1233,"2016-09-06",250,"Northeast Bank",NA,NA,"2016-09-06 Canada 100","Purse Seine",56,"rawReturn.csv",NA,"Canada 100",53.99999
+418844,"2016-07-12",194,"Other",44.1042,-67.1233,"2016-08-16",229,"Northeast Bank",NA,NA,"2016-08-16 Canada 100","Purse Seine",35,"rawReturn.csv",NA,"Canada 100",61
+419130,"2016-06-15",167,"Other",43.5015,-66.7742,"2016-07-27",209,"Southwest Bank",NA,NA,"2016-07-27 Brunswick Provider","Purse Seine",42,"rawReturn.csv",NA,"Brunswick Provider",41
+419252,"2016-06-15",167,"Other",43.5015,-66.7742,"2016-06-21",173,"German Bank",NA,NA,"2016-06-21 Lady Melissa","Purse Seine",6,"rawReturn.csv",NA,"Lady Melissa",9
+419373,"2016-06-15",167,"Other",43.5015,-66.7742,"2016-08-25",238,"German Bank",NA,NA,"2016-08-25 Sealife II","Purse Seine",71,"rawReturn.csv",NA,"Sealife II",70.000016
+419513,"2016-06-16",168,"Other",43.6117,-66.935,"2016-06-28",180,"Tear Drop",NA,NA,"2016-06-28 Morning Star","Purse Seine",12,"rawReturn.csv",NA,"Morning Star",61.99998
+419530,"2016-06-16",168,"Other",43.6117,-66.935,"2016-06-17",169,"Tear Drop",NA,NA,"2016-06-17 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",42.506016
+419581,"2016-06-16",168,"Other",43.6117,-66.935,"2016-06-17",169,"German Bank",NA,NA,"2016-06-17 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",42.506016
+42041,"2019-10-13",286,"German Bank",43.28953333,-66.2941,"2019-10-15",288,"Seal Island",NA,NA,"2019-10-15 Lady Melissa","Purse Seine",2,"rawReturn.csv",NA,"Lady Melissa",176.99992
+420572,"2016-06-28",180,"Other",43.605,-66.9362,"2017-06-09",160,"Tear Drop",NA,NA,"2017-06-09 Sealife II","Purse Seine",346,"rawReturn.csv",NA,"Sealife II",47
+420714,"2016-06-28",180,"Other",43.605,-66.9362,"2016-07-31",213,"Scots Bay",NA,NA,"2016-07-31 Morning Star","Purse Seine",33,"rawReturn.csv",NA,"Morning Star",79.99997
+420881,"2016-07-04",186,"German Bank",43.5083,-66.7148,"2016-07-05",187,"NW of German Bank",NA,NA,"2016-07-05 Sealife II","Purse Seine",1,"rawReturn.csv",NA,"Sealife II",100.00004
+420894,"2016-07-04",186,"German Bank",43.5083,-66.7148,"2016-07-05",187,"NW of German Bank",NA,NA,"2016-07-05 Sealife II","Purse Seine",1,"rawReturn.csv",NA,"Sealife II",100.00004
+420908,"2016-07-04",186,"German Bank",43.5083,-66.7148,"2016-09-02",246,"German Bank",NA,NA,"2016-09-02 Lady Janice II","Purse Seine",60,"rawReturn.csv",NA,"Lady Janice II",100.99998
+420925,"2016-07-04",186,"German Bank",43.5083,-66.7148,"2016-07-05",187,"NW of German Bank",NA,NA,"2016-07-05 Sealife II","Purse Seine",1,"rawReturn.csv",NA,"Sealife II",100.00004
+420927,"2016-07-04",186,"German Bank",43.5083,-66.7148,"2016-07-05",187,"NW of German Bank",NA,NA,"2016-07-05 Sealife II","Purse Seine",1,"rawReturn.csv",NA,"Sealife II",100.00004
+420971,"2016-07-04",186,"German Bank",43.5083,-66.7148,"2016-07-05",187,"NW of German Bank",NA,NA,"2016-07-05 Sealife II","Purse Seine",1,"rawReturn.csv",NA,"Sealife II",100.00004
+420973,"2016-07-04",186,"German Bank",43.5083,-66.7148,"2016-07-05",187,"NW of German Bank",NA,NA,"2016-07-05 Sealife II","Purse Seine",1,"rawReturn.csv",NA,"Sealife II",100.00004
+421170,"2016-07-04",186,"German Bank",43.5,-66.7233,"2016-08-15",228,"Scots Bay",NA,NA,"2016-08-15 Canada 100","Purse Seine",42,"rawReturn.csv",NA,"Canada 100",45.99999
+421549,"2016-07-04",186,"German Bank",43.5,-66.7233,"2016-08-29",242,"German Bank",NA,NA,"2016-08-29 Lady Janice II","Purse Seine",56,"rawReturn.csv",NA,"Lady Janice II",100.7143
+421619,"2016-07-05",187,"German Bank",43.545,-66.6783,"2016-08-16",229,"Scots Bay",NA,NA,"2016-08-16 Morning Star","Purse Seine",42,"rawReturn.csv",NA,"Morning Star",67.999995
+421726,"2016-07-05",187,"German Bank",43.545,-66.6783,"2016-08-25",238,"German Bank",NA,NA,"2016-08-25 Leroy & Barry II","Purse Seine",51,"rawReturn.csv",NA,"Leroy & Barry II",77.000025
+421727,"2016-07-05",187,"German Bank",43.545,-66.6783,"2016-07-06",188,"Tear Drop",NA,NA,"2016-07-06 Lady Melissa","Purse Seine",1,"rawReturn.csv",NA,"Lady Melissa",90.99996
+421745,"2016-07-05",187,"German Bank",43.545,-66.6783,"2016-08-22",235,"German Bank",NA,NA,"2016-08-22 Morning Star","Purse Seine",48,"rawReturn.csv",NA,"Morning Star",93.999962
+421877,"2016-07-05",187,"German Bank",43.4483,-66.7167,"2016-08-24",237,"SpawnTow",NA,NA,"2016-08-24 Sealife II","Purse Seine",50,"rawReturn.csv",NA,"Sealife II",134.000055
+422345,"2016-07-06",188,"Other",43.5067,-66.7723,"2016-08-30",243,"German Bank",NA,NA,"2016-08-30 Sealife II","Purse Seine",55,"rawReturn.csv",NA,"Sealife II",40.000005
+422788,"2016-08-01",214,"German Bank",43.4042,-66.3963,"2016-08-31",244,"German Bank",NA,NA,"2016-08-31 Leroy & Barry II","Purse Seine",30,"rawReturn.csv",NA,"Leroy & Barry II",78
+423308,"2016-08-02",215,"German Bank",43.3678,-66.3952,"2016-08-04",217,"Gully 4Xq",NA,NA,"2016-08-04 Morning Star","Purse Seine",2,"rawReturn.csv",NA,"Morning Star",18
+42335,"2019-10-13",286,"German Bank",43.28953333,-66.2941,"2019-10-15",288,"Seal Island",NA,NA,"2019-10-15 Lady Janice II","Purse Seine",2,"rawReturn.csv",NA,"Lady Janice II",117.99996
+423592,"2016-08-03",216,"German Bank",43.3908,-66.3952,"2016-08-11",224,"German Bank",NA,NA,"2016-08-11 Morning Star","Purse Seine",8,"rawReturn.csv",NA,"Morning Star",61.00002
+423786,"2016-08-03",216,"German Bank",43.3908,-66.3952,"2017-09-07",250,"German Bank",NA,NA,"2017-09-07 Brunswick Provider","Purse Seine",400,"rawReturn.csv",NA,"Brunswick Provider",98
+42425,"2019-10-14",287,"German Bank",43.30968333,-66.1393,"2019-10-15",288,"Seal Island",NA,NA,"2019-10-15 Lady Melissa","Purse Seine",1,"rawReturn.csv",NA,"Lady Melissa",176.99992
+424951,"2016-08-07",220,"German Bank",43.4618,-66.3385,"2016-08-17",230,"German Bank",NA,NA,"2016-08-17 Lady Janice II","Purse Seine",10,"rawReturn.csv",NA,"Lady Janice II",98.000005
+424996,"2016-08-07",220,"German Bank",43.4618,-66.3385,"2016-08-10",223,"German Bank",NA,NA,"2016-08-10 Leroy & Barry II","Purse Seine",3,"rawReturn.csv",NA,"Leroy & Barry II",75.000036
+425060,"2016-07-12",194,"Other",44.1042,-67.1233,"2016-07-22",204,"Southwest Bank",NA,NA,"2016-07-22 Brunswick Provider","Purse Seine",10,"rawReturn.csv",NA,"Brunswick Provider",45.99999
+425379,"2016-07-25",207,"Other",44.1367,-67.1485,"2016-10-31",305,"White Head",NA,NA,"2016-10-31 Canada 100","Purse Seine",98,"rawReturn.csv",NA,"Canada 100",63
+42544,"2019-10-14",287,"German Bank",43.30968333,-66.1393,"2021-10-26",299,"German Bank",NA,NA,"2021-10-26 Brunswick Provider","Purse Seine",743,"ConnorsReturns2021.csv",NA,"Brunswick Provider",45.99999
+425765,"2016-07-25",207,"Other",44.1367,-67.1485,"2016-09-07",251,"Northeast Bank",NA,NA,"2016-09-07 Canada 100","Purse Seine",44,"rawReturn.csv",NA,"Canada 100",60
+425773,"2016-07-25",207,"Other",44.1367,-67.1485,"2016-07-28",210,"Southwest Bank",NA,NA,"2016-07-28 Brunswick Provider","Purse Seine",3,"rawReturn.csv",NA,"Brunswick Provider",68.99998
+425809,"2016-07-25",207,"Other",44.1367,-67.1485,"2016-08-22",235,"Northeast Bank",NA,NA,"2016-08-22 Canada 100","Purse Seine",28,"rawReturn.csv",NA,"Canada 100",53.99999
+426125,"2016-07-26",208,"Other",44.1407,-67.1493,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Brunswick Provider","Purse Seine",22,"rawReturn.csv",NA,"Brunswick Provider",53
+426195,"2016-07-26",208,"Other",44.1407,-67.1493,"2016-09-07",251,"Northeast Bank",NA,NA,"2016-09-07 Canada 100","Purse Seine",43,"rawReturn.csv",NA,"Canada 100",60
+426234,"2016-07-26",208,"Other",44.1407,-67.1493,"2016-09-02",246,"Northeast Bank",NA,NA,"2016-09-02 Canada 100","Purse Seine",38,"rawReturn.csv",NA,"Canada 100",43.99997
+426247,"2016-07-26",208,"Other",44.1407,-67.1493,"2016-10-14",288,"White Head",NA,NA,"2016-10-14 Brunswick Provider","Purse Seine",80,"rawReturn.csv",NA,"Brunswick Provider",42.99997
+426501,"2016-07-26",208,"Other",44.1407,-67.1493,"2016-09-20",264,"Prong",NA,NA,"2016-09-20 Canada 100","Purse Seine",56,"rawReturn.csv",NA,"Canada 100",56.00001
+426600,"2016-07-26",208,"Other",44.1407,-67.1493,"2016-09-20",264,"Prong",NA,NA,"2016-09-20 Canada 100","Purse Seine",56,"rawReturn.csv",NA,"Canada 100",56.00001
+426633,"2016-07-26",208,"Other",44.1407,-67.1493,"2016-09-09",253,"Northeast Bank",NA,NA,"2016-09-09 Brunswick Provider","Purse Seine",45,"rawReturn.csv",NA,"Brunswick Provider",53.99999
+426821,"2016-08-02",215,"Other",44.1733,-67.105,"2016-09-07",251,"German Bank",NA,NA,"2016-09-07 Morning Star","Purse Seine",36,"rawReturn.csv",NA,"Morning Star",65
+426936,"2016-08-02",215,"Other",44.1733,-67.105,"2016-08-19",232,"Northeast Bank",NA,NA,"2016-08-19 Sealife II","Purse Seine",17,"rawReturn.csv",NA,"Sealife II",98
+42739,"2019-10-14",287,"German Bank",43.30968333,-66.1393,"2019-10-15",288,"Seal Island",NA,NA,"2019-10-15 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",117.99996
+427393,"2016-08-02",215,"Other",44.1733,-67.105,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Brunswick Provider","Purse Seine",15,"rawReturn.csv",NA,"Brunswick Provider",53
+427496,"2016-08-02",215,"Other",44.1733,-67.105,"2016-09-06",250,"Northeast Bank",NA,NA,"2016-09-06 Canada 100","Purse Seine",35,"rawReturn.csv",NA,"Canada 100",53.99999
+427727,"2016-08-03",216,"Other",44.125,-67.121,"2016-08-25",238,"Northeast Bank",NA,NA,"2016-08-25 Canada 100","Purse Seine",22,"rawReturn.csv",NA,"Canada 100",63.999975
+427813,"2016-08-03",216,"Other",44.125,-67.121,"2016-08-25",238,"Northeast Bank",NA,NA,"2016-08-25 Canada 100","Purse Seine",22,"rawReturn.csv",NA,"Canada 100",63.999975
+427820,"2016-08-03",216,"Other",44.125,-67.121,"2016-08-19",232,"Northeast Bank",NA,NA,"2016-08-19 Brunswick Provider","Purse Seine",16,"rawReturn.csv",NA,"Brunswick Provider",24
+42804,"2019-10-14",287,"German Bank",43.30968333,-66.1393,"2019-10-15",288,"Seal Island",NA,NA,"2019-10-15 Morning Star","Purse Seine",1,"rawReturn.csv",NA,"Morning Star",146
+428167,"2016-08-03",216,"Other",44.125,-67.121,"2016-08-19",232,"Northeast Bank",NA,NA,"2016-08-19 Canada 100","Purse Seine",16,"rawReturn.csv",NA,"Canada 100",53.99999
+428374,"2016-08-04",217,"Other",44.0895,-67.1285,"2016-08-23",236,"Northeast Bank",NA,NA,"2016-08-23 Canada 100","Purse Seine",19,"rawReturn.csv",NA,"Canada 100",63.999985
+428424,"2016-08-04",217,"Other",44.0895,-67.1285,"2016-08-23",236,"Southwest Bank",NA,NA,"2016-08-23 Canada 100","Purse Seine",19,"rawReturn.csv",NA,"Canada 100",63.999985
+428528,"2016-08-04",217,"Other",44.0895,-67.1285,"2016-09-06",250,"Northeast Bank",NA,NA,"2016-09-06 Canada 100","Purse Seine",33,"rawReturn.csv",NA,"Canada 100",53.99999
+428586,"2016-08-04",217,"Other",44.0895,-67.1285,"2016-08-11",224,"Northeast Bank",NA,NA,"2016-08-11 Canada 100","Purse Seine",7,"rawReturn.csv",NA,"Canada 100",35.538475
+428673,"2016-08-04",217,"Other",44.0895,-67.1285,"2016-09-06",250,"Northeast Bank",NA,NA,"2016-09-06 Canada 100","Purse Seine",33,"rawReturn.csv",NA,"Canada 100",53.99999
+42937,"2019-10-14",287,"German Bank",43.30968333,-66.1393,"2019-10-15",288,"Seal Island",NA,NA,"2019-10-15 Morning Star","Purse Seine",1,"rawReturn.csv",NA,"Morning Star",146
+430142,"2016-08-15",228,"Other",44.2657,-67.0152,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",53.99999
+430283,"2016-08-15",228,"Other",44.2657,-67.0152,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",53.99999
+430295,"2016-08-15",228,"Other",44.2657,-67.0152,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",53.99999
+430464,"2016-08-15",228,"Other",44.2657,-67.0152,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53
+430522,"2016-08-15",228,"Other",44.2657,-67.0152,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",53.99999
+430705,"2016-08-15",228,"Other",44.2657,-67.0152,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",53.99999
+430859,"2016-08-15",228,"Other",44.2657,-67.0152,"2016-08-17",230,"Northeast Bank",NA,NA,"2016-08-17 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",53.99999
+431162,"2016-08-10",223,"German Bank",43.4248,-66.398,"2016-08-22",235,"German Bank",NA,NA,"2016-08-22 Morning Star","Purse Seine",12,"rawReturn.csv",NA,"Morning Star",93.999962
+431354,"2016-08-10",223,"German Bank",43.4248,-66.398,"2016-08-16",229,"German Bank",NA,NA,"2016-08-16 Sealife II","Purse Seine",6,"rawReturn.csv",NA,"Sealife II",123.000064
+431444,"2016-08-10",223,"German Bank",43.4248,-66.398,"2016-09-14",258,"Long Island",NA,NA,"2016-09-14 Lady Janice II","Purse Seine",35,"rawReturn.csv",NA,"Lady Janice II",101
+431506,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-25",238,"German Bank",NA,NA,"2016-08-25 Lady Janice II","Purse Seine",14,"rawReturn.csv",NA,"Lady Janice II",134.000055
+431509,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-23",236,"German Bank",NA,NA,"2016-08-23 Sealife II","Purse Seine",12,"rawReturn.csv",NA,"Sealife II",170
+431543,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-23",236,"German Bank",NA,NA,"2016-08-23 Sealife II","Purse Seine",12,"rawReturn.csv",NA,"Sealife II",170
+431545,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-17",230,"German Bank",NA,NA,"2016-08-17 Lady Janice II","Purse Seine",6,"rawReturn.csv",NA,"Lady Janice II",98.000005
+431555,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-23",236,"German Bank",NA,NA,"2016-08-23 Sealife II","Purse Seine",12,"rawReturn.csv",NA,"Sealife II",170
+431604,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-16",229,"Scots Bay",NA,NA,"2016-08-16 Lady Melissa","Purse Seine",5,"rawReturn.csv",NA,"Lady Melissa",70.999992
+431629,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-24",237,"SpawnTow",NA,NA,"2016-08-24 Sealife II","Purse Seine",13,"rawReturn.csv",NA,"Sealife II",134.000055
+431635,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-23",236,"German Bank",NA,NA,"2016-08-23 Morning Star","Purse Seine",12,"rawReturn.csv",NA,"Morning Star",40.999995
+431647,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-15",228,"German Bank",NA,NA,"2016-08-15 Sealife II","Purse Seine",4,"rawReturn.csv",NA,"Sealife II",221.99991
+431662,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-17",230,"German Bank",NA,NA,"2016-08-17 Sealife II","Purse Seine",6,"rawReturn.csv",NA,"Sealife II",136.00002
+431690,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-25",238,"German Bank",NA,NA,"2016-08-25 Sealife II","Purse Seine",14,"rawReturn.csv",NA,"Sealife II",70.000016
+431699,"2016-08-11",224,"German Bank",43.4623,-66.349,"2016-08-22",235,"German Bank",NA,NA,"2016-08-22 Leroy & Barry II","Purse Seine",11,"rawReturn.csv",NA,"Leroy & Barry II",67.99998
+431880,"2016-08-11",224,"German Bank",43.3127,-66.4268,"2016-09-02",246,"German Bank",NA,NA,"2016-09-02 Morning Star","Purse Seine",22,"rawReturn.csv",NA,"Morning Star",102
+432950,"2018-08-13",225,"Other",44.50583333,-66.1025,"2019-09-03",246,"Scots Bay",NA,NA,"2019-09-03 Brunswick Provider","Purse Seine",386,"rawReturn.csv",NA,"Brunswick Provider",77
+433341,"2016-08-16",229,"Other",44.265,-67.1142,"2016-09-09",253,"Northeast Bank",NA,NA,"2016-09-09 Canada 100","Purse Seine",24,"rawReturn.csv",NA,"Canada 100",26
+433596,"2016-08-17",230,"Other",44.258,-66.9992,"2016-10-04",278,"Long Island",NA,NA,"2016-10-04 Brunswick Provider","Purse Seine",48,"rawReturn.csv",NA,"Brunswick Provider",63.000015
+433731,"2016-08-17",230,"Other",44.258,-66.9992,"2016-08-23",236,"Southwest Bank",NA,NA,"2016-08-23 Canada 100","Purse Seine",6,"rawReturn.csv",NA,"Canada 100",63.999985
+435040,"2016-08-11",224,"German Bank",43.3127,-66.4268,"2016-08-22",235,"German Bank",NA,NA,"2016-08-22 Lady Melissa","Purse Seine",11,"rawReturn.csv",NA,"Lady Melissa",140.000034
+435461,"2016-08-11",224,"German Bank",43.3305,-66.4655,"2016-08-12",225,"German Bank",NA,NA,"2016-08-12 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",77.368425
+435502,"2016-08-11",224,"German Bank",43.3305,-66.4655,"2016-09-13",257,"German Bank",NA,NA,"2016-09-13 Lady Janice II","Purse Seine",33,"rawReturn.csv",NA,"Lady Janice II",135.999945
+436142,"2016-09-01",245,"Other",44.2843,-67.0095,"2016-09-02",246,"Northeast Bank",NA,NA,"2016-09-02 Canada 100","Purse Seine",1,"rawReturn.csv",NA,"Canada 100",43.99997
+436331,"2016-09-01",245,"Other",44.2843,-67.0095,"2016-09-06",250,"Northeast Bank",NA,NA,"2016-09-06 Brunswick Provider","Purse Seine",5,"rawReturn.csv",NA,"Brunswick Provider",78
+437082,"2016-08-11",224,"German Bank",43.3362,-66.4197,"2017-07-19",200,"German Bank",NA,NA,"2017-07-19 Lady Melissa","Purse Seine",342,"rawReturn.csv",NA,"Lady Melissa",33.999999
+437173,"2016-08-11",224,"German Bank",43.3362,-66.4197,"2016-09-13",257,"German Bank",NA,NA,"2016-09-13 Lady Janice II","Purse Seine",33,"rawReturn.csv",NA,"Lady Janice II",135.999945
+437718,"2016-08-12",225,"German Bank",43.3017,-66.3945,"2016-10-03",277,"North West Ledge",NA,NA,"2016-10-03 Brunswick Provider","Purse Seine",52,"rawReturn.csv",NA,"Brunswick Provider",70
+437865,"2016-08-12",225,"German Bank",43.3017,-66.3945,"2016-08-22",235,"German Bank",NA,NA,"2016-08-22 Lady Melissa","Purse Seine",10,"rawReturn.csv",NA,"Lady Melissa",140.000034
+438411,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+438662,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+438666,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-20",171,"Prong",NA,NA,"2019-06-20 Brunswick Provider","Purse Seine",16,"rawReturn.csv",NA,"Brunswick Provider",57.00002
+438680,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-24",175,"Scots Bay",NA,NA,"2019-06-24 Canada 100","Purse Seine",20,"rawReturn.csv",NA,"Canada 100",84.999957
+438687,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+438742,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+438877,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+438889,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+438897,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+438969,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+439384,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-26",269,"Northeast Bank",NA,NA,"2017-09-26 Brunswick Provider","Purse Seine",63,"rawReturn.csv",NA,"Brunswick Provider",69
+439468,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-25",268,"Northeast Bank",NA,NA,"2017-09-25 Brunswick Provider","Purse Seine",62,"rawReturn.csv",NA,"Brunswick Provider",63.999975
+439523,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-19",262,"Northeast Bank",NA,NA,"2017-09-19 Brunswick Provider","Purse Seine",56,"rawReturn.csv",NA,"Brunswick Provider",44
+439546,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-18",261,"Northeast Bank",NA,NA,"2017-09-18 Canada 100","Purse Seine",55,"rawReturn.csv",NA,"Canada 100",53.000012
+439800,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-26",269,"Northeast Bank",NA,NA,"2017-09-26 Brunswick Provider","Purse Seine",63,"rawReturn.csv",NA,"Brunswick Provider",69
+439808,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-26",269,"Northeast Bank",NA,NA,"2017-09-26 Brunswick Provider","N/A",63,"DFOmailedin2023.csv",NA,"Brunswick Provider",69
+439872,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-26",269,"Northeast Bank",NA,NA,"2017-09-26 Brunswick Provider","Purse Seine",63,"rawReturn.csv",NA,"Brunswick Provider",69
+440021,"2016-08-07",220,"German Bank",43.4618,-66.3385,"2016-08-15",228,"German Bank",NA,NA,"2016-08-15 Sealife II","Purse Seine",8,"rawReturn.csv",NA,"Sealife II",221.99991
+440150,"2016-08-07",220,"German Bank",43.456,-66.3372,"2016-10-04",278,"North West Ledge",NA,NA,"2016-10-04 Brunswick Provider","Purse Seine",58,"rawReturn.csv",NA,"Brunswick Provider",63.000015
+440222,"2016-08-07",220,"German Bank",43.456,-66.3372,"2016-10-31",305,"White Head",NA,NA,"2016-10-31 Canada 100","Purse Seine",85,"rawReturn.csv",NA,"Canada 100",63
+440261,"2016-08-07",220,"German Bank",43.456,-66.3372,"2016-08-16",229,"Scots Bay",NA,NA,"2016-08-16 Lady Melissa","Purse Seine",9,"rawReturn.csv",NA,"Lady Melissa",70.999992
+440457,"2016-08-07",220,"German Bank",43.456,-66.3372,"2016-08-17",230,"German Bank",NA,NA,"2016-08-17 Lady Janice II","Purse Seine",10,"rawReturn.csv",NA,"Lady Janice II",98.000005
+440591,"2016-08-10",223,"German Bank",43.352,-66.4175,"2016-08-25",238,"German Bank",NA,NA,"2016-08-25 Leroy & Barry II","Purse Seine",15,"rawReturn.csv",NA,"Leroy & Barry II",77.000025
+440787,"2016-08-10",223,"German Bank",43.352,-66.4175,"2016-08-23",236,"German Bank",NA,NA,"2016-08-23 Sealife II","Purse Seine",13,"rawReturn.csv",NA,"Sealife II",170
+440888,"2016-08-10",223,"German Bank",43.352,-66.4175,"2016-09-13",257,"German Bank",NA,NA,"2016-09-13 Morning Star","Purse Seine",34,"rawReturn.csv",NA,"Morning Star",55
+440910,"2016-08-10",223,"German Bank",43.352,-66.4175,"2016-08-12",225,"German Bank",NA,NA,"2016-08-12 Sealife II","Purse Seine",2,"rawReturn.csv",NA,"Sealife II",15
+441773,"2018-08-13",225,"Other",44.51016667,-66.096,"2018-09-25",268,"German Bank",NA,NA,"2018-09-25 Leroy & Barry II","Purse Seine",43,"rawReturn.csv",NA,"Leroy & Barry II",48.999991
+441801,"2018-08-13",225,"Other",44.51016667,-66.096,"2019-08-05",217,"Scots Bay",NA,NA,"2019-08-05 Brunswick Provider","Purse Seine",357,"rawReturn.csv",NA,"Brunswick Provider",117
+44186,"2019-06-05",156,"Other",44.2885,-66.9765,"2019-06-17",168,"Prong",NA,NA,"2019-06-17 Brunswick Provider","Purse Seine",12,"rawReturn.csv",NA,"Brunswick Provider",48
+44217,"2019-06-05",156,"Other",44.2885,-66.9765,"2019-06-20",171,"Prong",NA,NA,"2019-06-20 Brunswick Provider","Purse Seine",15,"rawReturn.csv",NA,"Brunswick Provider",57.00002
+443903,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+443922,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",53.999995
+443926,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-19",170,"Prong",NA,NA,"2019-06-19 Canada 100","Purse Seine",15,"rawReturn.csv",NA,"Canada 100",51
+443946,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-06",157,"Prong",NA,NA,"2019-06-06 Fundy Monarch","Purse Seine",2,"rawReturn.csv",NA,"Fundy Monarch",72
+443983,"2019-06-04",155,"Other",44.291,-66.973,"2019-06-21",172,"Prong",NA,NA,"2019-06-21 Fundy Monarch","Purse Seine",17,"rawReturn.csv",NA,"Fundy Monarch",10
+444640,"2017-07-25",206,"Other",44.25366667,-67.0403,"2017-09-18",261,"Northeast Bank",NA,NA,"2017-09-18 Canada 100","Purse Seine",55,"rawReturn.csv",NA,"Canada 100",53.000012
+445100,"2018-07-03",184,"Other",44.64683333,-66.6555,"2019-06-20",171,"Prong",NA,NA,"2019-06-20 Canada 100","Purse Seine",352,"rawReturn.csv",NA,"Canada 100",24.137925
+445793,"2018-08-12",224,"Other",44.57166667,-66.094,"2019-09-06",249,"McDormant Patch",NA,NA,"2019-09-06 Brunswick Provider","Purse Seine",390,"rawReturn.csv",NA,"Brunswick Provider",82.00001
+445880,"2018-08-12",224,"Other",44.57166667,-66.094,"2018-09-24",267,"German Bank",NA,NA,"2018-09-24 Lady Melissa","Purse Seine",43,"rawReturn.csv",NA,"Lady Melissa",140.000003
+445969,"2018-08-12",224,"Other",44.57166667,-66.094,"2018-10-02",275,"German Bank",NA,NA,"2018-10-02 Morning Star","Purse Seine",51,"rawReturn.csv",NA,"Morning Star",63.000015
+446597,"2019-06-19",170,"Other",43.63685,-66.9181,"2019-07-11",192,"Sandy Cove NS",NA,NA,"2019-07-11 Canada 100","Purse Seine",22,"rawReturn.csv",NA,"Canada 100",70.99999
+448029,"2017-06-12",163,"Other",43.60833333,-66.9297,"2017-08-14",226,"Scots Bay",NA,NA,"2017-08-14 Canada 100","Purse Seine",63,"rawReturn.csv",NA,"Canada 100",79.29824
+448030,"2017-06-12",163,"Other",43.60833333,-66.9297,"2017-08-27",239,"Scots Bay",NA,NA,"2017-08-27 Lady Janice II","Purse Seine",76,"rawReturn.csv",NA,"Lady Janice II",183.00006
+448505,"2017-06-13",164,"Other",43.625,-66.9308,"2017-08-13",225,"Scots Bay",NA,NA,"2017-08-13 Brunswick Provider","Purse Seine",61,"rawReturn.csv",NA,"Brunswick Provider",111.999995
+44882,"2019-06-12",163,"Other",44.392,-66.7198,"2019-06-17",168,"Prong",NA,NA,"2019-06-17 Brunswick Provider","Purse Seine",5,"rawReturn.csv",NA,"Brunswick Provider",48
+448906,"2017-06-14",165,"Other",43.70683333,-66.8457,"2017-07-29",210,"Scots Bay",NA,NA,"2017-07-29 Brunswick Provider","Purse Seine",45,"rawReturn.csv",NA,"Brunswick Provider",116.999965
+448912,"2017-06-14",165,"Other",43.70683333,-66.8457,"2017-07-31",212,"Scots Bay",NA,NA,"2017-07-31 Lady Melissa","Purse Seine",47,"rawReturn.csv",NA,"Lady Melissa",209.99992
+44979,"2019-06-12",163,"Other",44.392,-66.7198,"2019-06-18",169,"Prong",NA,NA,"2019-06-18 Canada 100","Purse Seine",6,"rawReturn.csv",NA,"Canada 100",17
+451520,"2018-09-23",266,"German Bank",43.46845,-66.3601,"2018-10-04",277,"German Bank",NA,NA,"2018-10-04 Lady Janice II","Purse Seine",11,"rawReturn.csv",NA,"Lady Janice II",116.72724
+452393,"2019-07-04",185,"Other",44.28208333,-66.9652,"2019-07-10",191,"Sandy Cove NS",NA,NA,"2019-07-10 Brunswick Provider","Purse Seine",6,"rawReturn.csv",NA,"Brunswick Provider",141.999965
+452549,"2019-07-04",185,"Other",44.28208333,-66.9652,"2019-09-02",245,"Scots Bay",NA,NA,"2019-09-02 Canada 100","Purse Seine",60,"rawReturn.csv",NA,"Canada 100",76.00003
+452940,"2019-07-07",188,"Scots Bay",45.22008333,-64.836,"2019-08-19",231,"Scots Bay",NA,NA,"2019-08-19 Brunswick Provider","Purse Seine",43,"rawReturn.csv",NA,"Brunswick Provider",63.000015
+453163,"2017-07-27",208,"German Bank",43.43233333,-66.4178,"2018-06-01",152,"Long Island",NA,NA,"2018-06-01 Canada 100","Purse Seine",309,"rawReturn.csv",NA,"Canada 100",47
+454158,"2017-07-25",206,"German Bank",43.43866667,-66.3812,"2017-08-31",243,"German Bank",NA,NA,"2017-08-31 Leroy & Barry II","Purse Seine",37,"rawReturn.csv",NA,"Leroy & Barry II",134.000055
+454497,"2017-07-26",207,"German Bank",43.48667,-66.41,"2017-09-11",254,"German Bank",NA,NA,"2017-09-11 Morning Star","Purse Seine",47,"rawReturn.csv",NA,"Morning Star",113.99996
+455068,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-08-20",232,"Sandy Cove NS",NA,NA,"2019-08-20 Brunswick Provider","Purse Seine",30,"rawReturn.csv",NA,"Brunswick Provider",95
+455076,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Melissa","Purse Seine",1,"rawReturn.csv",NA,"Lady Melissa",30.99999
+455079,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455080,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455086,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Leroy & Barry II","Purse Seine",1,"rawReturn.csv",NA,"Leroy & Barry II",49.13045
+455133,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Leroy & Barry II","Purse Seine",1,"rawReturn.csv",NA,"Leroy & Barry II",49.13045
+455143,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455147,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455193,"2019-07-21",202,"Scots Bay",45.1882,-65.0188,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Leroy & Barry II","Purse Seine",1,"rawReturn.csv",NA,"Leroy & Barry II",49.13045
+455260,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455308,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455322,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455333,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-08-01",213,"McDormant Patch",NA,NA,"2019-08-01 Brunswick Provider","Purse Seine",11,"rawReturn.csv",NA,"Brunswick Provider",35
+455336,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455352,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455355,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Leroy & Barry II","Purse Seine",1,"rawReturn.csv",NA,"Leroy & Barry II",49.13045
+455358,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455361,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455365,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455390,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Leroy & Barry II","Purse Seine",1,"rawReturn.csv",NA,"Leroy & Barry II",49.13045
+455392,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455493,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455499,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455500,"2019-07-21",202,"Scots Bay",45.1977,-64.9887,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",111.000015
+455602,"2019-07-21",202,"Other",44.977,-65.4,"2019-08-20",232,"Sandy Cove NS",NA,NA,"2019-08-20 Brunswick Provider","Purse Seine",30,"rawReturn.csv",NA,"Brunswick Provider",95
+455750,"2019-07-21",202,"Other",44.977,-65.4,"2019-09-06",249,"McDormant Patch",NA,NA,"2019-09-06 Brunswick Provider","Purse Seine",47,"rawReturn.csv",NA,"Brunswick Provider",82.00001
+455887,"2019-07-23",204,"Other",43.91701667,-66.5047,"2019-09-16",259,"Scots Bay",NA,NA,"2019-09-16 Canada 100","Purse Seine",55,"rawReturn.csv",NA,"Canada 100",68.13331
+455889,"2019-07-23",204,"Other",43.91701667,-66.5047,"2019-09-03",246,"Scots Bay",NA,NA,"2019-09-03 Lady Janice II","Purse Seine",42,"rawReturn.csv",NA,"Lady Janice II",73.33333
+455976,"2019-07-23",204,"Other",43.91701667,-66.5047,"2019-08-20",232,"Sandy Cove NS",NA,NA,"2019-08-20 Brunswick Provider","Purse Seine",28,"rawReturn.csv",NA,"Brunswick Provider",95
+456401,"2019-07-26",207,"Other",43.8427,-66.5043,"2019-08-28",240,"Sandy Cove NS",NA,NA,"2019-08-28 Canada 100","Purse Seine",33,"rawReturn.csv",NA,"Canada 100",23
+456509,"2019-07-28",209,"Other",44.1137,-66.4637,"2019-09-16",259,"Scots Bay",NA,NA,"2019-09-16 Morning Star","Purse Seine",50,"rawReturn.csv",NA,"Morning Star",100
+457012,"2017-07-20",201,"Other",43.22866667,-66.0465,"2017-08-16",228,"German Bank",NA,NA,"2017-08-16 Leroy & Barry II","Purse Seine",27,"rawReturn.csv",NA,"Leroy & Barry II",106
+457449,"2017-07-25",206,"German Bank",43.43866667,-66.3812,"2017-07-26",207,"German Bank",NA,NA,"2017-07-26 Lady Melissa","Purse Seine",1,"rawReturn.csv",NA,"Lady Melissa",148.00002
+457452,"2017-07-25",206,"German Bank",43.43866667,-66.3812,"2017-09-12",255,"Northeast Bank",NA,NA,"2017-09-12 Canada 100","Purse Seine",49,"rawReturn.csv",NA,"Canada 100",25
+457506,"2017-07-25",206,"German Bank",43.43866667,-66.3812,"2017-08-17",229,"German Bank",NA,NA,"2017-08-17 Brunswick Provider","Purse Seine",23,"rawReturn.csv",NA,"Brunswick Provider",107.00004
+457550,"2017-07-25",206,"German Bank",43.43866667,-66.3812,"2017-07-26",207,"German Bank",NA,NA,"2017-07-26 Lady Janice II","Purse Seine",1,"rawReturn.csv",NA,"Lady Janice II",102.3392
+457674,"2017-07-25",206,"German Bank",43.43866667,-66.3812,"2017-07-27",208,"German Bank",NA,NA,"2017-07-27 Lady Melissa","Purse Seine",2,"rawReturn.csv",NA,"Lady Melissa",187.00002
+457761,"2017-07-25",206,"German Bank",43.43866667,-66.3812,"2017-07-27",208,"German Bank",NA,NA,"2017-07-27 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",58.36362
+458295,"2017-07-26",207,"German Bank",43.3805,-66.362,"2017-07-27",208,"German Bank",NA,NA,"2017-07-27 Lady Melissa","Purse Seine",1,"rawReturn.csv",NA,"Lady Melissa",187.00002
+458336,"2017-07-26",207,"German Bank",43.3805,-66.362,"2017-07-27",208,"German Bank",NA,NA,"2017-07-27 Lady Melissa","Purse Seine",1,"rawReturn.csv",NA,"Lady Melissa",187.00002
+458887,"2017-07-27",208,"German Bank",43.43233333,-66.4178,"2017-08-21",233,"German Bank",NA,NA,"2017-08-21 Canada 100","Purse Seine",25,"rawReturn.csv",NA,"Canada 100",108.99999
+459121,"2019-07-07",188,"Scots Bay",45.11374167,-65.0137,"2019-07-22",203,"Scots Bay",NA,NA,"2019-07-22 Brunswick Provider","Purse Seine",15,"rawReturn.csv",NA,"Brunswick Provider",71.00002
+459126,"2019-07-07",188,"Scots Bay",45.11374167,-65.0137,"2019-07-23",204,"White Head",NA,NA,"2019-07-23 Fundy Monarch","Purse Seine",16,"rawReturn.csv",NA,"Fundy Monarch",51
+459268,"2019-08-05",217,"Scots Bay",45.23232,-64.904,"2019-08-20",232,"Scots Bay",NA,NA,"2019-08-20 Lady Melissa","Purse Seine",15,"rawReturn.csv",NA,"Lady Melissa",176.000006
+459313,"2019-08-05",217,"Scots Bay",45.23232,-64.904,"2019-09-06",249,"Sandy Cove NS",NA,NA,"2019-09-06 Brunswick Provider","Purse Seine",32,"rawReturn.csv",NA,"Brunswick Provider",82.00001
+459364,"2019-08-05",217,"Scots Bay",45.23232,-64.904,"2019-08-29",241,"Sandy Cove NS",NA,NA,"2019-08-29 Brunswick Provider","Purse Seine",24,"rawReturn.csv",NA,"Brunswick Provider",30
+459394,"2019-08-05",217,"Scots Bay",45.23232,-64.904,"2019-08-28",240,"Sandy Cove NS",NA,NA,"2019-08-28 Canada 100","Purse Seine",23,"rawReturn.csv",NA,"Canada 100",23
+459473,"2019-08-06",218,"Scots Bay",45.06175,-65.1709,"2019-08-19",231,"Long Island",NA,NA,"2019-08-19 Leroy & Barry II","Purse Seine",13,"rawReturn.csv",NA,"Leroy & Barry II",70.999966
+459573,"2019-08-06",218,"Scots Bay",45.18925,-65.0085,"2019-08-19",231,"Leroy Island Shore (4WX)",NA,NA,"2019-08-19 Leroy & Barry II","Purse Seine",13,"DFOmailedin2023.csv",NA,"Leroy & Barry II",70.999966
+459703,"2019-08-19",231,"Scots Bay",45.04741667,-65.2312,"2019-08-21",233,"Scots Bay",NA,NA,"2019-08-21 Brunswick Provider","Purse Seine",2,"rawReturn.csv",NA,"Brunswick Provider",110.999955
+459975,"2019-09-02",245,"Scots Bay",45.15295,-64.9417,"2019-09-03",246,"Scots Bay",NA,NA,"2019-09-03 Brunswick Provider","Purse Seine",1,"rawReturn.csv",NA,"Brunswick Provider",77
+459985,"2019-09-02",245,"Scots Bay",45.15295,-64.9417,"2019-09-04",247,"Scots Bay",NA,NA,"2019-09-04 Canada 100","Purse Seine",2,"rawReturn.csv",NA,"Canada 100",80.66664
+460003,"2019-07-23",204,"Other",43.91701667,-66.5047,"2019-09-06",249,"Sandy Cove NS",NA,NA,"2019-09-06 Brunswick Provider","Purse Seine",45,"rawReturn.csv",NA,"Brunswick Provider",82.00001
+460094,"2019-07-23",204,"Other",43.91701667,-66.5047,"2019-08-20",232,"Sandy Cove NS",NA,NA,"2019-08-20 Brunswick Provider","Purse Seine",28,"rawReturn.csv",NA,"Brunswick Provider",95
+460131,"2019-07-23",204,"Other",43.91701667,-66.5047,"2019-09-03",246,"Scots Bay",NA,NA,"2019-09-03 Morning Star","Purse Seine",42,"rawReturn.csv",NA,"Morning Star",123.000014
+460132,"2019-07-23",204,"Other",43.91701667,-66.5047,"2019-10-01",274,"German Bank",NA,NA,"2019-10-01 Lady Melissa","Purse Seine",70,"rawReturn.csv",NA,"Lady Melissa",200.000066
+460183,"2019-07-24",205,"Other",43.84401667,-66.5076,"2019-09-17",260,"Sandy Cove NS",NA,NA,"2019-09-17 Brunswick Provider","Purse Seine",55,"rawReturn.csv",NA,"Brunswick Provider",30.99999
+460329,"2019-07-24",205,"Other",43.84401667,-66.5076,"2019-09-06",249,"McDormant Patch",NA,NA,"2019-09-06 Canada 100","Purse Seine",44,"rawReturn.csv",NA,"Canada 100",24
+461321,"2018-09-03",246,"Scots Bay",45.178,-64.9832,"2018-09-04",247,"Scots Bay",NA,NA,"2018-09-04 Morning Star","Purse Seine",1,"rawReturn.csv",NA,"Morning Star",101.08
+461337,"2018-09-03",246,"Scots Bay",45.178,-64.9832,"2018-09-04",247,"Scots Bay",NA,NA,"2018-09-04 Morning Star","Purse Seine",1,"rawReturn.csv",NA,"Morning Star",101.08
+461393,"2018-09-03",246,"Scots Bay",45.178,-64.9832,"2018-09-04",247,"Scots Bay",NA,NA,"2018-09-04 Morning Star","Purse Seine",1,"DFOmailedin2023.csv",NA,"Morning Star",101.08
+461768,"2018-09-10",253,"German Bank",43.38088333,-66.3497,"2018-09-13",256,"Seal Island",NA,NA,"2018-09-13 Morning Star","Purse Seine",3,"rawReturn.csv",NA,"Morning Star",42
+462553,"2021-08-02",214,"Scots Bay",45.1503,-64.98566667,"2021-08-04",216,"Scots Bay",NA,NA,"2021-08-04 Morning Star","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Morning Star",28
+462600,"2021-08-02",214,"Scots Bay",45.1503,-64.98566667,"2021-08-18",230,"Scots Bay (Area 8)",NA,NA,"2021-08-18 Sealife II","Purse Seine",16,"ComeauReturns2021.csv",NA,"Sealife II",16
+462740,"2021-08-02",214,"Scots Bay",45.12413333,-65.04928333,"2021-08-04",216,"Scots Bay",NA,NA,"2021-08-04 Morning Star","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Morning Star",28
+462835,"2021-08-03",215,"Scots Bay",45.13086667,-65.04676667,"2021-08-04",216,"Scots Bay",NA,NA,"2021-08-04 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",28
+462879,"2021-08-03",215,"Scots Bay",45.13086667,-65.04676667,"2021-08-04",216,"Scots Bay",NA,NA,"2021-08-04 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",28
+463270,"2021-08-17",229,"Scots Bay",45.13168333,-65.07638333,"2021-08-19",231,"Scots Bay",NA,NA,"2021-08-19 Fundy Monarch","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Fundy Monarch",26.00001
+463346,"2021-08-17",229,"Scots Bay",45.13168333,-65.07638333,"2021-08-19",231,"Scots Bay (Area 8)",NA,NA,"2021-08-19 Lady Melissa","Purse Seine",2,"ComeauReturns2021.csv",NA,"Lady Melissa",79
+463444,"2021-08-18",230,"Scots Bay",45.1419,-65.03458333,"2021-08-19",231,"Scots Bay",NA,NA,"2021-08-19 Fundy Monarch","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Fundy Monarch",26.00001
+463482,"2021-08-18",230,"Scots Bay",45.1419,-65.03458333,"2021-09-15",258,"German Bank",NA,NA,"2021-09-15 Canada 100","Purse Seine",28,"ConnorsReturns2021.csv",NA,"Canada 100",91.000032
+463776,"2021-08-30",242,"Scots Bay",45.12588333,-65.0624,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+463779,"2021-08-30",242,"Scots Bay",45.12588333,-65.0624,"2021-09-15",258,"German Bank",NA,NA,"2021-09-15 Canada 100","Purse Seine",16,"ConnorsReturns2021.csv",NA,"Canada 100",91.000032
+463783,"2021-08-30",242,"Scots Bay",45.12588333,-65.0624,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+463789,"2021-08-30",242,"Scots Bay",45.12588333,-65.0624,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+463797,"2021-08-30",242,"Scots Bay",45.12588333,-65.0624,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Morning Star","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Morning Star",78
+463807,"2021-08-30",242,"Scots Bay",45.12588333,-65.0624,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+463831,"2021-08-30",242,"Scots Bay",45.12588333,-65.0624,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+463875,"2021-08-30",242,"Scots Bay",45.12588333,-65.0624,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+463935,"2021-08-31",243,"Scots Bay",45.13268333,-65.04171667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Canada 100",80
+463962,"2021-08-31",243,"Scots Bay",45.13268333,-65.04171667,"2021-09-09",252,"German Bank",NA,NA,"2021-09-09 Brunswick Provider","Purse Seine",9,"ConnorsReturns2021.csv",NA,"Brunswick Provider",101.000025
+464297,"2021-06-17",168,"Other",43.58328333,-66.78353333,"2021-09-08",251,"German Bank",NA,NA,"2021-09-08 Canada 100","Purse Seine",83,"ConnorsReturns2021.csv",NA,"Canada 100",60.000005
+464823,"2021-06-25",176,"Other",43.85333333,-67.02711667,"2021-07-28",209,"Gannet Dry Ledge",NA,NA,"2021-07-28 Leroy & Barry II","Purse Seine",33,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",67.68
+465034,"2020-06-28",180,"Other",43.1161,-65.9979,"2020-07-06",188,"SW GROUNDS AREA 11",NA,NA,"2020-07-06 Sealife II","Purse Seine",8,"ComeauReturns2020.csv",NA,"Sealife II",113.00004
+465602,"2020-07-01",183,"Other",43.1144,-66.0483,"2020-07-02",184,"SW GROUNDS AREA 11",NA,NA,"2020-07-02 Lady Janice II","Purse Seine",1,"ComeauReturns2020.csv",NA,"Lady Janice II",98
+465834,"2020-07-01",183,"Other",43.1055,-65.9992,"2020-07-06",188,"SW GROUNDS AREA 11",NA,NA,"2020-07-06 Sealife II","Purse Seine",5,"ComeauReturns2020.csv",NA,"Sealife II",113.00004
+465926,"2020-07-02",184,"German Bank",43.15397,-66.0777,"2020-07-07",189,"Casper",NA,NA,"2020-07-07 Morning Star","Purse Seine",5,"ScotiaGardenReturns2020.csv",NA,"Morning Star",100.99998
+467016,"2022-08-29",241,"German Bank",43.28333333,-66.37416667,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",4,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+467021,"2022-08-29",241,"German Bank",43.28333333,-66.37416667,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",4,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+467067,"2022-08-29",241,"German Bank",43.28333333,-66.37416667,"2022-09-01",244,"German Bank (Area 7)",NA,NA,"2022-09-01 Sealife II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Sealife II",35.999985
+467076,"2022-08-29",241,"German Bank",43.28333333,-66.37416667,"2022-08-31",243,"German Bank (Area 7)",NA,NA,"2022-08-31 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",78
+467273,"2022-08-30",242,"German Bank",43.28433333,-66.3675,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+467290,"2022-08-30",242,"German Bank",43.28433333,-66.3675,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Tasha Marie","Purse Seine",3,"CapeBreezeReturns2022.csv",NA,"Tasha Marie",65.99999
+467344,"2022-08-30",242,"German Bank",43.28433333,-66.3675,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+467356,"2022-08-30",242,"German Bank",43.28433333,-66.3675,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+467367,"2022-08-30",242,"German Bank",43.28433333,-66.3675,"2022-09-01",244,"German Bank (Area 7)",NA,NA,"2022-09-01 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",35.999985
+467423,"2022-08-30",242,"German Bank",43.28433333,-66.3675,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+467488,"2022-08-31",243,"German Bank",43.277,-66.3662,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Tasha Marie","Purse Seine",1,"CapeBreezeReturns2022.csv",NA,"Tasha Marie",16.15
+467545,"2022-08-31",243,"German Bank",43.277,-66.3662,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+467673,"2022-08-31",243,"German Bank",43.30738333,-66.3797,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+469668,"2021-07-18",199,"Scots Bay",45.29146667,-64.92868333,"2021-07-19",200,"Scots Bay ",NA,NA,"2021-07-19 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",57
+469700,"2021-07-18",199,"Scots Bay",45.29146667,-64.92868333,"2021-10-14",287,"Grand Manan Banks",NA,NA,"2021-10-14 Brunswick Provider","Purse Seine",88,"ConnorsReturns2021.csv",NA,"Brunswick Provider",71.000024
+469701,"2021-07-18",199,"Scots Bay",45.29146667,-64.92868333,"2021-07-20",201,"Scots Bay",NA,NA,"2021-07-20 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",81.999996
+469727,"2021-07-18",199,"Scots Bay",45.29146667,-64.92868333,"2021-07-20",201,"Scots Bay (Area 8)",NA,NA,"2021-07-20 Lady Janice II","Purse Seine",2,"ComeauReturns2021.csv",NA,"Lady Janice II",142.000068
+469743,"2021-07-18",199,"Scots Bay",45.29146667,-64.92868333,"2021-07-19",200,"Scots Bay (Area 8)",NA,NA,"2021-07-19 Sealife II","Purse Seine",1,"ComeauReturns2021.csv",NA,"Sealife II",88
+469756,"2021-07-18",199,"Scots Bay",45.29146667,-64.92868333,"2022-08-02",214,"Scots Bay",NA,NA,"2022-08-02 Canada 100","Purse Seine",380,"ConnorsReturns2022.csv",NA,"Canada 100",129.999985
+469891,"2021-07-18",199,"Scots Bay",45.30021667,-64.864,"2021-07-20",201,"Scots Bay",NA,NA,"2021-07-20 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",81.999996
+469895,"2021-07-18",199,"Scots Bay",45.30021667,-64.864,"2021-07-21",202,"45 18,81N 690 52,34W",NA,NA,"2021-07-21 Lady Melissa","Purse Seine",3,"ConnorsReturns2021.csv",NA,"Lady Melissa",41.999992
+470031,"2022-07-26",207,"Scots Bay",45.21168333,-64.852,"2022-07-29",210,"Scots Bay (Area 8)",NA,NA,"2022-07-29 Lady Janice II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Janice II",68.999976
+470090,"2022-07-26",207,"Scots Bay",45.21168333,-64.852,"2022-07-29",210,"Scots Bay",NA,NA,"2022-07-29 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98.999975
+470267,"2022-07-28",209,"Scots Bay",45.1982,-64.91198333,"2022-08-08",220,"Scots Bay (Area 8)",NA,NA,"2022-08-08 Lady Janice II","Purse Seine",11,"ComeauReturns2022.csv",NA,"Lady Janice II",45
+473252,"2022-09-12",255,"German Bank",43.27091667,-66.36568333,"2022-09-13",256,"German Bank",NA,NA,"2022-09-13 Fundy Monarch","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Fundy Monarch",193.00008
+473264,"2022-09-12",255,"German Bank",43.27091667,-66.36568333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+473378,"2022-09-13",256,"German Bank",43.29738333,-66.43151667,"2022-09-21",264,"Seal Island",NA,NA,"2022-09-21 Morning Star","Purse Seine",8,"ScotiaGardenReturns2022.csv",NA,"Morning Star",105.999985
+475464,"2022-08-31",243,"German Bank",43.27755,-66.38485,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+475710,"2022-09-06",249,"Scots Bay",45.17516667,-64.98425,"2022-09-19",262,"Scots Bay",NA,NA,"2022-09-19 Canada 100","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Canada 100",71.999968
+475807,"2022-09-06",249,"Scots Bay",45.17516667,-64.98425,"2022-09-08",251,"Scots Bay",NA,NA,"2022-09-08 Canada 100","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Canada 100",47
+475812,"2022-09-06",249,"Scots Bay",45.17516667,-64.98425,"2022-09-08",251,"Scots Bay",NA,NA,"2022-09-08 Canada 100","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Canada 100",47
+475834,"2022-09-06",249,"Scots Bay",45.17516667,-64.98425,"2022-09-07",250,"Scots Bay (Area 8)",NA,NA,"2022-09-07 Lady Janice II","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Janice II",49
+475939,"2022-09-07",250,"Scots Bay",45.19678333,-64.88591667,"2022-09-19",262,"Scots Bay",NA,NA,"2022-09-19 Fundy Monarch","Purse Seine",12,"ConnorsReturns2022.csv",NA,"Fundy Monarch",189
+475984,"2022-09-07",250,"Scots Bay",45.19678333,-64.88591667,"2022-09-19",262,"Scots Bay",NA,NA,"2022-09-19 Canada 100","Purse Seine",12,"ConnorsReturns2022.csv",NA,"Canada 100",71.999968
+480396,"2020-08-10",223,"Scots Bay",45.10402,-65.0277,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-24 Fundy Monarch","Purse Seine",14,"ConnorsReturns2020.csv",NA,"Fundy Monarch",222.99992
+480442,"2020-08-10",223,"Scots Bay",45.10402,-65.0277,"2020-08-12",225,"Scots Bay (Area 8)",NA,NA,"2020-08-12 Lady Melissa","Purse Seine",2,"ComeauReturns2020.csv",NA,"Lady Melissa",102.00002
+480599,"2020-08-11",224,"Scots Bay",45.13012,-64.9917,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Brunswick Provider","Purse Seine",743,"ConnorsReturns2022.csv",NA,"Brunswick Provider",50.000005
+480600,"2020-08-11",224,"Scots Bay",45.13012,-64.9917,"2020-08-12",225,"Scots Bay (Area 8)",NA,NA,"2020-08-12 Lady Melissa","Purse Seine",1,"ComeauReturns2020.csv",NA,"Lady Melissa",102.00002
+480601,"2020-08-11",224,"Scots Bay",45.13012,-64.9917,"2020-08-12",225,"White Head",NA,NA,"2020-08-12 Brunswick Provider","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Brunswick Provider",74.000025
+480616,"2020-08-11",224,"Scots Bay",45.13012,-64.9917,"2020-08-25",238,"Scots Bay (Area 8)",NA,NA,"2020-08-25 Lady Janice II","Purse Seine",14,"ComeauReturns2020.csv",NA,"Lady Janice II",102
+480623,"2020-08-11",224,"Scots Bay",45.13012,-64.9917,"2020-08-12",225,"Scots Bay",NA,NA,"2020-08-12 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",43
+480667,"2020-08-11",224,"Scots Bay",45.13012,-64.9917,"2020-08-12",225,"Scots Bay",NA,NA,"2020-08-12 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",43
+480705,"2020-08-24",237,"Scots Bay",45.18795,-65.0152,"2020-08-25",238,"Scots Bay",NA,NA,"2020-08-25 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",135.000064
+480712,"2020-08-24",237,"Scots Bay",45.18795,-65.0152,"2020-08-25",238,"Scots Bay",NA,NA,"2020-08-25 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",135.000064
+480757,"2020-08-24",237,"Scots Bay",45.18795,-65.0152,"2020-08-25",238,"Scots Bay",NA,NA,"2020-08-25 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",135.000064
+480864,"2020-08-24",237,"Scots Bay",45.18795,-65.0152,"2020-08-25",238,"Scots Bay",NA,NA,"2020-08-25 Morning Star","Purse Seine",1,"CapeBreezeReturns2020.csv",NA,"Morning Star",66
+480874,"2020-08-24",237,"Scots Bay",45.18795,-65.0152,"2020-08-25",238,"Scots Bay",NA,NA,"2020-08-25 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2020.csv",NA,"Leroy & Barry II",71.99998
+480894,"2020-08-24",237,"Scots Bay",45.18795,-65.0152,"2020-08-25",238,"Scots Bay",NA,NA,"2020-08-25 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",135.000064
+480898,"2020-08-24",237,"Scots Bay",45.18795,-65.0152,"2020-09-08",252,"Lurcher",NA,NA,"2020-09-08 Fundy Monarch","Purse Seine",15,"ConnorsReturns2020.csv",NA,"Fundy Monarch",168.00003
+480952,"2020-09-07",251,"Scots Bay",45.23028,-64.7356,"2020-09-21",265,"Scots Bay",NA,NA,"2020-09-21 Fundy Monarch","Purse Seine",14,"ConnorsReturns2020.csv",NA,"Fundy Monarch",95.999952
+481022,"2020-09-14",258,"German Bank",43.45883333,-66.3398,"2020-10-05",279,"German Bank",NA,NA,"2020-10-05 Leroy & Barry II","Purse Seine",21,"ScotiaGardenReturns2020.csv",NA,"Leroy & Barry II",63.999975
+481051,"2020-09-14",258,"German Bank",43.45883333,-66.3398,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Fundy Monarch","Purse Seine",715,"ConnorsReturns2022.csv",NA,"Fundy Monarch",193.99992
+481072,"2020-09-14",258,"German Bank",43.45883333,-66.3398,"2021-09-09",252,"German Bank (Area 7)",NA,NA,"2021-09-09 Lady Melissa","Purse Seine",360,"ComeauReturns2021.csv",NA,"Lady Melissa",104.000007
+481556,"2020-09-14",258,"German Bank",43.25595,-66.3474,"2020-09-16",260,"German Bank",NA,NA,"2020-09-16 Morning Star","Purse Seine",2,"ScotiaGardenReturns2020.csv",NA,"Morning Star",59.999995
+481652,"2020-09-24",268,"German Bank",43.31285,-66.2112,"2020-09-25",269,"Seal Island",NA,NA,"2020-09-25 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2020.csv",NA,"Leroy & Barry II",69.000001
+481720,"2020-09-24",268,"German Bank",43.31285,-66.2112,"2020-09-25",269,"Seal Island",NA,NA,"2020-09-25 Morning Star","Purse Seine",1,"ScotiaGardenReturns2020.csv",NA,"Morning Star",83.000035
+481753,"2020-09-24",268,"German Bank",43.31285,-66.2112,"2021-10-26",299,"German Bank (Area 7)",NA,NA,"2021-10-26 Lady Janice II","Purse Seine",397,"ComeauReturns2021.csv",NA,"Lady Janice II",55.78573
+481979,"2020-09-28",272,"German Bank",43.28278,-66.4392,"2021-10-05",278,"German Bank (Area 7)",NA,NA,"2021-10-05 Sealife II","Purse Seine",372,"ComeauReturns2021.csv",NA,"Sealife II",117.61541
+484666,"2021-07-13",194,"Other",43.0655,-65.959,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",420,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+484725,"2021-07-13",194,"Other",43.0655,-65.959,"2021-08-09",221,"Prong",NA,NA,"2021-08-09 Fundy Monarch","Purse Seine",27,"ConnorsReturns2021.csv",NA,"Fundy Monarch",89.000015
+484789,"2021-07-13",194,"Other",43.0655,-65.959,"2021-08-17",229,"Scots Bay",NA,NA,"2021-08-17 Morning Star","Purse Seine",35,"ScotiaGardenReturns2021.csv",NA,"Morning Star",61.00002
+485775,"2021-06-13",164,"Other",43.62583333,-67.00316667,"2021-07-14",195,"Prong",NA,NA,"2021-07-14 Brunswick Provider","Purse Seine",31,"ConnorsReturns2021.csv",NA,"Brunswick Provider",87.99999
+485856,"2021-06-13",164,"Other",43.62583333,-67.00316667,"2021-08-27",239,"Scots Bay",NA,NA,"2021-08-27 Canada 100","Purse Seine",75,"ConnorsReturns2021.csv",NA,"Canada 100",63.999975
+486889,"2021-08-02",214,"Scots Bay",45.158,-64.97916667,"2021-08-03",215,"Scots Bay (Area 8)",NA,NA,"2021-08-03 Lady Melissa","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Melissa",55
+486910,"2021-08-02",214,"Scots Bay",45.158,-64.97916667,"2021-08-04",216,"Scots Bay",NA,NA,"2021-08-04 Morning Star","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Morning Star",28
+486911,"2021-08-02",214,"Scots Bay",45.158,-64.97916667,"2021-08-03",215,"Scots Bay (Area 8)",NA,NA,"2021-08-03 Lady Melissa","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Melissa",55
+487227,"2022-10-12",285,"Other",44.75,-66.71666667,"2022-10-17",290,"Grand Manan ",NA,NA,"2022-10-17 Leroy & Barry II","Purse Seine",5,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",103
+488050,"2021-08-30",242,"Scots Bay",45.13433333,-65.03716667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Fundy Monarch","Purse Seine",2,"Mail in Tag Returns.csv",NA,"Fundy Monarch",51.000015
+488052,"2021-08-30",242,"Scots Bay",45.13433333,-65.03716667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+488070,"2021-08-30",242,"Scots Bay",45.13433333,-65.03716667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",27
+488081,"2021-08-30",242,"Scots Bay",45.13433333,-65.03716667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+488101,"2021-08-30",242,"Scots Bay",45.13433333,-65.03716667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+488122,"2021-08-30",242,"Scots Bay",45.13433333,-65.03716667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Fundy Monarch","Purse Seine",2,"Mail in Tag Returns.csv",NA,"Fundy Monarch",51.000015
+488138,"2021-08-30",242,"Scots Bay",45.13433333,-65.03716667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",27
+488142,"2021-08-30",242,"Scots Bay",45.13433333,-65.03716667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Morning Star","Purse Seine",2,"Mail in Tag Returns.csv",NA,"Morning Star",78
+488198,"2021-08-31",243,"Scots Bay",45.12833333,-65.0535,"2021-09-15",258,"German Bank",NA,NA,"2021-09-15 Canada 100","Purse Seine",15,"ConnorsReturns2021.csv",NA,"Canada 100",91.000032
+488203,"2021-08-31",243,"Scots Bay",45.12833333,-65.0535,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Canada 100",80
+488244,"2021-08-31",243,"Scots Bay",45.12833333,-65.0535,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Brunswick Provider","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Brunswick Provider",27
+488248,"2021-08-31",243,"Scots Bay",45.12833333,-65.0535,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Canada 100",80
+488266,"2021-09-01",244,"German Bank",43.332,-66.4175,"2021-09-02",245,"German Bank",NA,NA,"2021-09-02 Fundy Monarch","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Fundy Monarch",156
+488355,"2021-09-01",244,"German Bank",43.332,-66.4175,"2021-09-02",245,"German Bank",NA,NA,"2021-09-02 Fundy Monarch","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Fundy Monarch",156
+488502,"2021-09-01",244,"German Bank",43.376,-66.436,"2021-09-08",251,"German Bank",NA,NA,"2021-09-08 Fundy Monarch","Purse Seine",7,"ConnorsReturns2021.csv",NA,"Fundy Monarch",104.00004
+488533,"2021-09-01",244,"German Bank",43.376,-66.436,"2021-09-02",245,"German Bank",NA,NA,"2021-09-02 Fundy Monarch","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Fundy Monarch",156
+488534,"2021-09-01",244,"German Bank",43.376,-66.436,"2021-09-02",245,"German Bank",NA,NA,"2021-09-02 Fundy Monarch","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Fundy Monarch",156
+488585,"2021-09-01",244,"German Bank",43.376,-66.436,"2021-09-09",252,"German Bank",NA,NA,"2021-09-09 Morning Star","Purse Seine",8,"ScotiaGardenReturns2021.csv",NA,"Morning Star",43.071435
+488595,"2021-09-01",244,"German Bank",43.376,-66.436,"2021-09-09",252,"German Bank",NA,NA,"2021-09-09 Morning Star","Purse Seine",8,"ScotiaGardenReturns2021.csv",NA,"Morning Star",43.071435
+488618,"2021-09-01",244,"German Bank",43.376,-66.436,"2021-09-02",245,"German Bank",NA,NA,"2021-09-02 Fundy Monarch","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Fundy Monarch",156
+488738,"2021-09-07",250,"German Bank",43.2765,-66.37366667,"2021-09-09",252,"German Bank",NA,NA,"2021-09-09 Morning Star","Purse Seine",2,"Mail in Tag Returns.csv",NA,"Morning Star",43.071435
+489322,"2021-09-21",264,"German Bank",43.27295,-66.39425,"2022-09-21",264,"Seal Island",NA,NA,"2022-09-21 Lady Janice II","Purse Seine",365,"ComeauReturns2022.csv",NA,"Lady Janice II",40.999995
+489473,"2021-09-21",264,"German Bank",43.28245,-66.40563333,"2021-09-23",266,"German Bank",NA,NA,"2021-09-23 Morning Star","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Morning Star",95
+489754,"2021-09-07",250,"German Bank",43.2875,-66.38495,"2021-09-09",252,"German Bank",NA,NA,"2021-09-09 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",32.999995
+490522,"2021-06-21",172,"Other",43.48316667,-66.8665,"2021-09-14",257,"Scots Bay",NA,NA,"2021-09-14 Brunswick Provider","Purse Seine",85,"ConnorsReturns2021.csv",NA,"Brunswick Provider",122.00004
+491020,"2022-06-12",163,"Other",44.27366667,-67.00333333,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Brunswick Provider","Purse Seine",73,"ConnorsReturns2022.csv",NA,"Brunswick Provider",50.000005
+491282,"2022-09-12",255,"Other",43.0025,-66.00383333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+491324,"2022-09-12",255,"Other",43.0025,-66.00383333,"2022-09-19",262,"German Bank",NA,NA,"2022-09-19 Lady Melissa","Purse Seine",7,"CapeBreezeReturns2022.csv",NA,"Lady Melissa",115.00005
+491344,"2022-09-12",255,"Other",43.0025,-66.00383333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+491352,"2022-09-12",255,"Other",43.0025,-66.00383333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+491360,"2022-09-12",255,"Other",43.0025,-66.00383333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",115.00002
+491365,"2022-09-12",255,"Other",43.0025,-66.00383333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+491388,"2022-09-12",255,"Other",43.0025,-66.00383333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",58.99998
+491420,"2022-09-12",255,"Other",43.0025,-66.00383333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",115.00002
+491540,"2022-09-13",256,"German Bank",43.26666667,-66.38333333,"2022-09-14",257,"German Bank (Area 7)",NA,NA,"2022-09-14 Sealife II","Purse Seine",1,"ComeauReturns2022.csv",NA,"Sealife II",86.00004
+491543,"2022-09-13",256,"German Bank",43.26666667,-66.38333333,"2022-09-14",257,"German Bank (Area 7)",NA,NA,"2022-09-14 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",79
+491577,"2022-09-13",256,"German Bank",43.26666667,-66.38333333,"2022-09-14",257,"German Bank (Area 7)",NA,NA,"2022-09-14 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",79
+491582,"2022-09-13",256,"German Bank",43.26666667,-66.38333333,"2022-09-14",257,"German Bank (Area 7)",NA,NA,"2022-09-14 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",79
+491590,"2022-09-13",256,"German Bank",43.26666667,-66.38333333,"2022-09-14",257,"German Bank (Area 7)",NA,NA,"2022-09-14 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",79
+491594,"2022-09-13",256,"German Bank",43.26666667,-66.38333333,"2022-09-14",257,"German Bank (Area 7)",NA,NA,"2022-09-14 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",79
+491701,"2022-09-13",256,"German Bank",43.26666667,-66.38333333,"2022-09-14",257,"German Bank (Area 7)",NA,NA,"2022-09-14 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",79
+493022,"2021-10-20",293,"German Bank",43.319583,-66.387583,"2021-10-22",295,"German Bank (Area 7)",NA,NA,"2021-10-22 Lady Janice II","Purse Seine",2,"ComeauReturns2021.csv",NA,"Lady Janice II",66.780486
+493025,"2021-10-20",293,"German Bank",43.319583,-66.387583,"2021-10-26",299,"German Bank",NA,NA,"2021-10-26 Leroy & Barry II","Purse Seine",6,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",88.00002
+493029,"2021-10-20",293,"German Bank",43.319583,-66.387583,"2021-10-21",294,"German Bank",NA,NA,"2021-10-21 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",115
+493151,"2021-10-21",294,"German Bank",43.261467,-66.373683,"2021-10-26",299,"German Bank (Area 7)",NA,NA,"2021-10-26 Lady Janice II","Purse Seine",5,"ComeauReturns2021.csv",NA,"Lady Janice II",55.78573
+493287,"2021-10-22",295,"German Bank",43.309967,-66.385633,"2022-06-02",153,"Southwest Bank",NA,NA,"2022-06-02 Canada 100","Purse Seine",223,"ConnorsReturns2022.csv",NA,"Canada 100",68.00001
+493430,"2021-10-25",298,"German Bank",43.21255,-66.331333,"2021-11-03",307,"German Bank",NA,NA,"2021-11-03 Brunswick Provider","Purse Seine",9,"Mail in Tag Returns.csv",NA,"Brunswick Provider",143.00006
+494299,"2021-08-16",228,"Scots Bay",45.12916667,-65.08583333,"2021-08-18",230,"Scots Bay",NA,NA,"2021-08-18 Morning Star","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Morning Star",54
+494355,"2021-08-17",229,"Scots Bay",45.13783333,-65.061,"2021-08-19",231,"Scots Bay (Area 8)",NA,NA,"2021-08-19 Sealife II","Purse Seine",2,"ComeauReturns2021.csv",NA,"Sealife II",87
+494378,"2021-08-17",229,"Scots Bay",45.13783333,-65.061,"2021-08-25",237,"Scots Bay",NA,NA,"2021-08-25 Fundy Monarch","Purse Seine",8,"ConnorsReturns2021.csv",NA,"Fundy Monarch",102.000001
+494402,"2021-08-17",229,"Scots Bay",45.13783333,-65.061,"2021-08-18",230,"Scots Bay",NA,NA,"2021-08-18 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",41.999999
+494405,"2021-08-17",229,"Scots Bay",45.13783333,-65.061,"2021-08-19",231,"Scots Bay (Area 8)",NA,NA,"2021-08-19 Sealife II","Purse Seine",2,"ComeauReturns2021.csv",NA,"Sealife II",87
+494446,"2021-08-17",229,"Scots Bay",45.154,-64.99533333,"2021-08-27",239,"Scots Bay",NA,NA,"2021-08-27 Canada 100","Purse Seine",10,"ConnorsReturns2021.csv",NA,"Canada 100",63.999975
+494476,"2021-08-17",229,"Scots Bay",45.154,-64.99533333,"2021-08-19",231,"Scots Bay (Area 8)",NA,NA,"2021-08-19 Lady Melissa","Purse Seine",2,"ComeauReturns2021.csv",NA,"Lady Melissa",79
+494720,"2021-08-19",231,"Scots Bay",45.14416667,-65.03316667,"2021-08-27",239,"Scots Bay",NA,NA,"2021-08-27 Canada 100","Purse Seine",8,"ConnorsReturns2021.csv",NA,"Canada 100",63.999975
+494768,"2021-08-19",231,"Scots Bay",45.14416667,-65.03316667,"2021-08-27",239,"Scots Bay",NA,NA,"2021-08-27 Canada 100","Purse Seine",8,"ConnorsReturns2021.csv",NA,"Canada 100",63.999975
+494926,"2021-08-30",242,"Scots Bay",45.13666667,-65.036,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Fundy Monarch","Purse Seine",2,"Mail in Tag Returns.csv",NA,"Fundy Monarch",51.000015
+494947,"2021-08-30",242,"Scots Bay",45.13666667,-65.036,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Morning Star","Purse Seine",2,"Mail in Tag Returns.csv",NA,"Morning Star",78
+494962,"2021-08-30",242,"Scots Bay",45.13666667,-65.036,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",27
+495455,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495458,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495462,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495463,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",114.99996
+495471,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495479,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495488,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495489,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495496,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Canada 100","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Canada 100",87.99999
+495498,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495506,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495517,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495520,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",114.99996
+495548,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Melissa","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Melissa",110.999955
+495553,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495555,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495558,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay (Area 8)",NA,NA,"2022-08-09 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",52.85715
+495560,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Lady Janice II","Purse Seine",2,"CapeBreezeReturns2022.csv",NA,"Lady Janice II",89.000015
+495565,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495566,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495600,"2022-08-07",219,"Scots Bay",45.15131667,-65.03181667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+495625,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+495659,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+495666,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+495670,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"CapeBreezeReturns2022.csv",NA,"Leroy & Barry II",98
+495675,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Canada 100","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Canada 100",87.99999
+495691,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"CapeBreezeReturns2022.csv",NA,"Leroy & Barry II",98
+495701,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+495703,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"CapeBreezeReturns2022.csv",NA,"Leroy & Barry II",98
+495779,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Brunswick Provider","Purse Seine",17,"ConnorsReturns2022.csv",NA,"Brunswick Provider",50.000005
+495826,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",5,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+495848,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+495858,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+495866,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Lady Melissa","Purse Seine",4,"ComeauReturns2022.csv",NA,"Lady Melissa",33
+495876,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+495883,"2022-08-07",219,"Scots Bay",45.1864,-64.92838333,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Melissa","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Melissa",110.999955
+495962,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+495990,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+495992,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-17",229,"Scots Bay",NA,NA,"2022-08-17 Morning Star","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Morning Star",112.99995
+495993,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+496468,"2022-06-20",171,"Other",44.27383333,-66.98333333,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Brunswick Provider","Purse Seine",25,"ConnorsReturns2022.csv",NA,"Brunswick Provider",83.99997
+496592,"2022-06-20",171,"Other",44.27383333,-66.98333333,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Brunswick Provider","Purse Seine",25,"ConnorsReturns2022.csv",NA,"Brunswick Provider",83.99997
+496891,"2022-06-21",172,"Other",44.26,-66.99166667,"2022-07-08",189,"White Head",NA,NA,"2022-07-08 Brunswick Provider","Purse Seine",17,"ConnorsReturns2022.csv",NA,"Brunswick Provider",61.99999
+498082,"2022-08-10",222,"Scots Bay",45.18843333,-64.88335,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+498250,"2022-08-16",228,"German Bank",43.29838333,-66.42238333,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Sealife II","Purse Seine",10,"ComeauReturns2022.csv",NA,"Sealife II",96
+498282,"2022-08-16",228,"German Bank",43.29838333,-66.42238333,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Leroy & Barry II","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",68.99997
+498300,"2022-08-16",228,"German Bank",43.29838333,-66.42238333,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+498315,"2022-08-16",228,"German Bank",43.29838333,-66.42238333,"2022-08-31",243,"German Bank (Area 7)",NA,NA,"2022-08-31 Lady Janice II","Purse Seine",15,"ComeauReturns2022.csv",NA,"Lady Janice II",78
+498371,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+498420,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Lady Janice II","Purse Seine",10,"ComeauReturns2022.csv",NA,"Lady Janice II",51.000015
+498441,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-08-30",242,"German Bank (Area 7)",NA,NA,"2022-08-30 Lady Janice II","Purse Seine",14,"ComeauReturns2022.csv",NA,"Lady Janice II",151.00005
+498466,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-09-21",264,"Seal Island",NA,NA,"2022-09-21 Morning Star","Purse Seine",36,"ScotiaGardenReturns2022.csv",NA,"Morning Star",105.999985
+498479,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Sealife II","Purse Seine",10,"ComeauReturns2022.csv",NA,"Sealife II",96
+498533,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-08-30",242,"German Bank (Area 7)",NA,NA,"2022-08-30 Lady Janice II","Purse Seine",14,"ComeauReturns2022.csv",NA,"Lady Janice II",151.00005
+498552,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Sealife II","Purse Seine",10,"ComeauReturns2022.csv",NA,"Sealife II",96
+498624,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",16,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+498641,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-08-31",243,"German Bank (Area 7)",NA,NA,"2022-08-31 Lady Melissa","Purse Seine",15,"ComeauReturns2022.csv",NA,"Lady Melissa",74.00003
+498647,"2022-08-16",228,"German Bank",43.34535,-66.44735,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Fundy Monarch","Purse Seine",14,"ConnorsReturns2022.csv",NA,"Fundy Monarch",193.99992
+498732,"2022-08-22",234,"Scots Bay",45.1461,-64.99368333,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Fundy Monarch","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Fundy Monarch",97.00002
+498747,"2022-08-22",234,"Scots Bay",45.1461,-64.99368333,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",50.000005
+498778,"2022-08-23",235,"Scots Bay",45.1461,-64.99368333,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Brunswick Provider","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Brunswick Provider",50.000005
+498795,"2022-08-23",235,"Scots Bay",45.1461,-64.99368333,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Fundy Monarch","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Fundy Monarch",97.00002
+498814,"2022-08-23",235,"Scots Bay",45.1461,-64.99368333,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",14,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+498828,"2022-08-23",235,"Scots Bay",45.1461,-64.99368333,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Fundy Monarch","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Fundy Monarch",97.00002
+498866,"2022-08-23",235,"Scots Bay",45.12695,-65.0344,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Fundy Monarch","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Fundy Monarch",97.00002
+498868,"2022-08-23",235,"Scots Bay",45.12695,-65.0344,"2022-09-06",249,"Scots Bay (Area 8)",NA,NA,"2022-09-06 Sealife II","Purse Seine",14,"ComeauReturns2022.csv",NA,"Sealife II",44
+498899,"2022-08-23",235,"Scots Bay",45.12695,-65.0344,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Fundy Monarch","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Fundy Monarch",97.00002
+498935,"2022-08-23",235,"Scots Bay",45.12695,-65.0344,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Fundy Monarch","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Fundy Monarch",97.00002
+498963,"2022-08-23",235,"Scots Bay",45.12695,-65.0344,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",14,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+499078,"2022-07-27",208,"Scots Bay",45.18333333,-64.91666667,"2022-08-17",229,"Scots Bay",NA,NA,"2022-08-17 Morning Star","Purse Seine",21,"ScotiaGardenReturns2022.csv",NA,"Morning Star",112.99995
+499124,"2022-07-27",208,"Scots Bay",45.18333333,-64.91666667,"2022-07-29",210,"Scots Bay (Area 8)",NA,NA,"2022-07-29 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",68.999976
+499156,"2022-07-27",208,"Scots Bay",45.18333333,-64.91666667,"2022-07-28",209,"Scots Bay",NA,NA,"2022-07-28 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",55.00002
+499203,"2022-07-27",208,"Scots Bay",45.18333333,-64.91666667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",13,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+499869,"2022-08-15",227,"German Bank",43.26666667,-66.36666667,"2022-08-16",228,"German Bank",NA,NA,"2022-08-16 Brunswick Provider","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Brunswick Provider",116.00004
+499884,"2022-08-15",227,"German Bank",43.26666667,-66.36666667,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",11,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+499939,"2022-08-15",227,"German Bank",43.26666667,-66.36666667,"2022-08-16",228,"German Bank (Area 7)",NA,NA,"2022-08-16 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",99
+499943,"2022-08-15",227,"German Bank",43.26666667,-66.36666667,"2022-08-16",228,"German Bank (Area 7)",NA,NA,"2022-08-16 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",99
+499949,"2022-08-15",227,"German Bank",43.26666667,-66.36666667,"2022-08-16",228,"German Bank (Area 7)",NA,NA,"2022-08-16 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",99
+499954,"2022-08-15",227,"German Bank",43.26666667,-66.36666667,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",11,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+499957,"2022-08-15",227,"German Bank",43.26666667,-66.36666667,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Sealife II","Purse Seine",11,"ComeauReturns2022.csv",NA,"Sealife II",96
+499966,"2022-08-15",227,"German Bank",43.26666667,-66.36666667,"2022-08-16",228,"German Bank (Area 7)",NA,NA,"2022-08-16 Lady Melissa","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Melissa",99
+500041,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500047,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500048,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Lady Melissa","Purse Seine",3,"CapeBreezeReturns2022.csv",NA,"Lady Melissa",110.999955
+500049,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Lady Janice II","Purse Seine",4,"ComeauReturns2022.csv",NA,"Lady Janice II",161.999945
+500052,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500056,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Canada 100","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Canada 100",87.99999
+500063,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500073,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500103,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500115,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+500131,"2022-08-07",219,"Scots Bay",45.16176667,-65.00546667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500184,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Brunswick Provider","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Brunswick Provider",37.99999
+500195,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500213,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+500217,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-09-07",250,"Scots Bay",NA,NA,"2022-09-07 Fundy Monarch","Purse Seine",31,"ConnorsReturns2022.csv",NA,"Fundy Monarch",146.000065
+500225,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-17",229,"Scots Bay",NA,NA,"2022-08-17 Leroy & Barry II","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",115.000032
+500226,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Canada 100","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Canada 100",87.99999
+500245,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",5,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+500249,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Lady Janice II","Purse Seine",4,"ComeauReturns2022.csv",NA,"Lady Janice II",161.999945
+500252,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Brunswick Provider","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Brunswick Provider",37.99999
+500256,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+500270,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-17",229,"Scots Bay",NA,NA,"2022-08-17 Morning Star","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Morning Star",112.99995
+500271,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-11",223,"Long Island Shore",NA,NA,"2022-08-11 Brunswick Provider","Purse Seine",4,"ConnorsReturns2022.csv",NA,"Brunswick Provider",15
+500283,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Canada 100","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Canada 100",87.99999
+500296,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+500297,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Melissa","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Melissa",110.999955
+500301,"2022-08-07",219,"Scots Bay",45.15536667,-65.10636667,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Brunswick Provider","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Brunswick Provider",37.99999
+500352,"2022-08-09",221,"Scots Bay",45.16556667,-64.94023333,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",161.999945
+500392,"2022-08-09",221,"Scots Bay",45.16556667,-64.94023333,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+500396,"2022-08-09",221,"Scots Bay",45.16556667,-64.94023333,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",72.999972
+500458,"2022-08-09",221,"Scots Bay",45.16556667,-64.94023333,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+500486,"2022-08-09",221,"Scots Bay",45.16556667,-64.94023333,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",72.999972
+500558,"2022-08-09",221,"Scots Bay",45.16556667,-64.94023333,"2022-08-24",236,"Scots Bay",NA,NA,"2022-08-24 Fundy Monarch","Purse Seine",15,"ConnorsReturns2022.csv",NA,"Fundy Monarch",97.00002
+500598,"2022-08-09",221,"Scots Bay",45.16556667,-64.94023333,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",72.999972
+500658,"2022-08-09",221,"Scots Bay",45.16556667,-64.94023333,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+500695,"2022-08-10",222,"Scots Bay",45.15665,-64.97125,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+500735,"2022-08-10",222,"Scots Bay",45.15665,-64.97125,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Fundy Monarch","Purse Seine",20,"ConnorsReturns2022.csv",NA,"Fundy Monarch",193.99992
+500952,"2022-08-10",222,"Scots Bay",45.18843333,-64.88335,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+500961,"2022-08-10",222,"Scots Bay",45.18843333,-64.88335,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+502044,"2022-08-22",234,"Scots Bay",45.12246667,-65.05455,"2022-09-08",251,"Scots Bay (Area 8)",NA,NA,"2022-09-08 Lady Janice II","Purse Seine",17,"ComeauReturns2022.csv",NA,"Lady Janice II",20
+502085,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-19",262,"Scots Bay",NA,NA,"2022-09-19 Fundy Monarch","Purse Seine",26,"ConnorsReturns2022.csv",NA,"Fundy Monarch",189
+502094,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Brunswick Provider","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Brunswick Provider",100.00004
+502095,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+502111,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+502129,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+502148,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+502190,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+502247,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Brunswick Provider","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Brunswick Provider",100.00004
+502292,"2022-08-24",236,"Scots Bay",45.16295,-64.94386667,"2022-09-08",251,"Scots Bay",NA,NA,"2022-09-08 Canada 100","Purse Seine",15,"ConnorsReturns2022.csv",NA,"Canada 100",47
+502308,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Morning Star","Purse Seine",6,"ScotiaGardenReturns2022.csv",NA,"Morning Star",116.00004
+502309,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",9,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+502315,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-08-31",243,"German Bank (Area 7)",NA,NA,"2022-08-31 Lady Janice II","Purse Seine",7,"ComeauReturns2022.csv",NA,"Lady Janice II",78
+502337,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",8,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+502361,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",68.99997
+502380,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",8,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+502385,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",96
+502429,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",96
+502496,"2022-08-24",236,"German Bank",43.29388333,-66.39218333,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",8,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+502516,"2022-08-24",236,"German Bank",43.27011667,-66.37978333,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",51.000015
+502546,"2022-08-24",236,"German Bank",43.27011667,-66.37978333,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",51.000015
+502550,"2022-08-24",236,"German Bank",43.27011667,-66.37978333,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",96
+502622,"2022-08-24",236,"German Bank",43.27011667,-66.37978333,"2022-08-31",243,"German Bank (Area 7)",NA,NA,"2022-08-31 Lady Melissa","Purse Seine",7,"ComeauReturns2022.csv",NA,"Lady Melissa",74.00003
+502653,"2022-08-24",236,"German Bank",43.27011667,-66.37978333,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",9,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+502692,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Fundy Monarch","Purse Seine",6,"ConnorsReturns2022.csv",NA,"Fundy Monarch",193.99992
+502718,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",51.000015
+502723,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Morning Star","Purse Seine",6,"ScotiaGardenReturns2022.csv",NA,"Morning Star",116.00004
+502724,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",68.99997
+502769,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",68.99997
+502796,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Morning Star","Purse Seine",6,"ScotiaGardenReturns2022.csv",NA,"Morning Star",116.00004
+502797,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",68.99997
+502847,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-31",243,"German Bank",NA,NA,"2022-08-31 Morning Star","Purse Seine",7,"CapeBreezeReturns2022.csv",NA,"Morning Star",13.000005
+502850,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-31",243,"German Bank (Area 7)",NA,NA,"2022-08-31 Lady Janice II","Purse Seine",7,"ComeauReturns2022.csv",NA,"Lady Janice II",78
+502885,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-26",238,"German Bank (Area 7)",NA,NA,"2022-08-26 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",51.000015
+502898,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Fundy Monarch","Purse Seine",6,"ConnorsReturns2022.csv",NA,"Fundy Monarch",193.99992
+502903,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",9,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+502933,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+502976,"2022-08-24",236,"German Bank",43.22238333,-66.35058333,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",68.99997
+502992,"2022-08-30",242,"German Bank",43.24338333,-66.33363333,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+506114,"2022-08-09",221,"Scots Bay",45.15576667,-65.01695,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Brunswick Provider","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Brunswick Provider",37.99999
+506117,"2022-08-09",221,"Scots Bay",45.15576667,-65.01695,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+506149,"2022-08-09",221,"Scots Bay",45.15576667,-65.01695,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Brunswick Provider","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Brunswick Provider",37.99999
+506218,"2022-08-09",221,"Scots Bay",45.15576667,-65.01695,"2022-09-19",262,"Scots Bay",NA,NA,"2022-09-19 Canada 100","Purse Seine",41,"ConnorsReturns2022.csv",NA,"Canada 100",71.999968
+507389,"2022-07-04",185,"German Bank",43.6,-66.633333,"2022-07-08",189,"White Head",NA,NA,"2022-07-08 Canada 100","Purse Seine",4,"ConnorsReturns2022.csv",NA,"Canada 100",28.999992
+507438,"2022-07-04",185,"German Bank",43.6,-66.633333,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Brunswick Provider","Purse Seine",11,"ConnorsReturns2022.csv",NA,"Brunswick Provider",83.99997
+507609,"2022-07-05",186,"German Bank",43.616667,-66.633333,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Brunswick Provider","Purse Seine",10,"ConnorsReturns2022.csv",NA,"Brunswick Provider",83.99997
+507716,"2022-07-05",186,"German Bank",43.633333,-66.65,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Brunswick Provider","Purse Seine",10,"ConnorsReturns2022.csv",NA,"Brunswick Provider",83.99997
+507736,"2022-07-05",186,"German Bank",43.633333,-66.65,"2022-07-08",189,"White Head",NA,NA,"2022-07-08 Brunswick Provider","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Brunswick Provider",61.99999
+507737,"2022-07-05",186,"German Bank",43.633333,-66.65,"2022-07-08",189,"White Head",NA,NA,"2022-07-08 Brunswick Provider","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Brunswick Provider",61.99999
+510055,"2021-08-30",242,"Scots Bay",45.13871667,-65.03208333,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",27
+510072,"2021-08-30",242,"Scots Bay",45.13871667,-65.03208333,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+510089,"2021-10-18",291,"German Bank",43.29266667,-66.33083333,"2021-10-21",294,"German Bank",NA,NA,"2021-10-21 Morning Star","Purse Seine",3,"ScotiaGardenReturns2021.csv",NA,"Morning Star",115
+510101,"2021-10-18",291,"German Bank",43.29266667,-66.33083333,"2021-10-22",295,"German Bank",NA,NA,"2021-10-22 Morning Star","Purse Seine",4,"ScotiaGardenReturns2021.csv",NA,"Morning Star",53
+510146,"2021-10-18",291,"German Bank",43.29266667,-66.33083333,"2021-10-21",294,"German Bank",NA,NA,"2021-10-21 Morning Star","Purse Seine",3,"ScotiaGardenReturns2021.csv",NA,"Morning Star",115
+510156,"2021-10-18",291,"German Bank",43.29266667,-66.33083333,"2021-10-21",294,"German Bank",NA,NA,"2021-10-21 Brunswick Provider","Purse Seine",3,"ConnorsReturns2021.csv",NA,"Brunswick Provider",101.999952
+510467,"2022-08-29",241,"German Bank",43.31666667,-66.36666667,"2022-09-01",244,"German Bank (Area 7)",NA,NA,"2022-09-01 Sealife II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Sealife II",35.999985
+510529,"2022-08-29",241,"German Bank",43.31666667,-66.36666667,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",4,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+510552,"2022-08-29",241,"German Bank",43.31666667,-66.36666667,"2022-09-01",244,"German Bank (Area 7)",NA,NA,"2022-09-01 Sealife II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Sealife II",35.999985
+510570,"2022-08-29",241,"German Bank",43.31666667,-66.36666667,"2022-08-31",243,"German Bank (Area 7)",NA,NA,"2022-08-31 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",78
+510587,"2022-08-29",241,"German Bank",43.31666667,-66.36666667,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",4,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+510594,"2022-08-29",241,"German Bank",43.31666667,-66.36666667,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Tasha Marie","Purse Seine",3,"CapeBreezeReturns2022.csv",NA,"Tasha Marie",16.15
+510611,"2022-08-29",241,"German Bank",43.31666667,-66.36666667,"2022-08-31",243,"German Bank (Area 7)",NA,NA,"2022-08-31 Lady Melissa","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Melissa",74.00003
+510638,"2022-09-01",244,"German Bank",43.26666667,-66.35,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",1,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+511097,"2021-06-13",164,"Other",43.62583333,-67.00316667,"2021-06-14",165,"GANNET DRY LEDGE-AREA 5",NA,NA,"2021-06-14 Lady Melissa","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Melissa",56.000027
+511150,"2021-06-13",164,"Other",43.62583333,-67.00316667,"2021-06-14",165,"GANNET DRY LEDGE-AREA 5",NA,NA,"2021-06-14 Sealife II","Purse Seine",1,"ComeauReturns2021.csv",NA,"Sealife II",34
+511231,"2021-06-14",165,"Other",43.6125,-66.96216667,"2021-09-15",258,"German Bank",NA,NA,"2021-09-15 Canada 100","Purse Seine",93,"ConnorsReturns2021.csv",NA,"Canada 100",91.000032
+511454,"2021-06-17",168,"Other",43.59533333,-66.79283333,"2021-08-02",214,"Scots Bay",NA,NA,"2021-08-02 Fundy Monarch","Purse Seine",46,"ConnorsReturns2021.csv",NA,"Fundy Monarch",68.00003
+511675,"2021-06-20",171,"Scots Bay",45.117,-65.1205,"2021-08-04",216,"McDormand Patch",NA,NA,"2021-08-04 Brunswick Provider","Purse Seine",45,"ConnorsReturns2021.csv",NA,"Brunswick Provider",45.99999
+511729,"2021-06-20",171,"Scots Bay",45.117,-65.1205,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-03 Canada 100","Purse Seine",44,"ConnorsReturns2021.csv",NA,"Canada 100",22.33334
+512120,"2021-08-03",215,"Scots Bay",45.14133333,-65.006,"2021-08-04",216,"Scots Bay",NA,NA,"2021-08-04 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",28
+512376,"2021-08-04",216,"Scots Bay",45.10066667,-65.07766667,"2022-07-28",209,"Scots Bay (Area 8)",NA,NA,"2022-07-28 Lady Janice II","Purse Seine",358,"ComeauReturns2022.csv",NA,"Lady Janice II",185
+512503,"2021-08-09",221,"Other",44.3225,-66.38416667,"2021-08-10",222,"Moore's Ledge",NA,NA,"2021-08-10 Canada 100","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Canada 100",21
+512543,"2021-08-09",221,"Other",44.3225,-66.38416667,"2021-08-10",222,"Moore's Ledge & Prong",NA,NA,"2021-08-10 Canada 100","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Canada 100",21
+512567,"2021-08-09",221,"Other",44.3225,-66.38416667,"2021-08-10",222,"Moore's Ledge",NA,NA,"2021-08-10 Canada 100","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Canada 100",21
+514164,"2021-10-04",277,"German Bank",43.296111,-66.457222,"2021-10-06",279,"German Bank",NA,NA,"2021-10-06 Morning Star","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Morning Star",137
+514422,"2021-10-05",278,"German Bank",43.28733333,-66.45016667,"2021-10-06",279,"German Bank",NA,NA,"2021-10-06 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",137
+514447,"2021-10-05",278,"German Bank",43.28733333,-66.45016667,"2021-10-06",279,"German Bank",NA,NA,"2021-10-06 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",137
+514635,"2021-10-05",278,"German Bank",43.33833333,-66.16666667,"2021-10-07",280,"Seal Island",NA,NA,"2021-10-07 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",133.000064
+514668,"2021-10-05",278,"German Bank",43.33833333,-66.16666667,"2021-10-07",280,"Seal Island",NA,NA,"2021-10-07 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",133.000064
+514724,"2021-10-05",278,"German Bank",43.33833333,-66.16666667,"2021-10-07",280,"Seal Island ",NA,NA,"2021-10-07 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",108.000048
+514729,"2021-10-05",278,"German Bank",43.33833333,-66.16666667,"2021-10-07",280,"Seal Island",NA,NA,"2021-10-07 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",133.000064
+514759,"2021-10-05",278,"German Bank",43.355,-66.165,"2021-10-07",280,"Seal Island ",NA,NA,"2021-10-07 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",108.000048
+514777,"2021-10-05",278,"German Bank",43.355,-66.165,"2021-10-07",280,"Seal Island",NA,NA,"2021-10-07 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",133.000064
+514778,"2021-10-05",278,"German Bank",43.355,-66.165,"2021-10-07",280,"Seal Island ",NA,NA,"2021-10-07 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",108.000048
+514801,"2021-10-06",279,"German Bank",43.33,-66.13416667,"2021-10-07",280,"Seal Island",NA,NA,"2021-10-07 Brunswick Provider","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Brunswick Provider",133.000064
+515196,"2021-07-18",199,"Scots Bay",45.28916667,-64.95966667,"2021-07-19",200,"Scots Bay (Area 8)",NA,NA,"2021-07-19 Lady Janice II","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Janice II",125.125
+515202,"2021-07-18",199,"Scots Bay",45.29666667,-64.85283333,"2021-07-20",201,"Scots Bay",NA,NA,"2021-07-20 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",81.999996
+515215,"2021-07-18",199,"Scots Bay",45.29666667,-64.85283333,"2021-08-04",216,"McDormand Patch",NA,NA,"2021-08-04 Brunswick Provider","Purse Seine",17,"ConnorsReturns2021.csv",NA,"Brunswick Provider",45.99999
+515504,"2021-07-18",199,"Scots Bay",45.29666667,-64.85283333,"2021-07-20",201,"Scots Bay (Area 8)",NA,NA,"2021-07-20 Lady Melissa","Purse Seine",2,"ComeauReturns2021.csv",NA,"Lady Melissa",72.000009
+516366,"2021-10-07",280,"Other",44.277167,-67.017833,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Brunswick Provider","Purse Seine",307,"ConnorsReturns2022.csv",NA,"Brunswick Provider",37.99999
+516640,"2021-10-20",293,"German Bank",43.295,-66.38633333,"2021-10-21",294,"German Bank",NA,NA,"2021-10-21 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",115
+516656,"2021-10-20",293,"German Bank",43.295,-66.38633333,"2021-10-21",294,"German Bank",NA,NA,"2021-10-21 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",115
+516733,"2021-10-21",294,"German Bank",43.32933333,-66.355,"2021-10-22",295,"German Bank (Area 7)",NA,NA,"2021-10-22 Lady Janice II","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Janice II",66.780486
+516745,"2021-10-21",294,"German Bank",43.32933333,-66.355,"2021-10-22",295,"German Bank",NA,NA,"2021-10-22 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",53
+516759,"2021-10-21",294,"German Bank",43.32933333,-66.355,"2021-10-22",295,"German Bank",NA,NA,"2021-10-22 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",53
+516760,"2021-10-21",294,"German Bank",43.32933333,-66.355,"2021-10-26",299,"German Bank",NA,NA,"2021-10-26 Leroy & Barry II","Purse Seine",5,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",88.00002
+516963,"2021-10-21",294,"German Bank",43.32933333,-66.355,"2021-10-26",299,"German Bank",NA,NA,"2021-10-26 Leroy & Barry II","Purse Seine",5,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",88.00002
+518505,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Lady Melissa","Purse Seine",2,"CapeBreezeReturns2022.csv",NA,"Lady Melissa",110.999955
+518513,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+518517,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+518533,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+518601,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+518626,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+518630,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+518644,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Melissa","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Melissa",110.999955
+518667,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-11",223,"Scots Bay",NA,NA,"2022-08-11 Lady Janice II","Purse Seine",3,"CapeBreezeReturns2022.csv",NA,"Lady Janice II",161.999945
+518726,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+518735,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+518748,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+518776,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+518780,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+518791,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Sealife II","Purse Seine",3,"ComeauReturns2022.csv",NA,"Sealife II",72.999972
+518800,"2022-08-08",220,"Scots Bay",45.1905,-64.899167,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",74.000016
+522021,"2022-08-11",223,"Scots Bay",45.1933,-64.88655,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",26,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+522025,"2022-08-11",223,"Scots Bay",45.1933,-64.88655,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+522029,"2022-08-11",223,"Scots Bay",45.1933,-64.88655,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+522223,"2022-08-10",222,"Scots Bay",45.14163333,-65.03943333,"2022-08-23",235,"Scots Bay (Area 8)",NA,NA,"2022-08-23 Lady Melissa","Purse Seine",13,"ComeauReturns2022.csv",NA,"Lady Melissa",40
+522291,"2022-08-10",222,"Scots Bay",45.14163333,-65.03943333,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Lady Janice II","Purse Seine",1,"ComeauReturns2022.csv",NA,"Lady Janice II",161.999945
+522380,"2022-08-10",222,"Scots Bay",45.14163333,-65.03943333,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Sealife II","Purse Seine",1,"ComeauReturns2022.csv",NA,"Sealife II",72.999972
+522389,"2022-08-10",222,"Scots Bay",45.14163333,-65.03943333,"2022-08-11",223,"Scots Bay (Area 8)",NA,NA,"2022-08-11 Sealife II","Purse Seine",1,"ComeauReturns2022.csv",NA,"Sealife II",72.999972
+522397,"2022-08-10",222,"Scots Bay",45.14163333,-65.03943333,"2022-08-17",229,"Scots Bay",NA,NA,"2022-08-17 Morning Star","Purse Seine",7,"ScotiaGardenReturns2022.csv",NA,"Morning Star",112.99995
+522460,"2022-08-16",228,"German Bank",43.32573333,-66.45521667,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",17,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+522469,"2022-08-16",228,"German Bank",43.32573333,-66.45521667,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+522501,"2022-08-11",223,"Scots Bay",45.1933,-64.88655,"2022-08-12",224,"Scots Bay",NA,NA,"2022-08-12 Canada 100","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Canada 100",107.99998
+522544,"2022-08-11",223,"Scots Bay",45.1933,-64.88655,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",22,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+522563,"2022-08-11",223,"Scots Bay",45.1933,-64.88655,"2022-08-17",229,"Scots Bay",NA,NA,"2022-08-17 Morning Star","Purse Seine",6,"ScotiaGardenReturns2022.csv",NA,"Morning Star",112.99995
+522665,"2022-08-16",228,"German Bank",43.32573333,-66.45521667,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+522729,"2022-08-16",228,"German Bank",43.32573333,-66.45521667,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",10,"CapeBreezeReturns2022.csv",NA,"Morning Star",89
+522747,"2022-08-16",228,"German Bank",43.32573333,-66.45521667,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Leroy & Barry II","Purse Seine",10,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",68.99997
+522754,"2022-08-16",228,"German Bank",43.32573333,-66.45521667,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Fundy Monarch","Purse Seine",14,"ConnorsReturns2022.csv",NA,"Fundy Monarch",193.99992
+522803,"2022-08-24",236,"German Bank",43.289,-66.368317,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",9,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+522854,"2022-08-24",236,"German Bank",43.289,-66.368317,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+522875,"2022-08-24",236,"German Bank",43.289,-66.368317,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Tasha Marie","Purse Seine",9,"CapeBreezeReturns2022.csv",NA,"Tasha Marie",65.99999
+522877,"2022-08-24",236,"German Bank",43.289,-66.368317,"2022-08-30",242,"German Bank",NA,NA,"2022-08-30 Morning Star","Purse Seine",6,"ScotiaGardenReturns2022.csv",NA,"Morning Star",116.00004
+522891,"2022-08-24",236,"German Bank",43.289,-66.368317,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",68.99997
+522911,"2022-08-24",236,"German Bank",43.289,-66.368317,"2022-08-26",238,"German Bank",NA,NA,"2022-08-26 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",89
+522938,"2022-08-24",236,"German Bank",43.289,-66.368317,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",8,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+526523,"2021-10-05",278,"German Bank",43.30836667,-66.46606667,"2021-10-08",281,"Seal Island ",NA,NA,"2021-10-08 Morning Star","Purse Seine",3,"ScotiaGardenReturns2021.csv",NA,"Morning Star",39
+526873,"2021-10-20",293,"German Bank",43.304,-66.385683,"2021-10-21",294,"German Bank",NA,NA,"2021-10-21 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",115
+527118,"2020-08-24",237,"Scots Bay",45.19192,-65.0066,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",373,"ConnorsReturns2021.csv",NA,"Canada 100",80
+531273,"2020-06-14",166,"Scots Bay",45.26863,-64.9492,"2020-06-15",167,"Scots Bay",NA,NA,"2020-06-15 Morning Star","Purse Seine",1,"ScotiaGardenReturns2020.csv",NA,"Morning Star",131
+531356,"2020-08-10",223,"Scots Bay",45.09808,-65.0482,"2020-08-12",225,"Scots Bay (Area 8)",NA,NA,"2020-08-12 Lady Melissa","Purse Seine",2,"ComeauReturns2020.csv",NA,"Lady Melissa",102.00002
+531383,"2020-08-10",223,"Scots Bay",45.09808,-65.0482,"2020-08-12",225,"Scots Bay (Area 8)",NA,NA,"2020-08-12 Lady Melissa","Purse Seine",2,"ComeauReturns2020.csv",NA,"Lady Melissa",102.00002
+531489,"2020-08-17",230,"German Bank",43.45705,-66.4307,"2020-08-18",231,"German Bank",NA,NA,"2020-08-18 Lady Melissa","Purse Seine",1,"CapeBreezeReturns2020.csv",NA,"Lady Melissa",99
+550014,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-12",225,"Scots Bay",NA,NA,"2020-08-12 Canada 100","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Canada 100",43
+550036,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-11 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",110.00004
+550037,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-12",225,"Scots Bay",NA,NA,"2020-08-12 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2020.csv",NA,"Leroy & Barry II",71.000024
+550123,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-24",237,"Scots Bay",NA,NA,"2020-08-24 Fundy Monarch","Purse Seine",14,"ConnorsReturns2020.csv",NA,"Fundy Monarch",222.99992
+550158,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-11",224,"Scots Bay (Area 8)",NA,NA,"2020-08-11 Sealife II","Purse Seine",1,"ComeauReturns2020.csv",NA,"Sealife II",50.000005
+550159,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-11 Morning Star","Purse Seine",1,"DFOmailedin2023.csv",NA,"Morning Star",79.99996
+550166,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-11",224,"Scots Bay (Area 8)",NA,NA,"2020-08-11 Lady Janice II","Purse Seine",1,"ComeauReturns2020.csv",NA,"Lady Janice II",99.4012
+550167,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-11 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",110.00004
+550194,"2020-08-10",223,"Scots Bay",45.11367,-65.016,"2020-08-11",224,"Scots Bay",NA,NA,"2020-08-11 Canada 100","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Canada 100",110.00004
+551097,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+551110,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+551142,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+551214,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+551575,"2022-07-08",189,"Other",44.624,-66.65133333,"2022-07-15",196,"White Head",NA,NA,"2022-07-15 Canada 100","Purse Seine",7,"ConnorsReturns2022.csv",NA,"Canada 100",64.999998
+552010,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Canada 100","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Canada 100",44.00001
+552014,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",72
+552081,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+552085,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-14",288,"German Bank",NA,NA,"2020-10-14 Fundy Monarch","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Fundy Monarch",22
+552177,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-20",294,"Wolves",NA,NA,"2020-10-20 Brunswick Provider","Purse Seine",14,"ConnorsReturns2020.csv",NA,"Brunswick Provider",11.000004
+552243,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+552271,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+552293,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+552305,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+552318,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+552378,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+552456,"2020-10-06",280,"Other",44.94533,-66.742,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+552588,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-14",288,"German Bank",NA,NA,"2020-10-14 Fundy Monarch","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Fundy Monarch",22
+552635,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+552683,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+552707,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+552758,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Canada 100","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Canada 100",48.461535
+552817,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Brunswick Provider","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Brunswick Provider",76.000001
+552826,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+552845,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+552867,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+552975,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+553003,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+553019,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+553023,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",72
+553089,"2020-10-06",280,"Other",44.95083,-66.7407,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+553247,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Canada 100","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Canada 100",44.00001
+553280,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+553314,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+553350,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",72
+553369,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+553378,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Canada 100","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Canada 100",48.461535
+553399,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+553403,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+553422,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+553430,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Canada 100","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Canada 100",48.461535
+553467,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+553500,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+553507,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",72
+553511,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+553519,"2020-10-06",280,"Other",44.94567,-66.7432,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Canada 100","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Canada 100",48.461535
+553597,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",72
+553671,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Canada 100","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Canada 100",48.461535
+553675,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",72
+553679,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",72
+553795,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+553853,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Canada 100","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Canada 100",48.461535
+553900,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+553909,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Brunswick Provider","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Brunswick Provider",76.000001
+553929,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+553947,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+553962,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",10,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+553967,"2020-10-06",280,"Other",44.96833,-66.7312,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",8,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+554001,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+554015,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-20",294,"Wolves",NA,NA,"2020-10-20 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",11.000004
+554021,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+554063,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Brunswick Provider","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Brunswick Provider",76.000001
+554103,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554261,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+554368,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+554402,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554416,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+554430,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+554437,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554485,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554500,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+554518,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554550,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554579,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-20",294,"Wolves",NA,NA,"2020-10-20 Brunswick Provider","Purse Seine",7,"ConnorsReturns2020.csv",NA,"Brunswick Provider",11.000004
+554603,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+554610,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-14",288,"Wolves",NA,NA,"2020-10-14 Brunswick Provider","Purse Seine",1,"ConnorsReturns2020.csv",NA,"Brunswick Provider",54.999984
+554626,"2020-10-13",287,"Other",44.98,-66.7138,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Brunswick Provider","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Brunswick Provider",76.000001
+554654,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554677,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-20",294,"Wolves",NA,NA,"2020-10-20 Brunswick Provider","Purse Seine",9,"ConnorsReturns2020.csv",NA,"Brunswick Provider",11.000004
+554678,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554687,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-14",288,"German Bank",NA,NA,"2020-10-14 Fundy Monarch","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Fundy Monarch",22
+554694,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-14",288,"German Bank",NA,NA,"2020-10-14 Fundy Monarch","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Fundy Monarch",22
+554699,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554713,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-14",288,"German Bank",NA,NA,"2020-10-14 Fundy Monarch","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Fundy Monarch",22
+554718,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-14",288,"German Bank",NA,NA,"2020-10-14 Fundy Monarch","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Fundy Monarch",22
+554722,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-14",288,"German Bank",NA,NA,"2020-10-14 Fundy Monarch","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Fundy Monarch",22
+554792,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-14",288,"German Bank",NA,NA,"2020-10-14 Fundy Monarch","Purse Seine",3,"ConnorsReturns2020.csv",NA,"Fundy Monarch",22
+554798,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-13",287,"Wolves",NA,NA,"2020-10-13 Brunswick Provider","Purse Seine",2,"ConnorsReturns2020.csv",NA,"Brunswick Provider",72
+554869,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554885,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",5,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+554891,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+554926,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",5,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+554941,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-16",290,"Wolves",NA,NA,"2020-10-16 Brunswick Provider","Purse Seine",5,"ConnorsReturns2020.csv",NA,"Brunswick Provider",37.99999
+554994,"2020-10-11",285,"Other",44.9805,-66.7118,"2020-10-15",289,"Wolves",NA,NA,"2020-10-15 Fundy Monarch","Purse Seine",4,"ConnorsReturns2020.csv",NA,"Fundy Monarch",78
+580027,"2021-06-14",165,"Other",43.62055,-66.97898333,"2021-10-05",278,"Northeast Bank",NA,NA,"2021-10-05 Fundy Monarch","Purse Seine",113,"ConnorsReturns2021.csv",NA,"Fundy Monarch",104.999996
+580083,"2021-06-14",165,"Other",43.62055,-66.97898333,"2021-07-19",200,"Scots Bay",NA,NA,"2021-07-19 Morning Star","Purse Seine",35,"ScotiaGardenReturns2021.csv",NA,"Morning Star",57
+580175,"2021-06-14",165,"Other",43.62055,-66.97898333,"2021-08-31",243,"Scots Bay (Area 8)",NA,NA,"2021-08-31 Sealife II","Purse Seine",78,"ComeauReturns2021.csv",NA,"Sealife II",52.14285
+580326,"2021-06-16",167,"Other",43.58883333,-66.78583333,"2021-06-18",169,"Gannet Dry Ledge",NA,NA,"2021-06-18 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",114.999962
+580818,"2021-06-17",168,"Other",43.5883,-66.78375,"2021-09-08",251,"German Bank",NA,NA,"2021-09-08 Fundy Monarch","Purse Seine",83,"ConnorsReturns2021.csv",NA,"Fundy Monarch",104.00004
+580835,"2021-06-17",168,"Other",43.5883,-66.78375,"2021-09-15",258,"German Bank",NA,NA,"2021-09-15 Canada 100","Purse Seine",90,"ConnorsReturns2021.csv",NA,"Canada 100",91.000032
+581083,"2021-06-06",157,"Scots Bay",45.275,-64.961111,"2021-06-08",159,"Scots Bay (Area 8)",NA,NA,"2021-06-08 Lady Melissa","Purse Seine",2,"ComeauReturns2021.csv",NA,"Lady Melissa",150.999926
+581226,"2021-06-06",157,"Scots Bay",45.280556,-64.924722,"2021-06-10",161,"Scots Bay",NA,NA,"2021-06-10 Fundy Monarch","Purse Seine",4,"ConnorsReturns2021.csv",NA,"Fundy Monarch",67.00001
+581796,"2021-06-13",164,"Other",43.630833,-66.996111,"2021-09-08",251,"German Bank",NA,NA,"2021-09-08 Fundy Monarch","Purse Seine",87,"ConnorsReturns2021.csv",NA,"Fundy Monarch",104.00004
+581803,"2021-06-13",164,"Other",43.630833,-66.996111,"2021-09-14",257,"Scots Bay",NA,NA,"2021-09-14 Brunswick Provider","Purse Seine",93,"ConnorsReturns2021.csv",NA,"Brunswick Provider",122.00004
+583902,"2021-07-15",196,"Other",44.34526667,-66.37411667,"2021-08-11",223,"White Head",NA,NA,"2021-08-11 Fundy Monarch","Purse Seine",27,"ConnorsReturns2021.csv",NA,"Fundy Monarch",34
+584493,"2021-07-05",186,"Other",44.2862,-66.97301667,"2021-08-13",225,"Northeast Bank",NA,NA,"2021-08-13 Brunswick Provider","Purse Seine",39,"ConnorsReturns2021.csv",NA,"Brunswick Provider",37.000005
+584951,"2021-07-06",187,"Other",44.26341667,-66.99936667,"2021-10-24",297,"Grand Manan Banks",NA,NA,"2021-10-24 Canada 100","Purse Seine",110,"ConnorsReturns2021.csv",NA,"Canada 100",35.929824
+585004,"2022-06-05",156,"Other",44.24748333,-67.0472,"2022-07-19",200,"Brier",NA,NA,"2022-07-19 Brunswick Provider","Purse Seine",44,"ConnorsReturns2022.csv",NA,"Brunswick Provider",32.999995
+585308,"2022-06-07",158,"Other",44.26686667,-67.02238333,"2022-07-21",202,"Sandy Cove",NA,NA,"2022-07-21 Brunswick Provider","Purse Seine",44,"ConnorsReturns2022.csv",NA,"Brunswick Provider",88
+585545,"2022-06-13",164,"Other",44.28618333,-67.00335,"2022-07-22",203,"Seal Cove",NA,NA,"2022-07-22 Brunswick Provider","Purse Seine",39,"ConnorsReturns2022.csv",NA,"Brunswick Provider",3.000004
+585563,"2022-06-13",164,"Other",44.28618333,-67.00335,"2022-06-14",165,"South East Banks",NA,NA,"2022-06-14 Fundy Monarch","Purse Seine",1,"ConnorsReturns2022.csv",NA,"Fundy Monarch",64.99998
+585683,"2022-06-13",164,"Other",44.28618333,-67.00335,"2022-07-12",193,"Scots Bay",NA,NA,"2022-07-12 Brunswick Provider","Purse Seine",29,"ConnorsReturns2022.csv",NA,"Brunswick Provider",116
+585852,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585855,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Lady Janice II","Purse Seine",2,"CapeBreezeReturns2022.csv",NA,"Lady Janice II",89.000015
+585856,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585858,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585860,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585864,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585876,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585883,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Brunswick Provider","Purse Seine",3,"ConnorsReturns2022.csv",NA,"Brunswick Provider",37.99999
+585885,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585894,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585900,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585903,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay (Area 8)",NA,NA,"2022-08-09 Sealife II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Sealife II",52.85715
+585910,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585912,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585919,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-10",222,"Scots Bay",NA,NA,"2022-08-10 Leroy & Barry II","Purse Seine",3,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",98
+585920,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585938,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585942,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585944,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-10",222,"Scots Bay (Area 8)",NA,NA,"2022-08-10 Lady Melissa","Purse Seine",3,"ComeauReturns2022.csv",NA,"Lady Melissa",110.999955
+585945,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585964,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585967,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+585970,"2022-08-07",219,"Scots Bay",45.146,-65.0465,"2022-08-09",221,"Scots Bay",NA,NA,"2022-08-09 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",115.99995
+586078,"2022-09-01",244,"German Bank",43.2689,-66.35883333,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",1,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+587290,"2021-08-30",242,"Scots Bay",45.13481667,-65.04305,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",27
+587293,"2021-08-30",242,"Scots Bay",45.13481667,-65.04305,"2021-08-31",243,"Scots Bay",NA,NA,"2021-08-31 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",68.00001
+587334,"2021-08-30",242,"Scots Bay",45.13481667,-65.04305,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+587360,"2021-08-30",242,"Scots Bay",45.13481667,-65.04305,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+587582,"2021-08-30",242,"Scots Bay",45.13751667,-65.02555,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",27
+587583,"2021-08-30",242,"Scots Bay",45.13751667,-65.02555,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+587637,"2021-08-30",242,"Scots Bay",45.13816667,-65.03646667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+587730,"2021-08-30",242,"Scots Bay",45.13816667,-65.03646667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+587744,"2021-08-30",242,"Scots Bay",45.13816667,-65.03646667,"2021-09-01",244,"Scots Bay",NA,NA,"2021-09-01 Canada 100","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Canada 100",80
+589502,"2021-08-02",214,"Scots Bay",45.11375,-65.08136667,"2021-08-03",215,"Scots Bay (Area 8)",NA,NA,"2021-08-03 Lady Melissa","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Melissa",55
+589507,"2021-08-02",214,"Scots Bay",45.11375,-65.08136667,"2021-08-03",215,"Scots Bay (Area 8)",NA,NA,"2021-08-03 Lady Melissa","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Melissa",55
+589533,"2021-08-02",214,"Scots Bay",45.11375,-65.08136667,"2021-08-03",215,"Scots Bay (Area 8)",NA,NA,"2021-08-03 Sealife II","Purse Seine",1,"ComeauReturns2021.csv",NA,"Sealife II",21.2
+589646,"2021-08-02",214,"Scots Bay",45.11375,-65.08136667,"2021-08-03",215,"Scots Bay (Area 8)",NA,NA,"2021-08-03 Lady Janice II","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Janice II",20.810812
+589705,"2021-08-02",214,"Scots Bay",45.1238,-65.06623333,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-03 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",16.000005
+589736,"2021-08-02",214,"Scots Bay",45.1238,-65.06623333,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-03 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",16.000005
+589805,"2021-08-02",214,"Scots Bay",45.1238,-65.06623333,"2021-08-03",215,"Scots Bay (Area 8)",NA,NA,"2021-08-03 Lady Janice II","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Janice II",20.810812
+589826,"2021-08-02",214,"Scots Bay",45.1238,-65.06623333,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-03 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",26.999986
+589836,"2021-08-02",214,"Scots Bay",45.1238,-65.06623333,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-03 Canada 100","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Canada 100",22.33334
+589875,"2021-08-02",214,"Scots Bay",45.1238,-65.06623333,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-03 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Leroy & Barry II",26.999986
+589877,"2021-08-02",214,"Scots Bay",45.1238,-65.06623333,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-03 Brunswick Provider","Purse Seine",1,"ConnorsReturns2021.csv",NA,"Brunswick Provider",68.00003
+589884,"2021-08-02",214,"Scots Bay",45.1238,-65.06623333,"2021-08-03",215,"Scots Bay",NA,NA,"2021-08-03 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",16.000005
+589935,"2021-08-03",215,"Scots Bay",45.15521667,-64.99706667,"2021-08-04",216,"Scots Bay",NA,NA,"2021-08-04 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",28
+589949,"2021-08-03",215,"Scots Bay",45.15521667,-64.99706667,"2021-08-04",216,"Scots Bay",NA,NA,"2021-08-04 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",28
+590150,"2021-08-16",228,"Scots Bay",45.15155,-65.01928333,"2021-08-19",231,"Scots Bay (Area 8)",NA,NA,"2021-08-19 Lady Melissa","Purse Seine",3,"ComeauReturns2021.csv",NA,"Lady Melissa",79
+590170,"2021-08-16",228,"Scots Bay",45.15155,-65.01928333,"2021-08-18",230,"Scots Bay",NA,NA,"2021-08-18 Brunswick Provider","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Brunswick Provider",61.99998
+590200,"2021-08-16",228,"Scots Bay",45.15155,-65.01928333,"2021-08-17",229,"Scots Bay (Area 8)",NA,NA,"2021-08-17 Lady Janice II","Purse Seine",1,"ComeauReturns2021.csv",NA,"Lady Janice II",92.65
+590321,"2021-08-17",229,"Scots Bay",45.13388333,-65.0691,"2021-08-18",230,"Scots Bay",NA,NA,"2021-08-18 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",54
+590330,"2021-08-17",229,"Scots Bay",45.13388333,-65.0691,"2021-08-27",239,"Scots Bay",NA,NA,"2021-08-27 Canada 100","Purse Seine",10,"ConnorsReturns2021.csv",NA,"Canada 100",63.999975
+590372,"2021-08-17",229,"Scots Bay",45.13388333,-65.0691,"2021-08-18",230,"Scots Bay ",NA,NA,"2021-08-18 Morning Star","Purse Seine",1,"ScotiaGardenReturns2021.csv",NA,"Morning Star",54
+590536,"2021-08-17",229,"Scots Bay",45.149,-65.0011,"2021-08-19",231,"Scots Bay (Area 8)",NA,NA,"2021-08-19 Lady Janice II","Purse Seine",2,"ComeauReturns2021.csv",NA,"Lady Janice II",23.499997
+590663,"2021-08-17",229,"Scots Bay",45.149,-65.0011,"2021-08-19",231,"Scots Bay",NA,NA,"2021-08-19 Fundy Monarch","Purse Seine",2,"ConnorsReturns2021.csv",NA,"Fundy Monarch",26.00001
+590687,"2021-08-17",229,"Scots Bay",45.149,-65.0011,"2021-08-19",231,"Scots Bay (Area 8)",NA,NA,"2021-08-19 Lady Melissa","Purse Seine",2,"ComeauReturns2021.csv",NA,"Lady Melissa",79
+590862,"2021-08-25",237,"German Bank",43.2792,-66.40478333,"2021-09-01",244,"German Bank (Area 7)",NA,NA,"2021-09-01 Lady Melissa","Purse Seine",7,"ComeauReturns2021.csv",NA,"Lady Melissa",129.000062
+594007,"2022-08-24",236,"Scots Bay",45.14533333,-65.0025,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Brunswick Provider","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Brunswick Provider",100.00004
+594164,"2022-08-24",236,"Scots Bay",45.14533333,-65.0025,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Canada 100","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Canada 100",37.666667
+594185,"2022-08-24",236,"Scots Bay",45.14533333,-65.0025,"2022-09-06",249,"Scots Bay",NA,NA,"2022-09-06 Brunswick Provider","Purse Seine",13,"ConnorsReturns2022.csv",NA,"Brunswick Provider",100.00004
+600440,"2022-10-06",279,"German Bank",43.35,-66.16666667,"2022-10-07",280,"Seal Island",NA,NA,"2022-10-07 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",135.00006
+600457,"2022-10-06",279,"German Bank",43.35,-66.16666667,"2022-10-07",280,"Seal Island",NA,NA,"2022-10-07 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",135.00006
+600479,"2022-10-06",279,"German Bank",43.35,-66.16666667,"2022-10-07",280,"Seal Island",NA,NA,"2022-10-07 Leroy & Barry II","Purse Seine",1,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",135.00006
+601148,"2022-09-19",262,"German Bank",43.32823333,-66.15923333,"2022-09-21",264,"Seal Island",NA,NA,"2022-09-21 Lady Janice II","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Janice II",40.999995
+601184,"2022-09-19",262,"German Bank",43.32823333,-66.15923333,"2022-09-21",264,"Seal Island",NA,NA,"2022-09-21 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",45.000018
+601230,"2022-09-19",262,"German Bank",43.32823333,-66.15923333,"2022-09-21",264,"Seal Island",NA,NA,"2022-09-21 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",105.999985
+601412,"2022-09-28",271,"German Bank",43.26085,-66.32086667,"2022-09-30",273,"German Bank",NA,NA,"2022-09-30 Leroy & Barry II","Purse Seine",2,"CapeBreezeReturns2022.csv",NA,"Leroy & Barry II",83.000001
+603036,"2022-08-30",242,"German Bank",43.24338333,-66.33363333,"2022-09-01",244,"German Bank",NA,NA,"2022-09-01 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",78
+603451,"2022-08-31",243,"German Bank",43.25115,-66.35738333,"2022-09-02",245,"German Bank",NA,NA,"2022-09-02 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",107.000025
+603503,"2022-09-12",255,"German Bank",43.23446667,-66.34903333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Morning Star","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Morning Star",58.99998
+603505,"2022-09-12",255,"German Bank",43.23446667,-66.34903333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+603511,"2022-09-12",255,"German Bank",43.23446667,-66.34903333,"2022-09-14",257,"German Bank (Area 7)",NA,NA,"2022-09-14 Lady Melissa","Purse Seine",2,"ComeauReturns2022.csv",NA,"Lady Melissa",79
+603519,"2022-09-12",255,"German Bank",43.23446667,-66.34903333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Leroy & Barry II","Purse Seine",2,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",115.00002
+603522,"2022-09-12",255,"German Bank",43.23446667,-66.34903333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+603526,"2022-09-12",255,"German Bank",43.23446667,-66.34903333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+603527,"2022-09-12",255,"German Bank",43.23446667,-66.34903333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+603546,"2022-09-12",255,"German Bank",43.23446667,-66.34903333,"2022-09-14",257,"German Bank",NA,NA,"2022-09-14 Brunswick Provider","Purse Seine",2,"ConnorsReturns2022.csv",NA,"Brunswick Provider",119.000045
+603644,"2022-09-13",256,"German Bank",43.25433333,-66.39785,"2022-09-19",262,"German Bank",NA,NA,"2022-09-19 Leroy & Barry II","Purse Seine",6,"ScotiaGardenReturns2022.csv",NA,"Leroy & Barry II",102.00003
+603829,"2022-09-13",256,"German Bank",43.29043333,-66.4312,"2022-09-21",264,"Seal Island",NA,NA,"2022-09-21 Morning Star","Purse Seine",8,"ScotiaGardenReturns2022.csv",NA,"Morning Star",105.999985
