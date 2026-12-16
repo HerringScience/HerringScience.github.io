@@ -69,8 +69,6 @@ dir.create(out_dir, showWarnings = FALSE)
 ## if changes need to be made, see the script search_polys.R
 # C:\Users\herri\OneDrive\Documents\GitHub\HerringScience.github.io\Source Data\CTD\_Scripts
                                     
-getwd()
-                                    
 search_polys <- readRDS("search_polys.rds")
 # alternate - all data, all years;
 search_polys <- readRDS("search_polys_allData.rds")
@@ -453,9 +451,9 @@ HSC = readRDS("Oceans.rds")
 
     unique(HSC$Year)
         # filter year here:
-      # skip for sound speed dataset export for A.D
-          HSC <- HSC %>%
-              filter(Year <= 2023)
+          # skip for sound speed dataset export for A.D
+              HSC <- HSC %>%
+                  filter(Year <= 2023)
 
 # Plot Coastline
 coast <- ne_countries(
@@ -477,6 +475,8 @@ HSC_locations <- HSC %>%
         hsc_df <- hsc_df %>%
           filter(!is.na(longitude),
                  !is.na(latitude))
+
+        saveRDS(hsc_df, "hsc_df.rds")
         
 prince5_df <- prince5_casts %>%
   distinct(latitude, longitude) %>%
@@ -486,9 +486,13 @@ lurcher_df <- polygon_casts %>%
 distinct(longitude, latitude) %>%
 mutate(Source = "German Bank")
 
+saveRDS(lurcher_df, "lurcher_df.rds")
+
 scots_df <- scots_casts %>%
   distinct(longitude, latitude) %>%
   mutate(Source = "Scots Bay")
+
+saveRDS(scots_df, "scots_df.rds")
 
                             
 plot_df <- bind_rows(lurcher_df, hsc_df, prince5_df, scots_df)

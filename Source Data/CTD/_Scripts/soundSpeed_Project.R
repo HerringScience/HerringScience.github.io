@@ -2,47 +2,49 @@
 
 ## shoot off from .ncExtract for the sound speed sensitivity project
 
+
+pacman::p_load(
+  tidyverse, patchwork, scales, cli, lubridate, reprex,
+  geosphere, reshape2, moderndive, skimr, ggridges, GGally, psych,
+  raster, terra, sf, PBSmapping,
+  knitr, kableExtra, grid, gridExtra, cowplot,
+  DT, dygraphs, leaflet, plotly, rmapshaper,
+  mapproj, maps, rnaturalearth, rnaturalearthdata, geodata,
+  oce, pander, devtools, gsw, ggplot2,
+  coin, mgcv, writexl, perm, ncdf4, dplyr, broom
+)
+
+
 # lets QC CTD_raw for duplicates:
 
 setwd("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data")
-
 # Load CSV file
 CTD_raw <- read.csv("CTD_raw.csv")
-dim(CTD_raw)
 
 
-head(CTD_raw)
-
-library(dplyr)
-
-# Extract all exact duplicate rows, including originals
-duplicates <- CTD_raw %>%
-  group_by(across(everything())) %>%
-  filter(n() > 1) %>%
-  ungroup()
-
-# Export to CSV
-write.csv(duplicates, "CTD_duplicates.csv", row.names = FALSE)
+setwd("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/CTD/.nc")
+# load search polys for boxes in plot:
+search_polys <- readRDS("search_polys_allData.rds")
 
 
+            # Extract all exact duplicate rows, including originals
+            duplicates <- CTD_raw %>%
+              group_by(across(everything())) %>%
+              filter(n() > 1) %>%
+              ungroup()
+            
+                          # Export to CSV
+                          write.csv(duplicates, "CTD_duplicates.csv", row.names = FALSE)
 
+# good no duplicates.
 
-
-
-
-library(gsw)
-library(dplyr)
-library(ggplot2)
-library(lubridate)
-
-
-
-
-
-# Plot map with cast locations for modern comparison:
-
-# Plot map with cast locations for modern comparison:
-
+# Load data points:
+                          
+                          hsc_df <- readRDS("hsc_df.rds")
+                          lurcher_df <- readRDS("lurcher_df.rds")
+                          scots_df <- readRDS("scots_df.rds")
+                          
+# Plot map with cast locations
 # Get land/coastline
 land <- ne_countries(
   scale = "medium",
@@ -209,23 +211,22 @@ coord_sf(
 ## load data:
 
 # Load RDS file
-# this is only until 2023...want to 2026/
 all_casts <- readRDS("all_casts.rds")
-
-head(all_casts)
-dim(all_casts)
-
 unique(all_casts$Year)
-# Remove Prince 5 observations
-all_casts <- all_casts %>%
-  filter(is_prince5 == FALSE)
 
 
-# we need to calulcate pressure:
+    # Remove Prince 5 observations
+        all_casts <- all_casts %>%
+          filter(is_prince5 == FALSE)
 
+
+# we need to calculate sound speed. This involves converting depth to pressure, converting practical salinity to absolute salinity and temeperature to conservative temperature
+        # References: (IOC et al., 2010; Roquet et al., 2015)
 all_casts <- all_casts %>%
   mutate(
           # Convert depth (m) to pressure (dbar)
+          # Depth and pressure are related but not identical. Depth is in meters and pressure is in decibars. Relationship depends on latitude as gravitational accelaration varies geographically. Negative sign neccesary as TEOS-10 defines underwater as negative.
+    
           pressure = gsw_p_from_z(-depth, latitude),
      
           # now conversions for the measurements:     
@@ -271,6 +272,9 @@ sound_speed_29_30 <- all_casts %>%
   )
 
 
+# Export to CSV
+setwd("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/CTD/soundSpeed_Project")
+write.csv(sound_speed_29_30, "soundSpeed.csv", row.names = FALSE)
 
 
 # QC n - duplicates///
@@ -383,3 +387,13 @@ ggplot(
   )
 
 
+### References
+
+## IOC, SCOR and IAPSO, 2010: The international thermodynamic equation of
+#seawater - 2010: Calculation and use of thermodynamic properties.
+#Intergovernmental Oceanographic Commission, Manuals and Guides No. 56,
+#UNESCO (English), 196 pp.  Available from the TEOS-10 web site.
+
+### Roquet, F., G. Madec, T.J. McDougall, P.M. Barker, 2015: Accurate
+#polynomial expressions for the density and specifc volume of seawater
+#using the TEOS-10 standard. Ocean Modelling.
