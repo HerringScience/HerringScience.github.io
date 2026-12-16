@@ -20,22 +20,23 @@ pacman::p_load(
 setwd("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data")
 # Load CSV file
 CTD_raw <- read.csv("CTD_raw.csv")
+# Extract all exact duplicate rows, including originals
+duplicates <- CTD_raw %>%
+  group_by(across(everything())) %>%
+  filter(n() > 1) %>%
+  ungroup()
 
+# Export to CSV
+write.csv(duplicates, "CTD_duplicates.csv", row.names = FALSE)
 
-setwd("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/CTD/.nc")
+########################################
+
+setwd("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/CTD/savedDFs")
 # load search polys for boxes in plot:
 search_polys <- readRDS("search_polys_allData.rds")
 
 
-            # Extract all exact duplicate rows, including originals
-            duplicates <- CTD_raw %>%
-              group_by(across(everything())) %>%
-              filter(n() > 1) %>%
-              ungroup()
-            
-                          # Export to CSV
-                          write.csv(duplicates, "CTD_duplicates.csv", row.names = FALSE)
-
+           
 # good no duplicates.
 
 # Load data points:

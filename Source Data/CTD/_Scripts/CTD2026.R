@@ -20,6 +20,19 @@ source("build_Oceans_df.R")
 ## pathway to connect to the desktop github
 Oceans  = build_Oceans_df(ctd_path = "C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/CTD_Raw.csv", dfo_paths = c("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/herringLarvalSurveyClimateData.csv", "C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/herringLarvalSurvey2009Data.csv"))
 
+head(Oceans)
+# Make sure there are no duplicates/
+sum(duplicated(Oceans))
+
+# Save
+setwd("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/CTD/savedDFs")
+saveRDS(Oceans, "Oceans.rds")
+
+
+
+#############################################################################
+
+
           # this one is outdated.
           Oceans  = build_Oceans_df(ctd_path = "C:/Users/herri/Documents/GitHub/HerringScience.github.io/Source Data/CTD_Raw.csv", dfo_paths = c("C:/Users/herri/Documents/GitHub/HerringScience.github.io/Source Data/herringLarvalSurveyClimateData.csv", "C:/Users/herri/Documents/GitHub/HerringScience.github.io/Source Data/herringLarvalSurvey2009Data.csv"))
 
@@ -30,13 +43,12 @@ OceansAllDepths = build_Oceans_df(ctd_path = "C:/Users/herri/OneDrive/Documents/
                     # this one is outdated.
 OceansAllDepths = build_Oceans_df(ctd_path = "C:/Users/herri/Documents/GitHub/HerringScience.github.io/Source Data/CTD_Raw.csv", dfo_paths = c("C:/Users/herri/Documents/GitHub/HerringScience.github.io/Source Data/herringLarvalSurveyClimateData.csv", "C:/Users/herri/Documents/GitHub/HerringScience.github.io/Source Data/herringLarvalSurvey2009Data.csv"))
 
-saveRDS(Oceans, "Oceans.rds")
 saveRDS(OceansAllDepths, "OceansAllDepths.rds")
+write.table(Oceans, file= "Oceans.csv", sep = ",", quote=FALSE, row.names=FALSE, col.names=TRUE)
 
 
 setwd("C:/Users/herri/Documents/GitHub/HerringScience.github.io/Source Data/CTD")
 
-write.table(Oceans, file= "Oceans.csv", sep = ",", quote=FALSE, row.names=FALSE, col.names=TRUE)
 
 head(Oceans)
 hist(Oceans$Depth)
