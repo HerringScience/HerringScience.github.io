@@ -29,6 +29,15 @@ duplicates <- CTD_raw %>%
 # Export to CSV
 write.csv(duplicates, "CTD_duplicates.csv", row.names = FALSE)
 
+## make sure no '
+# Check for cells starting with '
+which(
+  sapply(CTD_raw, function(x) grepl("^'", as.character(x))),
+  arr.ind = TRUE
+)
+
+
+
 ########################################
 
 setwd("C:/Users/herri/OneDrive/Documents/GitHub/HerringScience.github.io/Source Data/CTD/savedDFs")
